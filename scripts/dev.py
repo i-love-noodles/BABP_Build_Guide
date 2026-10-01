@@ -169,6 +169,10 @@ def check() -> None:
 def main() -> int:
     parser = argparse.ArgumentParser(description="BABP documentation development commands.")
     parser.add_argument("command", choices=("generate", "check", "build", "serve"))
+    parser.add_argument(
+        "--dev-addr",
+        help="IP:PORT for serve to listen on (default: MkDocs' 127.0.0.1:8000).",
+    )
     args = parser.parse_args()
 
     if args.command == "generate":
@@ -183,7 +187,8 @@ def main() -> int:
     else:
         generate()
         run(sys.executable, "scripts/validate_materials.py")
-        run(sys.executable, "-m", "mkdocs", "serve")
+        addr_args = ("--dev-addr", args.dev_addr) if args.dev_addr else ()
+        run(sys.executable, "-m", "mkdocs", "serve", *addr_args)
     return 0
 
 
