@@ -56,6 +56,7 @@ docs/
     index.md                       Overview or primary instructions
     materials.md                   Generated section materials
     <variant>.md                   Variant/subassembly instructions
+    <variant>/<part>.md            Variant built in several parts
   media/<section>/                 Source images and animations
   stylesheets/extra.css            Project styles
 refs/
@@ -116,6 +117,8 @@ Variant pages sit beside the section `index.md`, such as `assembly/shroud/railgu
 
 The navigation generator treats Markdown other than `index.md`, `materials.md`, and `instructions.md` as a variant. Add a friendly label to `SPECIAL_PAGE_LABELS` in `scripts/generate_nav.py` if the filename does not title-case correctly.
 
+A variant built in several parts, such as a sub-assembly followed by a final assembly, gets its own folder of pages, such as `assembly/shroud/railgun-bipod/`. The folder appears in navigation as a group under Variants. Image links from these pages need one more `../`.
+
 ### Materials page
 
 Section material pages and the master catalog are generated from `docs/data/materials.yml`. Never edit their card markup directly.
@@ -146,12 +149,12 @@ A future DOCX rebuild may overwrite manual instruction edits. If a correction re
 
 ## Adding a variant or subassembly
 
-1. Create `docs/assembly/<section>/<variant-slug>.md`.
+1. Create `docs/assembly/<section>/<variant-slug>.md`, or one page per part under `docs/assembly/<section>/<variant-slug>/` for a variant built in several parts.
 2. Add its title, overview if useful, and sequential steps.
 3. Put media under `docs/media/<section>/`.
 4. Add variant-only materials under `sections.<section>.variants` in `materials.yml`.
 5. Add a label to `VARIANT_TITLES` in `generate_materials.py` if needed.
-6. Add a label to `SPECIAL_PAGE_LABELS` in `generate_nav.py` if needed.
+6. Add a label to `SPECIAL_PAGE_LABELS` in `generate_nav.py` if needed, and an entry to `VARIANT_ORDER` if alphabetical order is wrong.
 7. Run `python scripts/dev.py generate` and `python scripts/dev.py check`.
 
 Variant material entries contain additions specific to that choice. Do not repeat all base items in every variant.
@@ -254,12 +257,14 @@ rg "filename.png" docs scripts
 
 ## Navigation behavior
 
-`generate_nav.py` scans immediate Markdown children of `docs/assembly/<section>/`:
+`generate_nav.py` scans the Markdown children and subfolders of `docs/assembly/<section>/`:
 
 - `index.md`, `materials.md`, and `instructions.md` are primary pages.
 - Other Markdown files are grouped as variants.
+- Each subfolder containing Markdown becomes a variant group listing its pages. Deeper folders are not scanned.
 - Section order comes from `SECTION_ORDER`.
-- Labels come from explicit mappings or file slugs.
+- Variant order comes from `VARIANT_ORDER`, keyed by folder path relative to `docs/assembly`; unlisted variants follow alphabetically.
+- Labels come from explicit mappings or file and folder slugs.
 - Files outside this structure are not automatically published in navigation.
 
 Regenerate after adding, removing, or renaming pages.
@@ -300,6 +305,8 @@ The importer directly overwrites many pages and media files:
 5. Review the full diff for step boundaries, image placement, BOM images in procedures, orphaned media, encoding, and curated wording.
 6. Run `python scripts/dev.py check`.
 
+The importer still writes the original flat shroud layout (`shroud/bipod.md`, `shroud/bipod-sub-assembly.md`). The site has since moved those pages to `shroud/railgun-bipod/` and added `shroud/mlok.md`, so a rebuild would recreate the old files beside the new ones.
+
 Do not run the importer as a prerequisite for ordinary editing. Direct Markdown, YAML, and media edits are the normal maintenance path. `refs/extracted-media/placeholder-mapping.json` is import trace data, not a general authoring manifest.
 
 ## Development commands
@@ -339,7 +346,7 @@ Find the component in `materials.yml`, inspect candidate assets under the owning
 
 ### A page is missing from navigation
 
-Place it directly under `docs/assembly/<section>/`, regenerate, and add new section mappings/order when applicable.
+Place it directly under `docs/assembly/<section>/` or one variant folder below it, regenerate, and add new section mappings/order when applicable.
 
 ### A local image link fails
 

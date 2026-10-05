@@ -26,8 +26,8 @@ SECTION_TITLES = {
 
 VARIANT_TITLES = {
     "railgun": "Railgun Variant",
-    "bipod-sub-assembly": "Bipod Sub-Assembly",
-    "bipod": "Bipod Variant",
+    "bipod-sub-assembly": "Railgun Bipod: Bipod Sub-Assembly",
+    "bipod": "Railgun Bipod: Final Assembly",
     "dual-window": "Dual-Window Receiver",
     "shroud-selection": "Shroud Selection",
     "bolt-action": "Bolt Action",

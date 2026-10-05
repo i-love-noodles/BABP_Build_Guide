@@ -66,7 +66,7 @@ This page is generated from `docs/data/materials.yml`.
 
 </div>
 
-### Bipod Sub-Assembly
+### Railgun Bipod: Bipod Sub-Assembly
 
 #### Components
 
@@ -150,7 +150,7 @@ This page is generated from `docs/data/materials.yml`.
 
 </div>
 
-### Bipod Variant
+### Railgun Bipod: Final Assembly
 
 #### Components
 

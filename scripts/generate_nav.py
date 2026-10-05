@@ -41,8 +41,9 @@ SECTION_TITLES = {
 
 SPECIAL_PAGE_LABELS = {
     "railgun": "Railgun Variant",
-    "bipod": "Bipod Variant",
+    "railgun-bipod": "Railgun Bipod Variant",
     "bipod-sub-assembly": "Bipod Sub-Assembly",
+    "mlok": "MLOK Variant",
     "common-assembly": "Common Assembly",
     "bolt-action": "Bolt Action Assembly",
     "straight-pull": "Straight Pull Assembly",
@@ -65,6 +66,13 @@ SECTION_ORDER = [
     "troubleshooting",
     "tuning-maintenance",
 ]
+
+# Variant order per folder, relative to docs/assembly. Unlisted variants
+# follow the listed ones alphabetically.
+VARIANT_ORDER = {
+    "shroud": ["railgun", "railgun-bipod", "mlok"],
+    "shroud/railgun-bipod": ["bipod-sub-assembly", "final-assembly"],
+}
 
 
 def title_case_from_slug(slug: str) -> str:
@@ -90,6 +98,16 @@ def is_slide_page(path: Path) -> bool:
 
 def is_variant_page(path: Path) -> bool:
     return path.name not in PAGE_LABELS and not is_slide_page(path)
+
+
+def is_variant_group(path: Path) -> bool:
+    return path.is_dir() and any(path.glob("*.md"))
+
+
+def variant_sort_key(path: Path) -> tuple[int, str]:
+    order = VARIANT_ORDER.get(path.parent.relative_to(DOCS / "assembly").as_posix(), [])
+    name = path.stem if path.is_file() else path.name
+    return (order.index(name) if name in order else len(order), name)
 
 
 def section_sort_key(path: Path) -> tuple[int, str]:
@@ -122,23 +140,32 @@ def build_nav_lines() -> list[str]:
         lines.append("  - Assembly:")
         for section in sorted((p for p in assembly_dir.iterdir() if p.is_dir()), key=section_sort_key):
             md_files = sorted(section.glob("*.md"), key=page_sort_key)
-            if not md_files:
+            primary_pages = [p for p in md_files if p.name in PRIMARY_PAGE_ORDER]
+            variants = sorted(
+                [p for p in md_files if is_variant_page(p)]
+                + [p for p in section.iterdir() if is_variant_group(p)],
+                key=variant_sort_key,
+            )
+            if not primary_pages and not variants:
                 continue
 
             lines.append(f"      - {section_title(section.name)}:")
-
-            primary_pages = [p for p in md_files if p.name in PRIMARY_PAGE_ORDER]
-            variant_pages = [p for p in md_files if is_variant_page(p)]
 
             for page in primary_pages:
                 rel = page.relative_to(DOCS).as_posix()
                 lines.append(f"          - {page_label(page)}: {rel}")
 
-            if variant_pages:
+            if variants:
                 lines.append("          - Variants:")
-                for page in variant_pages:
-                    rel = page.relative_to(DOCS).as_posix()
-                    lines.append(f"              - {page_label(page)}: {rel}")
+                for variant in variants:
+                    if variant.is_dir():
+                        lines.append(f"              - {page_label(variant)}:")
+                        for page in sorted(variant.glob("*.md"), key=variant_sort_key):
+                            rel = page.relative_to(DOCS).as_posix()
+                            lines.append(f"                  - {page_label(page)}: {rel}")
+                    else:
+                        rel = variant.relative_to(DOCS).as_posix()
+                        lines.append(f"              - {page_label(variant)}: {rel}")
 
     return lines
 
