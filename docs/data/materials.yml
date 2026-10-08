@@ -108,20 +108,25 @@ components:
     label: Railgun Bottom Rail, 5 cm
     image: shroud/railgun-bottom-rail-5cm.png
     note: Optional. Fit at most one bottom rail length.
+    color: accent-2
   RG_BottomRail_10cm:
     label: Railgun Bottom Rail, 10 cm
     image: shroud/railgun-bottom-rail-10cm.png
     note: Optional. Fit at most one bottom rail length.
+    color: accent-2
   RG_BottomRail_15cm:
     label: Railgun Bottom Rail, 15 cm
     image: shroud/railgun-bottom-rail-15cm.png
     note: Optional. Fit at most one bottom rail length.
+    color: accent-2
   RG_MainBody:
     label: Railgun Main Body
     image: shroud/railgun-main-body.png
+    color: main
   RG_TopRail:
     label: Railgun Top Rail
     image: shroud/railgun-top-rail.png
+    color: main
   RGB_Base:
     label: Bipod Shroud Base
     image: shroud/bipod-step-01_picture10.png
@@ -198,6 +203,10 @@ hardware:
     label: "3/32 inch Dowel, 1/4 inch"
   heat_set_insert_6_32:
     label: "6-32 Heat Set Insert"
+  heat_set_m3x5x4:
+    label: "M3x5x4 Heat Set Insert"
+  m3_button_head_8mm:
+    label: "M3 Button Head Screw, 8 mm"
   m3_socket_head_8mm:
     label: "M3 Socket Head Screw, 8 mm"
   nut_10_32:
@@ -272,8 +281,8 @@ sections:
           - RG_BottomRail_10cm
           - RG_BottomRail_15cm
         hardware:
-          - screw_6_32_phillips: 3
-          - screw_6_32_socket_head: 5
+          - heat_set_m3x5x4: 10
+          - m3_button_head_8mm: 8
 
       bipod-sub-assembly:
         components:

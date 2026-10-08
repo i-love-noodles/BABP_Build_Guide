@@ -565,6 +565,14 @@ Optional. Fit at most one bottom rail length.
 </div>
 
 <div class="material-card" markdown>
+**M3x5x4 Heat Set Insert**
+</div>
+
+<div class="material-card" markdown>
+**M3 Button Head Screw, 8 mm**
+</div>
+
+<div class="material-card" markdown>
 **M3 Socket Head Screw, 8 mm**
 </div>
 

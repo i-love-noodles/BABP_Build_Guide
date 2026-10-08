@@ -185,7 +185,10 @@ components:
     label: Example Part
     image: example/example-part.png
     note: Optional clarification shown on its card.
+    color: main
 ```
+
+`color` is optional metadata naming the part's print colour slot: `main`, `accent-1`, or `accent-2`. It is not shown on the site.
 
 Image paths are relative to `docs/media/`. Prefer an isolated baseline render. A focused contextual image is acceptable when no isolated render exists. Do not reuse an overall assembly image for unrelated cards merely to satisfy validation.
 

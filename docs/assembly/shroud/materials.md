@@ -63,11 +63,11 @@ Optional. Fit at most one bottom rail length.
 
 <div class="material-grid" markdown>
 <div class="material-card" markdown>
-**6-32 Phillips Screw** × 3
+**M3x5x4 Heat Set Insert** × 10
 </div>
 
 <div class="material-card" markdown>
-**6-32 Socket Head Screw** × 5
+**M3 Button Head Screw, 8 mm** × 8
 </div>
 
 </div>
