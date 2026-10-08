@@ -104,21 +104,24 @@ components:
   ReleaseNub:
     label: Release Nub
     image: stock-magwell/stock-magwell-step-01_picture7.png
-  RG_Base:
-    label: Railgun Base
-    image: shroud/railgun-step-01_picture2.png
-  RG_BottomRail:
-    label: Railgun Bottom Rail
-    image: shroud/railgun-step-01_picture3.png
-  RG_BottomSupportBar:
-    label: Railgun Bottom Support Bar
-    image: shroud/railgun-step-01_picture5.png
+  RG_BottomRail_5cm:
+    label: Railgun Bottom Rail, 5 cm
+    image: shroud/railgun-bottom-rail-5cm.png
+    note: Optional. Fit at most one bottom rail length.
+  RG_BottomRail_10cm:
+    label: Railgun Bottom Rail, 10 cm
+    image: shroud/railgun-bottom-rail-10cm.png
+    note: Optional. Fit at most one bottom rail length.
+  RG_BottomRail_15cm:
+    label: Railgun Bottom Rail, 15 cm
+    image: shroud/railgun-bottom-rail-15cm.png
+    note: Optional. Fit at most one bottom rail length.
   RG_MainBody:
     label: Railgun Main Body
-    image: shroud/railgun-step-01_picture1.png
-  RG_TopSupportBar:
-    label: Railgun Top Support Bar
-    image: shroud/railgun-step-01_picture4.png
+    image: shroud/railgun-main-body.png
+  RG_TopRail:
+    label: Railgun Top Rail
+    image: shroud/railgun-top-rail.png
   RGB_Base:
     label: Bipod Shroud Base
     image: shroud/bipod-step-01_picture10.png
@@ -264,10 +267,10 @@ sections:
       railgun:
         components:
           - RG_MainBody
-          - RG_Base
-          - RG_TopSupportBar
-          - RG_BottomSupportBar
-          - RG_BottomRail
+          - RG_TopRail
+          - RG_BottomRail_5cm
+          - RG_BottomRail_10cm
+          - RG_BottomRail_15cm
         hardware:
           - screw_6_32_phillips: 3
           - screw_6_32_socket_head: 5

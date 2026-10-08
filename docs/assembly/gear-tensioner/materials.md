@@ -153,8 +153,8 @@ This page is generated from `docs/data/materials.yml`.
 <div class="material-card" markdown>
 **Railgun Main Body**
 
-  <a href="../../../media/shroud/railgun-step-01_picture1.png" class="glightbox" data-type="image">
-    <img src="../../../media/shroud/railgun-step-01_picture1.png" alt="Reference image for Railgun Main Body" loading="lazy">
+  <a href="../../../media/shroud/railgun-main-body.png" class="glightbox" data-type="image">
+    <img src="../../../media/shroud/railgun-main-body.png" alt="Reference image for Railgun Main Body" loading="lazy">
   </a>
 </div>
 

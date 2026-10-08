@@ -14,41 +14,47 @@ This page is generated from `docs/data/materials.yml`.
 <div class="material-card" markdown>
 **Railgun Main Body**
 
-  <a href="../../../media/shroud/railgun-step-01_picture1.png" class="glightbox" data-type="image">
-    <img src="../../../media/shroud/railgun-step-01_picture1.png" alt="Reference image for Railgun Main Body" loading="lazy">
+  <a href="../../../media/shroud/railgun-main-body.png" class="glightbox" data-type="image">
+    <img src="../../../media/shroud/railgun-main-body.png" alt="Reference image for Railgun Main Body" loading="lazy">
   </a>
 </div>
 
 <div class="material-card" markdown>
-**Railgun Base**
+**Railgun Top Rail**
 
-  <a href="../../../media/shroud/railgun-step-01_picture2.png" class="glightbox" data-type="image">
-    <img src="../../../media/shroud/railgun-step-01_picture2.png" alt="Reference image for Railgun Base" loading="lazy">
+  <a href="../../../media/shroud/railgun-top-rail.png" class="glightbox" data-type="image">
+    <img src="../../../media/shroud/railgun-top-rail.png" alt="Reference image for Railgun Top Rail" loading="lazy">
   </a>
 </div>
 
 <div class="material-card" markdown>
-**Railgun Top Support Bar**
+**Railgun Bottom Rail, 5 cm**
 
-  <a href="../../../media/shroud/railgun-step-01_picture4.png" class="glightbox" data-type="image">
-    <img src="../../../media/shroud/railgun-step-01_picture4.png" alt="Reference image for Railgun Top Support Bar" loading="lazy">
+  <a href="../../../media/shroud/railgun-bottom-rail-5cm.png" class="glightbox" data-type="image">
+    <img src="../../../media/shroud/railgun-bottom-rail-5cm.png" alt="Reference image for Railgun Bottom Rail, 5 cm" loading="lazy">
   </a>
+
+Optional. Fit at most one bottom rail length.
 </div>
 
 <div class="material-card" markdown>
-**Railgun Bottom Support Bar**
+**Railgun Bottom Rail, 10 cm**
 
-  <a href="../../../media/shroud/railgun-step-01_picture5.png" class="glightbox" data-type="image">
-    <img src="../../../media/shroud/railgun-step-01_picture5.png" alt="Reference image for Railgun Bottom Support Bar" loading="lazy">
+  <a href="../../../media/shroud/railgun-bottom-rail-10cm.png" class="glightbox" data-type="image">
+    <img src="../../../media/shroud/railgun-bottom-rail-10cm.png" alt="Reference image for Railgun Bottom Rail, 10 cm" loading="lazy">
   </a>
+
+Optional. Fit at most one bottom rail length.
 </div>
 
 <div class="material-card" markdown>
-**Railgun Bottom Rail**
+**Railgun Bottom Rail, 15 cm**
 
-  <a href="../../../media/shroud/railgun-step-01_picture3.png" class="glightbox" data-type="image">
-    <img src="../../../media/shroud/railgun-step-01_picture3.png" alt="Reference image for Railgun Bottom Rail" loading="lazy">
+  <a href="../../../media/shroud/railgun-bottom-rail-15cm.png" class="glightbox" data-type="image">
+    <img src="../../../media/shroud/railgun-bottom-rail-15cm.png" alt="Reference image for Railgun Bottom Rail, 15 cm" loading="lazy">
   </a>
+
+Optional. Fit at most one bottom rail length.
 </div>
 
 </div>
