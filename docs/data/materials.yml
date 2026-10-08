@@ -104,6 +104,37 @@ components:
   ReleaseNub:
     label: Release Nub
     image: stock-magwell/stock-magwell-step-01_picture7.png
+  MLOK_BottomRail_5cm:
+    label: MLOK Bottom Rail, 5 cm
+    image: shroud/mlok-bottom-rail-5cm.png
+    note: Optional. Fit at most one bottom rail length.
+    color: accent-2
+  MLOK_BottomRail_10cm:
+    label: MLOK Bottom Rail, 10 cm
+    image: shroud/mlok-bottom-rail-10cm.png
+    note: Optional. Fit at most one bottom rail length.
+    color: accent-2
+  MLOK_BottomRail_15cm:
+    label: MLOK Bottom Rail, 15 cm
+    image: shroud/mlok-bottom-rail-15cm.png
+    note: Optional. Fit at most one bottom rail length.
+    color: accent-2
+  MLOK_MainBody:
+    label: MLOK Long Main Body
+    image: shroud/mlok-long-main-body.png
+    color: main
+  MLOK_TopRail:
+    label: MLOK Long Top Rail
+    image: shroud/mlok-long-top-rail.png
+    color: main
+  MLOKShort_MainBody:
+    label: MLOK Short Main Body
+    image: shroud/mlok-short-main-body.png
+    color: main
+  MLOKShort_TopRail:
+    label: MLOK Short Top Rail
+    image: shroud/mlok-short-top-rail.png
+    color: main
   RG_BottomRail_5cm:
     label: Railgun Bottom Rail, 5 cm
     image: shroud/railgun-bottom-rail-5cm.png
@@ -314,6 +345,26 @@ sections:
         consumables:
           - loctite
 
+      mlok-long:
+        components:
+          - MLOK_MainBody
+          - MLOK_TopRail
+          - MLOK_BottomRail_5cm
+          - MLOK_BottomRail_10cm
+          - MLOK_BottomRail_15cm
+        hardware:
+          - heat_set_m3x5x4: 10
+          - m3_button_head_8mm: 8
+
+      mlok-short:
+        components:
+          - MLOKShort_MainBody
+          - MLOKShort_TopRail
+          - MLOK_BottomRail_5cm
+        hardware:
+          - heat_set_m3x5x4: 6
+          - m3_button_head_8mm: 4
+
   receiver:
     base:
       components:
@@ -365,6 +416,8 @@ sections:
         components:
           - RG_MainBody
           - RGB_MainBody
+          - MLOK_MainBody
+          - MLOKShort_MainBody
 
   prime-block:
     base:

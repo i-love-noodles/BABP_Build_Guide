@@ -308,7 +308,7 @@ The importer directly overwrites many pages and media files:
 5. Review the full diff for step boundaries, image placement, BOM images in procedures, orphaned media, encoding, and curated wording.
 6. Run `python scripts/dev.py check`.
 
-The importer still writes the original flat shroud layout (`shroud/bipod.md`, `shroud/bipod-sub-assembly.md`). The site has since moved those pages to `shroud/railgun-bipod/` and added `shroud/mlok.md`, so a rebuild would recreate the old files beside the new ones.
+The importer still writes the original flat shroud layout (`shroud/bipod.md`, `shroud/bipod-sub-assembly.md`). The site has since moved those pages to `shroud/railgun-bipod/` and added `shroud/mlok/`, so a rebuild would recreate the old files beside the new ones.
 
 Do not run the importer as a prerequisite for ordinary editing. Direct Markdown, YAML, and media edits are the normal maintenance path. `refs/extracted-media/placeholder-mapping.json` is import trace data, not a general authoring manifest.
 

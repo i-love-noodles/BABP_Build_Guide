@@ -166,4 +166,20 @@ This page is generated from `docs/data/materials.yml`.
   </a>
 </div>
 
+<div class="material-card" markdown>
+**MLOK Long Main Body**
+
+  <a href="../../../media/shroud/mlok-long-main-body.png" class="glightbox" data-type="image">
+    <img src="../../../media/shroud/mlok-long-main-body.png" alt="Reference image for MLOK Long Main Body" loading="lazy">
+  </a>
+</div>
+
+<div class="material-card" markdown>
+**MLOK Short Main Body**
+
+  <a href="../../../media/shroud/mlok-short-main-body.png" class="glightbox" data-type="image">
+    <img src="../../../media/shroud/mlok-short-main-body.png" alt="Reference image for MLOK Short Main Body" loading="lazy">
+  </a>
+</div>
+
 </div>

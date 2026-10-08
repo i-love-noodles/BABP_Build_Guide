@@ -28,6 +28,8 @@ VARIANT_TITLES = {
     "railgun": "Railgun Variant",
     "bipod-sub-assembly": "Railgun Bipod: Bipod Sub-Assembly",
     "bipod": "Railgun Bipod: Final Assembly",
+    "mlok-long": "MLOK Long Variant",
+    "mlok-short": "MLOK Short Variant",
     "dual-window": "Dual-Window Receiver",
     "shroud-selection": "Shroud Selection",
     "bolt-action": "Bolt Action",

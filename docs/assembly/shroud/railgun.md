@@ -9,10 +9,8 @@
 Install (10) M3x5x4 Heat Set Inserts into the Railgun Main Body, each flush with the surface:
 
 - 4 in the holes along the top.
-- 2 in the base end, the end face with the large round opening.
+- 2 in the base end.
 - 4 in the underside.
-
-The underside inserts hold the optional bottom rail. Install all four even if you are fitting a shorter rail or none: the hardware kit includes enough inserts, no holes are left empty, and you can add or change the rail later. Without a bottom rail, the minimum is the 6 top and base inserts.
 
 ![Exploded view of the Railgun Main Body with ten heat set inserts: four above the top holes, four below the underside, and two beside the base end](../../media/shroud/railgun-heat-sets-exploded.png)
 ![Railgun Main Body with the four top heat set inserts installed flush with the surface](../../media/shroud/railgun-heat-sets-top-installed.png)

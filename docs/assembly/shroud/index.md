@@ -9,4 +9,6 @@ The shroud has three variants:
 - Railgun Bipod Variant, built in two parts:
     1. [Bipod Sub-Assembly](railgun-bipod/bipod-sub-assembly.md)
     2. [Final Assembly](railgun-bipod/final-assembly.md)
-- [MLOK Variant](mlok.md), short or long
+- MLOK Variant, in two lengths:
+    - [Long](mlok/long.md)
+    - [Short](mlok/short.md)

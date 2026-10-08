@@ -72,6 +72,7 @@ SECTION_ORDER = [
 VARIANT_ORDER = {
     "shroud": ["railgun", "railgun-bipod", "mlok"],
     "shroud/railgun-bipod": ["bipod-sub-assembly", "final-assembly"],
+    "shroud/mlok": ["long", "short"],
 }
 
 

@@ -43,7 +43,9 @@ nav:
               - Railgun Bipod Variant:
                   - Bipod Sub-Assembly: assembly/shroud/railgun-bipod/bipod-sub-assembly.md
                   - Final Assembly: assembly/shroud/railgun-bipod/final-assembly.md
-              - MLOK Variant: assembly/shroud/mlok.md
+              - MLOK Variant:
+                  - Long: assembly/shroud/mlok/long.md
+                  - Short: assembly/shroud/mlok/short.md
       - Gear Tensioner Assembly:
           - Overview: assembly/gear-tensioner/index.md
           - Materials: assembly/gear-tensioner/materials.md
