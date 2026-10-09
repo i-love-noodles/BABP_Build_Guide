@@ -1,5 +1,8 @@
 # Railgun Bipod Variant Final Assembly
 
+!!! warning "Not yet updated for production"
+    This page still describes the beta railgun bipod. Parts, hardware, and steps may differ from the production shroud.
+
 ## Steps
 
 ### Step 1
