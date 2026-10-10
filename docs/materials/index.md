@@ -8,17 +8,55 @@ This catalog lists every material currently referenced by the assembly sections.
 <div class="material-card" markdown>
 **Stock**
 
-  <a href="../media/stock-magwell/stock-magwell-step-01_picture1.png" class="glightbox" data-type="image">
-    <img src="../media/stock-magwell/stock-magwell-step-01_picture1.png" alt="Reference image for Stock" loading="lazy">
+  <a href="../media/stock-magwell/stock.png" class="glightbox" data-type="image">
+    <img src="../media/stock-magwell/stock.png" alt="Reference image for Stock" loading="lazy">
   </a>
+</div>
+
+<div class="material-card" markdown>
+**Long Stock**
+
+  <a href="../media/stock-magwell/long-stock.png" class="glightbox" data-type="image">
+    <img src="../media/stock-magwell/long-stock.png" alt="Reference image for Long Stock" loading="lazy">
+  </a>
+</div>
+
+<div class="material-card" markdown>
+**Long Stock Butt**
+
+  <a href="../media/stock-magwell/long-stock-butt.png" class="glightbox" data-type="image">
+    <img src="../media/stock-magwell/long-stock-butt.png" alt="Reference image for Long Stock Butt" loading="lazy">
+  </a>
+</div>
+
+<div class="material-card" markdown>
+**Long Stock Butt Backplate**
+
+  <a href="../media/stock-magwell/long-stock-butt-backplate.png" class="glightbox" data-type="image">
+    <img src="../media/stock-magwell/long-stock-butt-backplate.png" alt="Reference image for Long Stock Butt Backplate" loading="lazy">
+  </a>
+
+Optional. Adds an accent or provides a rigid base for a TPU butt.
 </div>
 
 <div class="material-card" markdown>
 **Release**
 
-  <a href="../media/stock-magwell/stock-magwell-step-01_picture9.png" class="glightbox" data-type="image">
-    <img src="../media/stock-magwell/stock-magwell-step-01_picture9.png" alt="Reference image for Release" loading="lazy">
+  <a href="../media/stock-magwell/release.png" class="glightbox" data-type="image">
+    <img src="../media/stock-magwell/release.png" alt="Reference image for Release" loading="lazy">
   </a>
+
+Use Release, Pivot Release, or both.
+</div>
+
+<div class="material-card" markdown>
+**Pivot Release**
+
+  <a href="../media/stock-magwell/pivot-release.png" class="glightbox" data-type="image">
+    <img src="../media/stock-magwell/pivot-release.png" alt="Reference image for Pivot Release" loading="lazy">
+  </a>
+
+Use Release, Pivot Release, or both.
 </div>
 
 <div class="material-card" markdown>
@@ -216,8 +254,8 @@ This catalog lists every material currently referenced by the assembly sections.
 <div class="material-card" markdown>
 **Magwell**
 
-  <a href="../media/stock-magwell/stock-magwell-step-01_picture10.png" class="glightbox" data-type="image">
-    <img src="../media/stock-magwell/stock-magwell-step-01_picture10.png" alt="Reference image for Magwell" loading="lazy">
+  <a href="../media/stock-magwell/magwell.png" class="glightbox" data-type="image">
+    <img src="../media/stock-magwell/magwell.png" alt="Reference image for Magwell" loading="lazy">
   </a>
 </div>
 
@@ -304,8 +342,8 @@ This catalog lists every material currently referenced by the assembly sections.
 <div class="material-card" markdown>
 **Release Nub**
 
-  <a href="../media/stock-magwell/stock-magwell-step-01_picture7.png" class="glightbox" data-type="image">
-    <img src="../media/stock-magwell/stock-magwell-step-01_picture7.png" alt="Reference image for Release Nub" loading="lazy">
+  <a href="../media/stock-magwell/release-nub.png" class="glightbox" data-type="image">
+    <img src="../media/stock-magwell/release-nub.png" alt="Reference image for Release Nub" loading="lazy">
   </a>
 </div>
 
@@ -516,17 +554,19 @@ Optional. Fit at most one bottom rail length.
 <div class="material-card" markdown>
 **Stock Butt**
 
-  <a href="../media/stock-magwell/stock-magwell-step-01_picture3.png" class="glightbox" data-type="image">
-    <img src="../media/stock-magwell/stock-magwell-step-01_picture3.png" alt="Reference image for Stock Butt" loading="lazy">
+  <a href="../media/stock-magwell/stock-butt.png" class="glightbox" data-type="image">
+    <img src="../media/stock-magwell/stock-butt.png" alt="Reference image for Stock Butt" loading="lazy">
   </a>
 </div>
 
 <div class="material-card" markdown>
 **Stock Butt Backplate**
 
-  <a href="../media/stock-magwell/stock-magwell-step-01_picture2.png" class="glightbox" data-type="image">
-    <img src="../media/stock-magwell/stock-magwell-step-01_picture2.png" alt="Reference image for Stock Butt Backplate" loading="lazy">
+  <a href="../media/stock-magwell/stock-butt-backplate.png" class="glightbox" data-type="image">
+    <img src="../media/stock-magwell/stock-butt-backplate.png" alt="Reference image for Stock Butt Backplate" loading="lazy">
   </a>
+
+Optional. Adds an accent or provides a rigid base for a TPU butt.
 </div>
 
 <div class="material-card" markdown>
@@ -639,6 +679,14 @@ Optional. Fit at most one bottom rail length.
 </div>
 
 <div class="material-card" markdown>
+**M3 Socket Head Screw, 16 mm**
+</div>
+
+<div class="material-card" markdown>
+**3/16 inch Clevis Pin, 1-9/16 inch usable length**
+</div>
+
+<div class="material-card" markdown>
 **10-32 Nut**
 </div>
 
@@ -680,10 +728,6 @@ Optional. Fit at most one bottom rail length.
 
 <div class="material-card" markdown>
 **6-32 Phillips Screw, 5/16 inch**
-</div>
-
-<div class="material-card" markdown>
-**6-32 5/8" Phillips Screw**
 </div>
 
 <div class="material-card" markdown>

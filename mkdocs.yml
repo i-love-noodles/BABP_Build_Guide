@@ -9,6 +9,7 @@ theme:
     - navigation.sections
     - navigation.expand
     - content.code.copy
+    - content.tabs.link
     - search.suggest
     - search.highlight
 
@@ -20,6 +21,9 @@ markdown_extensions:
   - admonition
   - attr_list
   - md_in_html
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
   - tables
 
 extra_css:
