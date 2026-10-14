@@ -9,8 +9,11 @@ This guide walks through the complete BABP build, from selecting a configuration
 
 1. Review the [customization options](assembly/customization-options/index.md) and choose compatible variants.
 2. Use the [master materials catalog](materials/index.md) for identification, then use each assembly's materials page for quantities.
-3. Print and prepare all selected parts. Remove supports, clear holes, and test-fit interfaces before applying adhesive or threadlocker.
+3. Before slicing or printing, read the [Tensioner Block printing instructions](assembly/gear-tensioner/index.md#printing-the-tensioner-block): this part requires a print pause to capture a nut. Print and prepare all selected parts. Remove supports, clear holes, and test-fit interfaces before applying adhesive or threadlocker.
 4. Work through the assemblies in the order below. Keep completed sub-assemblies organized for final assembly.
+
+!!! warning "Print-pause required: Tensioner Block"
+    The [Tensioner Block](assembly/gear-tensioner/index.md#printing-the-tensioner-block) requires pausing the print, inserting one M5 square nut, and resuming the print to fully capture it. Have the nut ready and plan the pause before starting the print. The nut cannot be inserted after the print is complete.
 
 ## Recommended Build Order
 

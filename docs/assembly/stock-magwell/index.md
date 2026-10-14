@@ -4,11 +4,11 @@
 
 ## Overview
 
-Choose the regular or taller Long Stock, with its matching butt and optional backplate.
+Choose the regular or taller **Long Stock**, with its matching **butt** and optional **backplate**.
 
 Select **Regular Stock** or **Long Stock** in any image tab below to switch all matching tabs on this page. Shared instructions apply to both.
 
-Use the Lynx-style Release, Pivot Release, or both.
+Use the Lynx-style **Release**, **Pivot Release**, or both.
 
 The two clevis pins listed in the materials are installed during [Final Assembly](../final/index.md).
 
@@ -16,9 +16,9 @@ The two clevis pins listed in the materials are installed during [Final Assembly
 
 ### Step 1 — Glue the backplate (optional)
 
-The backplate adds an accent or provides a rigid base for a TPU butt. Use the backplate that matches your stock size.
+The **backplate** adds an accent or provides a rigid base for a TPU **butt**. Use the **backplate** that matches your **stock** size.
 
-Apply superglue to the backplate's ridge, then press the backplate and butt together. Clamp until the glue is fully set, generally after 5–15 minutes.
+Apply superglue to the **backplate**'s ridge, then press the **backplate** and **butt** together. Clamp until the glue is fully set, generally after 5–15 minutes.
 
 === "Regular Stock"
 
@@ -34,7 +34,7 @@ Apply superglue to the backplate's ridge, then press the backplate and butt toge
 
 ### Step 2 — Install the heat sets
 
-Install two M3x5x4 Heat Set Inserts flush in the stock, as shown.
+Install two M3x5x4 Heat Set Inserts flush in the **stock**, as shown.
 
 === "Regular Stock"
 
@@ -48,7 +48,7 @@ Install two M3x5x4 Heat Set Inserts flush in the stock, as shown.
 
 ### Step 3 — Install the Release Nub and spring
 
-Insert the Release Nub into the back of the stock with its angled front side facing down. Insert one 0.625" Compression Spring into the hole on the back of the Release Nub.
+Insert the **Release Nub** into the back of the **stock** with its angled front side facing down. Insert one 0.625" Compression Spring into the hole on the back of the **Release Nub**.
 
 === "Regular Stock"
 
@@ -62,7 +62,7 @@ Insert the Release Nub into the back of the stock with its angled front side fac
 
 ### Step 4 — Install the butt
 
-Fit the matching butt to the back of the stock and secure it with two M3 Socket Head Screws, 16 mm. If using a backplate, install the glued butt/backplate assembly.
+Fit the matching **butt** to the back of the **stock** and secure it with two M3 Socket Head Screws, 16 mm. If using a **backplate**, install the glued **butt/backplate** assembly.
 
 === "Regular Stock"
 
@@ -76,25 +76,25 @@ Fit the matching butt to the back of the stock and secure it with two M3 Socket 
 
 ### Step 5 — Check Release Nub movement
 
-Check that the Release Nub moves back and forth smoothly.
+Check that the **Release Nub** moves back and forth smoothly.
 
 ![Release Nub moving back and forth with the butt installed](../../media/stock-magwell/release-nub-movement.gif)
 
 ### Step 6 — Fit the releases to the magwell
 
-Use the Lynx-style Release, Pivot Release, or both.
+Use the Lynx-style **Release**, **Pivot Release**, or both.
 
 ![Release and Pivot Release aligned with the Magwell before installation](../../media/stock-magwell/magwell-releases-exploded.png)
 
 #### Lynx-style Release
 
-With the larger side facing down, spread open the Release's split side and slide it over the front of the Magwell until it closes back into place.
+With the larger side facing down, spread open the **Release**'s split side and slide it over the front of the **Magwell** until it closes back into place.
 
 ![Lynx-style Release fitted to the Magwell without Pivot Release](../../media/stock-magwell/magwell-lynx-release-installed.png)
 
 #### Pivot Release
 
-Position the Pivot Release as shown, then insert one 3/32" × 3/4" dowel pin through the side to secure it.
+Position the **Pivot Release** as shown, then insert one 3/32" × 3/4" dowel pin through the side to secure it.
 
 ![Pivot Release fitted to the Magwell without Lynx-style Release](../../media/stock-magwell/magwell-pivot-release-installed.png)
 
@@ -106,10 +106,10 @@ For both releases, complete both operations above.
 
 ### Step 7 — Slide the magwell into the stock
 
-Align the flanges on the Magwell with the grooves on your Stock or Long Stock, then slide the Magwell into the stock.
+Align the flanges on the **Magwell** with the grooves on your **Stock** or **Long Stock**, then slide the **Magwell** into the **stock**.
 
 !!! warning "Engage the flanges in the grooves"
-    The Magwell's flanges must slide inside the stock's grooves.
+    The **Magwell**'s flanges must slide inside the **stock**'s grooves.
 
 === "Regular Stock"
 
@@ -126,7 +126,7 @@ Align the flanges on the Magwell with the grooves on your Stock or Long Stock, t
 #### If using Pivot Release
 
 !!! warning "Seat the Pivot Release end in the notch"
-    As you slide the Magwell into place, make sure the end of the Pivot Release sits in the notch on the Release Nub.
+    As you slide the **Magwell** into place, make sure the end of the **Pivot Release** sits in the notch on the **Release Nub**.
 
 ![Arrow highlighting the Pivot Release end seated in the Release Nub notch](../../media/stock-magwell/pivot-release-nub-notch-closeup.png)
 
@@ -144,6 +144,6 @@ Align the flanges on the Magwell with the grooves on your Stock or Long Stock, t
 
 ### Step 8 — Check release operation
 
-Push the Lynx-style Release or pull the Pivot Release. Check that the Release Nub retracts into the Magwell and returns when you let go. If both releases are fitted, check each one.
+Push the Lynx-style **Release** or pull the **Pivot Release**. Check that the **Release Nub** retracts into the **Magwell** and returns when you let go. If both releases are fitted, check each one.
 
 ![Release operation check showing the Release Nub retracting and returning](../../media/stock-magwell/release-function-check.gif)

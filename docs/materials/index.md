@@ -68,10 +68,10 @@ Use Release, Pivot Release, or both.
 </div>
 
 <div class="material-card" markdown>
-**BarrelGear**
+**Barrel Gear**
 
-  <a href="../media/gear-tensioner/gear-tensioner-step-06_picture3.png" class="glightbox" data-type="image">
-    <img src="../media/gear-tensioner/gear-tensioner-step-06_picture3.png" alt="Reference image for BarrelGear" loading="lazy">
+  <a href="../media/gear-tensioner/barrel-gear.png" class="glightbox" data-type="image">
+    <img src="../media/gear-tensioner/barrel-gear.png" alt="Reference image for Barrel Gear" loading="lazy">
   </a>
 </div>
 
@@ -174,16 +174,16 @@ Use Release, Pivot Release, or both.
 <div class="material-card" markdown>
 **Front Connector Base**
 
-  <a href="../media/gear-tensioner/gear-tensioner-step-08_picture1.png" class="glightbox" data-type="image">
-    <img src="../media/gear-tensioner/gear-tensioner-step-08_picture1.png" alt="Reference image for Front Connector Base" loading="lazy">
+  <a href="../media/gear-tensioner/front-connector-base.png" class="glightbox" data-type="image">
+    <img src="../media/gear-tensioner/front-connector-base.png" alt="Reference image for Front Connector Base" loading="lazy">
   </a>
 </div>
 
 <div class="material-card" markdown>
 **Front Connector Cap**
 
-  <a href="../media/gear-tensioner/gear-tensioner-step-06_picture1.png" class="glightbox" data-type="image">
-    <img src="../media/gear-tensioner/gear-tensioner-step-06_picture1.png" alt="Reference image for Front Connector Cap" loading="lazy">
+  <a href="../media/gear-tensioner/front-connector-cap.png" class="glightbox" data-type="image">
+    <img src="../media/gear-tensioner/front-connector-cap.png" alt="Reference image for Front Connector Cap" loading="lazy">
   </a>
 </div>
 
@@ -214,8 +214,8 @@ Use Release, Pivot Release, or both.
 <div class="material-card" markdown>
 **Inner Gear**
 
-  <a href="../media/gear-tensioner/gear-tensioner-step-04_picture3.png" class="glightbox" data-type="image">
-    <img src="../media/gear-tensioner/gear-tensioner-step-04_picture3.png" alt="Reference image for Inner Gear" loading="lazy">
+  <a href="../media/gear-tensioner/inner-gear.png" class="glightbox" data-type="image">
+    <img src="../media/gear-tensioner/inner-gear.png" alt="Reference image for Inner Gear" loading="lazy">
   </a>
 </div>
 
@@ -236,18 +236,20 @@ Use Release, Pivot Release, or both.
 </div>
 
 <div class="material-card" markdown>
-**Lock Block**
+**Barrel Lock Block**
 
-  <a href="../media/gear-tensioner/gear-tensioner-step-10_picture3.png" class="glightbox" data-type="image">
-    <img src="../media/gear-tensioner/gear-tensioner-step-10_picture3.png" alt="Reference image for Lock Block" loading="lazy">
+  <a href="../media/gear-tensioner/barrel-lock-block.png" class="glightbox" data-type="image">
+    <img src="../media/gear-tensioner/barrel-lock-block.png" alt="Reference image for Barrel Lock Block" loading="lazy">
   </a>
+
+Two required.
 </div>
 
 <div class="material-card" markdown>
 **Lock Block Cap**
 
-  <a href="../media/gear-tensioner/gear-tensioner-step-10_picture4.png" class="glightbox" data-type="image">
-    <img src="../media/gear-tensioner/gear-tensioner-step-10_picture4.png" alt="Reference image for Lock Block Cap" loading="lazy">
+  <a href="../media/gear-tensioner/lock-block-cap.png" class="glightbox" data-type="image">
+    <img src="../media/gear-tensioner/lock-block-cap.png" alt="Reference image for Lock Block Cap" loading="lazy">
   </a>
 </div>
 
@@ -268,18 +270,10 @@ Use Release, Pivot Release, or both.
 </div>
 
 <div class="material-card" markdown>
-**Nut Cap**
-
-  <a href="../media/gear-tensioner/gear-tensioner-step-07_picture2.png" class="glightbox" data-type="image">
-    <img src="../media/gear-tensioner/gear-tensioner-step-07_picture2.png" alt="Reference image for Nut Cap" loading="lazy">
-  </a>
-</div>
-
-<div class="material-card" markdown>
 **Outer Gear**
 
-  <a href="../media/gear-tensioner/gear-tensioner-step-06_picture5.png" class="glightbox" data-type="image">
-    <img src="../media/gear-tensioner/gear-tensioner-step-06_picture5.png" alt="Reference image for Outer Gear" loading="lazy">
+  <a href="../media/gear-tensioner/outer-gear.png" class="glightbox" data-type="image">
+    <img src="../media/gear-tensioner/outer-gear.png" alt="Reference image for Outer Gear" loading="lazy">
   </a>
 </div>
 
@@ -485,6 +479,8 @@ Optional. Fit at most one bottom rail length.
   <a href="../media/shroud/bipod-step-01_picture11.png" class="glightbox" data-type="image">
     <img src="../media/shroud/bipod-step-01_picture11.png" alt="Reference image for Bipod Shroud Main Body" loading="lazy">
   </a>
+
+Awaiting a production update; the current render and bipod assembly instructions are from the beta.
 </div>
 
 <div class="material-card" markdown>
@@ -530,9 +526,11 @@ Optional. Fit at most one bottom rail length.
 <div class="material-card" markdown>
 **Side Gear**
 
-  <a href="../media/gear-tensioner/gear-tensioner-step-06_picture4.png" class="glightbox" data-type="image">
-    <img src="../media/gear-tensioner/gear-tensioner-step-06_picture4.png" alt="Reference image for Side Gear" loading="lazy">
+  <a href="../media/gear-tensioner/side-gear.png" class="glightbox" data-type="image">
+    <img src="../media/gear-tensioner/side-gear.png" alt="Reference image for Side Gear" loading="lazy">
   </a>
+
+Two required.
 </div>
 
 <div class="material-card" markdown>
@@ -572,9 +570,11 @@ Optional. Adds an accent or provides a rigid base for a TPU butt.
 <div class="material-card" markdown>
 **Tensioner Block**
 
-  <a href="../media/gear-tensioner/gear-tensioner-step-07_picture1.png" class="glightbox" data-type="image">
-    <img src="../media/gear-tensioner/gear-tensioner-step-07_picture1.png" alt="Reference image for Tensioner Block" loading="lazy">
+  <a href="../media/gear-tensioner/tensioner-block-inset.png" class="glightbox" data-type="image">
+    <img src="../media/gear-tensioner/tensioner-block-inset.png" alt="Reference image for Tensioner Block" loading="lazy">
   </a>
+
+Requires a print pause to capture one M5 square nut. Have the nut ready and read the printing instructions before slicing; it cannot be inserted after printing.
 </div>
 
 <div class="material-card" markdown>
@@ -647,10 +647,6 @@ Optional. Adds an accent or provides a rigid base for a TPU butt.
 
 <div class="material-grid" markdown>
 <div class="material-card" markdown>
-**6-32 Socket Head Bolt, 5/8 inch**
-</div>
-
-<div class="material-card" markdown>
 **3/32 inch Dowel**
 </div>
 
@@ -683,11 +679,23 @@ Optional. Adds an accent or provides a rigid base for a TPU butt.
 </div>
 
 <div class="material-card" markdown>
-**3/16 inch Clevis Pin, 1-9/16 inch usable length**
+**M3 Plastic-Head Knurled Thumbscrew, 12 mm**
 </div>
 
 <div class="material-card" markdown>
-**10-32 Nut**
+**M5 Thin-Profile Square Nut, 2.7 mm thick**
+</div>
+
+<div class="material-card" markdown>
+**M5 Button Head Screw, 20 mm**
+</div>
+
+<div class="material-card" markdown>
+**M5 Washer**
+</div>
+
+<div class="material-card" markdown>
+**3/16 inch Clevis Pin, 1-9/16 inch usable length**
 </div>
 
 <div class="material-card" markdown>
@@ -715,19 +723,11 @@ Optional. Adds an accent or provides a rigid base for a TPU butt.
 </div>
 
 <div class="material-card" markdown>
-**10-32 Oval Head Screw, 1-1/4 inch**
-</div>
-
-<div class="material-card" markdown>
 **1/4-20 Screw, 3/8 inch**
 </div>
 
 <div class="material-card" markdown>
 **6-32 Phillips Head Screw, 2 inch**
-</div>
-
-<div class="material-card" markdown>
-**6-32 Phillips Screw, 5/16 inch**
 </div>
 
 <div class="material-card" markdown>
@@ -744,14 +744,6 @@ Optional. Adds an accent or provides a rigid base for a TPU butt.
 
 <div class="material-card" markdown>
 **Bipod Lock Spring**
-</div>
-
-<div class="material-card" markdown>
-**6-32 Thumbscrew**
-</div>
-
-<div class="material-card" markdown>
-**Washer**
 </div>
 
 </div>

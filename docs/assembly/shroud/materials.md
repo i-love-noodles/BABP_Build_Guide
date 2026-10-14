@@ -167,6 +167,8 @@ Optional. Fit at most one bottom rail length.
   <a href="../../../media/shroud/bipod-step-01_picture11.png" class="glightbox" data-type="image">
     <img src="../../../media/shroud/bipod-step-01_picture11.png" alt="Reference image for Bipod Shroud Main Body" loading="lazy">
   </a>
+
+Awaiting a production update; the current render and bipod assembly instructions are from the beta.
 </div>
 
 <div class="material-card" markdown>

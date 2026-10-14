@@ -27,7 +27,8 @@ components:
   Barrel:
     image: prime-block/common-assembly-step-01_picture14.png
   BarrelGear:
-    image: gear-tensioner/gear-tensioner-step-06_picture3.png
+    label: Barrel Gear
+    image: gear-tensioner/barrel-gear.png
   Bearing_623:
     label: 623 POM Bearing
     image: prime-block/common-assembly-step-01_picture2.png
@@ -65,10 +66,10 @@ components:
     image: final/final-step-02_picture5.png
   FrontConnectorBase:
     label: Front Connector Base
-    image: gear-tensioner/gear-tensioner-step-08_picture1.png
+    image: gear-tensioner/front-connector-base.png
   FrontConnectorCap:
     label: Front Connector Cap
-    image: gear-tensioner/gear-tensioner-step-06_picture1.png
+    image: gear-tensioner/front-connector-cap.png
   GearTensionerAssembly:
     label: Gear Tensioner Assembly
     image: final/final-step-02_picture3.png
@@ -79,7 +80,7 @@ components:
     image: prime-block/dual-straight-pull-step-01_picture3.png
   InnerGear:
     label: Inner Gear
-    image: gear-tensioner/gear-tensioner-step-04_picture3.png
+    image: gear-tensioner/inner-gear.png
   LeftLeg:
     label: Left Leg
     image: shroud/bipod-sub-assembly-step-01_picture6.png
@@ -87,23 +88,21 @@ components:
     label: Left Lock Nub
     image: shroud/bipod-sub-assembly-step-01_picture11.png
   LockBlock:
-    label: Lock Block
-    image: gear-tensioner/gear-tensioner-step-10_picture3.png
+    label: Barrel Lock Block
+    image: gear-tensioner/barrel-lock-block.png
+    note: Two required.
   LockBlockCap:
     label: Lock Block Cap
-    image: gear-tensioner/gear-tensioner-step-10_picture4.png
+    image: gear-tensioner/lock-block-cap.png
   Magwell:
     image: stock-magwell/magwell.png
     color: main
   MidBody:
     label: Mid Body
     image: final/final-step-02_picture10.png
-  NutCap:
-    label: Nut Cap
-    image: gear-tensioner/gear-tensioner-step-07_picture2.png
   OuterGear:
     label: Outer Gear
-    image: gear-tensioner/gear-tensioner-step-06_picture5.png
+    image: gear-tensioner/outer-gear.png
   PlungerHead:
     label: Plunger Head
     image: core/plunger-sub-assembly-step-02_picture1.png
@@ -193,6 +192,7 @@ components:
   RGB_MainBody:
     label: Bipod Shroud Main Body
     image: shroud/bipod-step-01_picture11.png
+    note: Awaiting a production update; the current render and bipod assembly instructions are from the beta.
   RGB_TopSupportBar:
     label: Bipod Shroud Top Support Bar
     image: shroud/bipod-step-01_picture2.png
@@ -208,7 +208,8 @@ components:
     image: receiver/receiver-step-01_picture9.png
   SideGear:
     label: Side Gear
-    image: gear-tensioner/gear-tensioner-step-06_picture4.png
+    image: gear-tensioner/side-gear.png
+    note: Two required.
   Spring:
     image: core/plunger-sub-assembly-step-02_picture2.png
   SpringBase:
@@ -225,7 +226,8 @@ components:
     color: accent-1
   TensionerBlock:
     label: Tensioner Block
-    image: gear-tensioner/gear-tensioner-step-07_picture1.png
+    image: gear-tensioner/tensioner-block-inset.png
+    note: Requires a print pause to capture one M5 square nut. Have the nut ready and read the printing instructions before slicing; it cannot be inserted after printing.
   TransferBar:
     label: Transfer Bar
     image: loader/loader-step-02_picture5.png
@@ -250,8 +252,6 @@ components:
     image: turnaround/turnaround-step-02_picture11.png
 
 hardware:
-  bolt_6_32_5_8_socket:
-    label: "6-32 Socket Head Bolt, 5/8 inch"
   dowel_3_32:
     label: "3/32 inch Dowel"
   dowel_3_32_3_4:
@@ -268,10 +268,16 @@ hardware:
     label: "M3 Socket Head Screw, 8 mm"
   m3_socket_head_16mm:
     label: "M3 Socket Head Screw, 16 mm"
+  m3_thumbscrew_12mm:
+    label: "M3 Plastic-Head Knurled Thumbscrew, 12 mm"
+  m5_square_nut_2_7mm:
+    label: "M5 Thin-Profile Square Nut, 2.7 mm thick"
+  m5_button_head_20mm:
+    label: "M5 Button Head Screw, 20 mm"
+  washer_m5:
+    label: "M5 Washer"
   clevis_pin_3_16_1_9_16:
     label: "3/16 inch Clevis Pin, 1-9/16 inch usable length"
-  nut_10_32:
-    label: "10-32 Nut"
   nut_6_32:
     label: "6-32 Nut"
   oring_016:
@@ -284,14 +290,10 @@ hardware:
     label: "8 mm PTFE Tube"
   quick_release_pin:
     label: "Quick-Release Pin"
-  screw_10_32_1_1_4_oval:
-    label: "10-32 Oval Head Screw, 1-1/4 inch"
   screw_1_4_20_3_8:
     label: "1/4-20 Screw, 3/8 inch"
   screw_6_32_2in_phillips:
     label: "6-32 Phillips Head Screw, 2 inch"
-  screw_6_32_5_16_phillips:
-    label: "6-32 Phillips Screw, 5/16 inch"
   screw_6_32_phillips:
     label: "6-32 Phillips Screw"
   screw_6_32_socket_head:
@@ -300,11 +302,6 @@ hardware:
     label: "0.625\" Compression Spring"
   spring_bipod_lock:
     label: "Bipod Lock Spring"
-  thumbscrew_6_32:
-    label: "6-32 Thumbscrew"
-  washer_generic:
-    label: "Washer"
-
 consumables:
   loctite:
     label: "Loctite"
@@ -431,7 +428,6 @@ sections:
         - FrontConnectorCap
         - FrontConnectorBase
         - TensionerBlock
-        - NutCap
         - LockBlock
         - LockBlockCap
         - BarrelGear
@@ -440,14 +436,13 @@ sections:
         - InnerGear
       hardware:
         - dowel_3_32_3_4: 2
-        - nut_10_32: 2
-        - screw_10_32_1_1_4_oval: 1
-        - heat_set_insert_6_32: 1
-        - washer_generic: 1
-        - nut_6_32: 2
-        - bolt_6_32_5_8_socket: 2
-        - screw_6_32_5_16_phillips: 4
-        - thumbscrew_6_32: 2
+        - m5_square_nut_2_7mm: 2
+        - m5_button_head_20mm: 1
+        - heat_set_m3x5x4: 6
+        - washer_m5: 1
+        - m3_socket_head_16mm: 2
+        - m3_button_head_8mm: 4
+        - m3_thumbscrew_12mm: 2
       consumables:
         - superglue
         - lubricant_light
