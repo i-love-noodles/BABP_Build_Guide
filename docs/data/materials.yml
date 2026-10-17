@@ -74,7 +74,7 @@ components:
     label: Gear Tensioner Assembly
     image: final/final-step-02_picture3.png
   Grip:
-    image: receiver/receiver-step-01_picture3.png
+    image: receiver/grip.png
   HandleHead:
     label: Handle Head
     image: prime-block/dual-straight-pull-step-01_picture3.png
@@ -118,7 +118,17 @@ components:
   Pusher:
     image: loader/loader-step-02_picture3.png
   Receiver:
-    image: receiver/receiver-step-01_picture2.png
+    label: Left Window Receiver
+    image: receiver/receiver-left-window.png
+    note: Choose one receiver variant.
+  ReceiverRightWindow:
+    label: Right Window Receiver
+    image: receiver/receiver-right-window.png
+    note: Choose one receiver variant.
+  ReceiverDualWindow:
+    label: Dual Window Receiver
+    image: receiver/receiver-dual-window.png
+    note: Choose one receiver variant.
   ReceiverAssembly:
     label: Receiver Assembly
     image: final/final-step-02_picture4.png
@@ -205,7 +215,7 @@ components:
   SCAR:
     image: final/final-step-13_picture1.png
   Sear:
-    image: receiver/receiver-step-01_picture9.png
+    image: receiver/sear.png
   SideGear:
     label: Side Gear
     image: gear-tensioner/side-gear.png
@@ -235,10 +245,11 @@ components:
     label: Transfer Bar Adapter
     image: loader/loader-step-02_picture4.png
   Trigger:
-    image: receiver/receiver-step-01_picture8.png
+    image: receiver/trigger.png
   TriggerGuard:
     label: Trigger Guard
-    image: receiver/receiver-step-01_picture1.png
+    image: receiver/trigger-guard.png
+    note: Optional.
   TubeHolder:
     label: Tube Holder
     image: turnaround/turnaround-step-02_picture4.png
@@ -286,8 +297,6 @@ hardware:
     label: "127 O-Ring"
   oring_202:
     label: "202 O-Ring"
-  ptfe_tube_8mm:
-    label: "8 mm PTFE Tube"
   quick_release_pin:
     label: "Quick-Release Pin"
   screw_1_4_20_3_8:
@@ -405,22 +414,29 @@ sections:
   receiver:
     base:
       components:
-        - Receiver
         - Trigger
         - Sear
         - Grip
         - TriggerGuard
       hardware:
-        - screw_6_32_phillips: 2
-        - dowel_3_32_quarter: 3
+        - m3_socket_head_16mm: 2
+        - heat_set_m3x5x4: 2
+        - dowel_3_32_3_4: 3
         - spring_0_625: 1
-        - ptfe_tube_8mm: 2
       consumables:
         - superglue
     variants:
+      left-window:
+        components:
+          - Receiver
+      right-window:
+        components:
+          - ReceiverRightWindow
       dual-window:
+        components:
+          - ReceiverDualWindow
         hardware:
-          - dowel_3_32_quarter: 1
+          - dowel_3_32_3_4: 1
 
   gear-tensioner:
     base:

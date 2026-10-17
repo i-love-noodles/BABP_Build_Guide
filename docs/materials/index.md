@@ -198,8 +198,8 @@ Use Release, Pivot Release, or both.
 <div class="material-card" markdown>
 **Grip**
 
-  <a href="../media/receiver/receiver-step-01_picture3.png" class="glightbox" data-type="image">
-    <img src="../media/receiver/receiver-step-01_picture3.png" alt="Reference image for Grip" loading="lazy">
+  <a href="../media/receiver/grip.png" class="glightbox" data-type="image">
+    <img src="../media/receiver/grip.png" alt="Reference image for Grip" loading="lazy">
   </a>
 </div>
 
@@ -318,11 +318,33 @@ Two required.
 </div>
 
 <div class="material-card" markdown>
-**Receiver**
+**Left Window Receiver**
 
-  <a href="../media/receiver/receiver-step-01_picture2.png" class="glightbox" data-type="image">
-    <img src="../media/receiver/receiver-step-01_picture2.png" alt="Reference image for Receiver" loading="lazy">
+  <a href="../media/receiver/receiver-left-window.png" class="glightbox" data-type="image">
+    <img src="../media/receiver/receiver-left-window.png" alt="Reference image for Left Window Receiver" loading="lazy">
   </a>
+
+Choose one receiver variant.
+</div>
+
+<div class="material-card" markdown>
+**Right Window Receiver**
+
+  <a href="../media/receiver/receiver-right-window.png" class="glightbox" data-type="image">
+    <img src="../media/receiver/receiver-right-window.png" alt="Reference image for Right Window Receiver" loading="lazy">
+  </a>
+
+Choose one receiver variant.
+</div>
+
+<div class="material-card" markdown>
+**Dual Window Receiver**
+
+  <a href="../media/receiver/receiver-dual-window.png" class="glightbox" data-type="image">
+    <img src="../media/receiver/receiver-dual-window.png" alt="Reference image for Dual Window Receiver" loading="lazy">
+  </a>
+
+Choose one receiver variant.
 </div>
 
 <div class="material-card" markdown>
@@ -518,8 +540,8 @@ Awaiting a production update; the current render and bipod assembly instructions
 <div class="material-card" markdown>
 **Sear**
 
-  <a href="../media/receiver/receiver-step-01_picture9.png" class="glightbox" data-type="image">
-    <img src="../media/receiver/receiver-step-01_picture9.png" alt="Reference image for Sear" loading="lazy">
+  <a href="../media/receiver/sear.png" class="glightbox" data-type="image">
+    <img src="../media/receiver/sear.png" alt="Reference image for Sear" loading="lazy">
   </a>
 </div>
 
@@ -596,17 +618,19 @@ Requires a print pause to capture one M5 square nut. Have the nut ready and read
 <div class="material-card" markdown>
 **Trigger**
 
-  <a href="../media/receiver/receiver-step-01_picture8.png" class="glightbox" data-type="image">
-    <img src="../media/receiver/receiver-step-01_picture8.png" alt="Reference image for Trigger" loading="lazy">
+  <a href="../media/receiver/trigger.png" class="glightbox" data-type="image">
+    <img src="../media/receiver/trigger.png" alt="Reference image for Trigger" loading="lazy">
   </a>
 </div>
 
 <div class="material-card" markdown>
 **Trigger Guard**
 
-  <a href="../media/receiver/receiver-step-01_picture1.png" class="glightbox" data-type="image">
-    <img src="../media/receiver/receiver-step-01_picture1.png" alt="Reference image for Trigger Guard" loading="lazy">
+  <a href="../media/receiver/trigger-guard.png" class="glightbox" data-type="image">
+    <img src="../media/receiver/trigger-guard.png" alt="Reference image for Trigger Guard" loading="lazy">
   </a>
+
+Optional.
 </div>
 
 <div class="material-card" markdown>
@@ -712,10 +736,6 @@ Requires a print pause to capture one M5 square nut. Have the nut ready and read
 
 <div class="material-card" markdown>
 **202 O-Ring**
-</div>
-
-<div class="material-card" markdown>
-**8 mm PTFE Tube**
 </div>
 
 <div class="material-card" markdown>

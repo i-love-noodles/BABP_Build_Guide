@@ -8,43 +8,37 @@ This page is generated from `docs/data/materials.yml`.
 
 <div class="material-grid" markdown>
 <div class="material-card" markdown>
-**Receiver**
-
-  <a href="../../../media/receiver/receiver-step-01_picture2.png" class="glightbox" data-type="image">
-    <img src="../../../media/receiver/receiver-step-01_picture2.png" alt="Reference image for Receiver" loading="lazy">
-  </a>
-</div>
-
-<div class="material-card" markdown>
 **Trigger**
 
-  <a href="../../../media/receiver/receiver-step-01_picture8.png" class="glightbox" data-type="image">
-    <img src="../../../media/receiver/receiver-step-01_picture8.png" alt="Reference image for Trigger" loading="lazy">
+  <a href="../../../media/receiver/trigger.png" class="glightbox" data-type="image">
+    <img src="../../../media/receiver/trigger.png" alt="Reference image for Trigger" loading="lazy">
   </a>
 </div>
 
 <div class="material-card" markdown>
 **Sear**
 
-  <a href="../../../media/receiver/receiver-step-01_picture9.png" class="glightbox" data-type="image">
-    <img src="../../../media/receiver/receiver-step-01_picture9.png" alt="Reference image for Sear" loading="lazy">
+  <a href="../../../media/receiver/sear.png" class="glightbox" data-type="image">
+    <img src="../../../media/receiver/sear.png" alt="Reference image for Sear" loading="lazy">
   </a>
 </div>
 
 <div class="material-card" markdown>
 **Grip**
 
-  <a href="../../../media/receiver/receiver-step-01_picture3.png" class="glightbox" data-type="image">
-    <img src="../../../media/receiver/receiver-step-01_picture3.png" alt="Reference image for Grip" loading="lazy">
+  <a href="../../../media/receiver/grip.png" class="glightbox" data-type="image">
+    <img src="../../../media/receiver/grip.png" alt="Reference image for Grip" loading="lazy">
   </a>
 </div>
 
 <div class="material-card" markdown>
 **Trigger Guard**
 
-  <a href="../../../media/receiver/receiver-step-01_picture1.png" class="glightbox" data-type="image">
-    <img src="../../../media/receiver/receiver-step-01_picture1.png" alt="Reference image for Trigger Guard" loading="lazy">
+  <a href="../../../media/receiver/trigger-guard.png" class="glightbox" data-type="image">
+    <img src="../../../media/receiver/trigger-guard.png" alt="Reference image for Trigger Guard" loading="lazy">
   </a>
+
+Optional.
 </div>
 
 </div>
@@ -53,19 +47,19 @@ This page is generated from `docs/data/materials.yml`.
 
 <div class="material-grid" markdown>
 <div class="material-card" markdown>
-**6-32 Phillips Screw** × 2
+**M3 Socket Head Screw, 16 mm** × 2
 </div>
 
 <div class="material-card" markdown>
-**3/32 inch Dowel, 1/4 inch** × 3
+**M3x5x4 Heat Set Insert** × 2
+</div>
+
+<div class="material-card" markdown>
+**3/32 inch Dowel, 3/4 inch** × 3
 </div>
 
 <div class="material-card" markdown>
 **0.625" Compression Spring** × 1
-</div>
-
-<div class="material-card" markdown>
-**8 mm PTFE Tube** × 2
 </div>
 
 </div>
@@ -81,13 +75,62 @@ This page is generated from `docs/data/materials.yml`.
 
 ## Variant Materials
 
-### Dual-Window Receiver
+### Left Window Receiver
+
+#### Components
+
+<div class="material-grid" markdown>
+<div class="material-card" markdown>
+**Left Window Receiver**
+
+  <a href="../../../media/receiver/receiver-left-window.png" class="glightbox" data-type="image">
+    <img src="../../../media/receiver/receiver-left-window.png" alt="Reference image for Left Window Receiver" loading="lazy">
+  </a>
+
+Choose one receiver variant.
+</div>
+
+</div>
+
+### Right Window Receiver
+
+#### Components
+
+<div class="material-grid" markdown>
+<div class="material-card" markdown>
+**Right Window Receiver**
+
+  <a href="../../../media/receiver/receiver-right-window.png" class="glightbox" data-type="image">
+    <img src="../../../media/receiver/receiver-right-window.png" alt="Reference image for Right Window Receiver" loading="lazy">
+  </a>
+
+Choose one receiver variant.
+</div>
+
+</div>
+
+### Dual Window Receiver
+
+#### Components
+
+<div class="material-grid" markdown>
+<div class="material-card" markdown>
+**Dual Window Receiver**
+
+  <a href="../../../media/receiver/receiver-dual-window.png" class="glightbox" data-type="image">
+    <img src="../../../media/receiver/receiver-dual-window.png" alt="Reference image for Dual Window Receiver" loading="lazy">
+  </a>
+
+Choose one receiver variant.
+</div>
+
+</div>
 
 #### Hardware
 
 <div class="material-grid" markdown>
 <div class="material-card" markdown>
-**3/32 inch Dowel, 1/4 inch** × 1
+**3/32 inch Dowel, 3/4 inch** × 1
 </div>
 
 </div>
