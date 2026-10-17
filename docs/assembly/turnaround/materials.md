@@ -10,24 +10,24 @@ This page is generated from `docs/data/materials.yml`.
 <div class="material-card" markdown>
 **Turnaround**
 
-  <a href="../../../media/turnaround/turnaround-step-02_picture11.png" class="glightbox" data-type="image">
-    <img src="../../../media/turnaround/turnaround-step-02_picture11.png" alt="Reference image for Turnaround" loading="lazy">
+  <a href="../../../media/turnaround/turnaround.png" class="glightbox" data-type="image">
+    <img src="../../../media/turnaround/turnaround.png" alt="Reference image for Turnaround" loading="lazy">
   </a>
 </div>
 
 <div class="material-card" markdown>
 **Tube Holder**
 
-  <a href="../../../media/turnaround/turnaround-step-02_picture4.png" class="glightbox" data-type="image">
-    <img src="../../../media/turnaround/turnaround-step-02_picture4.png" alt="Reference image for Tube Holder" loading="lazy">
+  <a href="../../../media/turnaround/tube-holder.png" class="glightbox" data-type="image">
+    <img src="../../../media/turnaround/tube-holder.png" alt="Reference image for Tube Holder" loading="lazy">
   </a>
 </div>
 
 <div class="material-card" markdown>
-**Tube Holder Insert**
+**Tube Spacer**
 
-  <a href="../../../media/turnaround/turnaround-step-02_picture5.png" class="glightbox" data-type="image">
-    <img src="../../../media/turnaround/turnaround-step-02_picture5.png" alt="Reference image for Tube Holder Insert" loading="lazy">
+  <a href="../../../media/turnaround/tube-spacer.png" class="glightbox" data-type="image">
+    <img src="../../../media/turnaround/tube-spacer.png" alt="Reference image for Tube Spacer" loading="lazy">
   </a>
 </div>
 
@@ -57,10 +57,6 @@ This page is generated from `docs/data/materials.yml`.
 ### Consumables
 
 <div class="material-grid" markdown>
-<div class="material-card" markdown>
-**Superglue**
-</div>
-
 <div class="material-card" markdown>
 **Light Lubricant**
 </div>

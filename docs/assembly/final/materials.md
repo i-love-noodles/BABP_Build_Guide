@@ -16,14 +16,6 @@ This page is generated from `docs/data/materials.yml`.
 </div>
 
 <div class="material-card" markdown>
-**Tube Spacer**
-
-  <a href="../../../media/final/install-tube-spacer-and-tube-holder_picture1.png" class="glightbox" data-type="image">
-    <img src="../../../media/final/install-tube-spacer-and-tube-holder_picture1.png" alt="Reference image for Tube Spacer" loading="lazy">
-  </a>
-</div>
-
-<div class="material-card" markdown>
 **Receiver Assembly**
 
   <a href="../../../media/final/final-step-02_picture4.png" class="glightbox" data-type="image">

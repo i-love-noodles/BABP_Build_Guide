@@ -3,26 +3,30 @@
 [View Materials List](materials.md)
 
 ## Overview
-The Plunger Tube Assembly consists of the PlungerTube as well as the components that hold it on either end. The PlungerTube ultimately houses the Plunger Sub Assembly. Upon firing, the PlungerHead moves rapidly down the PlungerTube, moving air back and into the Turnaround which then redirects air into the Barrel behind the dart.
+
+Install the Turnaround's O-rings and Plunger Tube, then check the fit of the Tube Spacer and Tube Holder before [Final Assembly](../final/index.md). The Tube Holder is a single printed piece; no insert or glue is needed.
 
 ## Steps
 
-### Step 1
-Apply some superglue to the angled face and top of the TubeHolderInsert, then insert it into the front side of the TubeHolder. Make sure the PlungerTube fits into the back of the TubeHolder. Remove the PlungerTube and set aside.
+### Step 1 — Install the O-rings
 
-![Step 1 image 9](../../media/turnaround/turnaround-step-02_picture9.png)
-![Step 1 image 10](../../media/turnaround/turnaround-step-02_picture10.png)
-![Step 1 image 11](../../media/turnaround/turnaround-step-02_picture11.png)
+Install one 016 O-Ring in the groove on the inside of the Turnaround. Install one 127 O-Ring in the outer groove of the central section of the Turnaround. The bottom portion of the O-ring may require pushing in with a screwdriver.
 
-### Step 2
-Install a 016 O-Ring in the groove on the inside of the Turnaround (first photo). Install a 127 O-Ring in the outer groove of the central section of the Turnaround. The bottom portion of the O-Ring may require pushing in with a screwdriver.
+![Turnaround with the inner and outer O-rings shown before installation](../../media/turnaround/turnaround-o-rings-exploded.png)
+![Turnaround with both O-rings seated in their grooves](../../media/turnaround/turnaround-o-rings-installed.png)
 
-![Step 2 image 1](../../media/turnaround/turnaround-step-03_picture1.png)
-![Step 2 image 2](../../media/turnaround/turnaround-step-03_picture2.png)
-![Step 2 image 3](../../media/turnaround/turnaround-step-03_picture3.png)
+### Step 2 — Install the Plunger Tube
 
-### Step 3
-Clean out the PlungerTube, removing any dust or debris. Then, push it onto the front of the Turnaround over the 127 O-Ring until it is seated firmly against the back of the Turnaround. Make sure the 127 O-Ring is fully seated within the groove in the Turnaround and fully inside the PlungerTube, and that it is not buckled or pushed out of the PlungerTube. This should be a relatively tight fit and may require some finessing. Lube is optional, but used sparingly can help get the PlungerTube seated properly.
+Remove any dust or debris from inside the Plunger Tube. Push the tube onto the front of the Turnaround, over the 127 O-Ring, until it seats firmly against the back of the Turnaround.
 
-![Step 3 image 1](../../media/turnaround/turnaround-step-04_picture1.png)
-![Step 3 image 2](../../media/turnaround/turnaround-step-04_picture2.png)
+Check that the 127 O-Ring remains fully seated in its groove and fully inside the Plunger Tube, without buckling or being pushed out. The fit is relatively tight and may require some adjustment. Lubricant is optional; use it sparingly to help seat the tube.
+
+![Plunger Tube aligned with the Turnaround before installation](../../media/turnaround/plunger-tube-exploded.png)
+![Plunger Tube seated on the Turnaround](../../media/turnaround/plunger-tube-installed.png)
+
+### Step 3 — Check the fit
+
+Place the Tube Spacer in front of the Turnaround, below the Plunger Tube. Fit the Tube Holder onto the front of the Plunger Tube and check that the parts fit together. This is a temporary fit check; the Tube Spacer and Tube Holder are installed during Final Assembly.
+
+![Tube Spacer below the Plunger Tube and Tube Holder aligned at the front for the fit check](../../media/turnaround/fit-check-exploded.png)
+![Turnaround, Plunger Tube, Tube Spacer, and Tube Holder fitted together for the fit check](../../media/turnaround/fit-check-assembled.png)

@@ -252,15 +252,12 @@ components:
     note: Optional.
   TubeHolder:
     label: Tube Holder
-    image: turnaround/turnaround-step-02_picture4.png
-  TubeHolderInsert:
-    label: Tube Holder Insert
-    image: turnaround/turnaround-step-02_picture5.png
+    image: turnaround/tube-holder.png
   TubeSpacer:
     label: Tube Spacer
-    image: final/install-tube-spacer-and-tube-holder_picture1.png
+    image: turnaround/tube-spacer.png
   Turnaround:
-    image: turnaround/turnaround-step-02_picture11.png
+    image: turnaround/turnaround.png
 
 hardware:
   dowel_3_32:
@@ -547,20 +544,18 @@ sections:
       components:
         - Turnaround
         - TubeHolder
-        - TubeHolderInsert
+        - TubeSpacer
         - PlungerTube
       hardware:
         - oring_016: 1
         - oring_127: 1
       consumables:
-        - superglue
         - lubricant_light
 
   final:
     base:
       components:
         - BodyBars
-        - TubeSpacer
         - ReceiverAssembly
         - CoreAssembly
         - MidBody
