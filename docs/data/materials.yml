@@ -116,7 +116,7 @@ components:
     label: Pump Bars
     image: prime-block/common-assembly-step-01_picture15.png
   Pusher:
-    image: loader/loader-step-02_picture3.png
+    image: loader/pusher.png
   Receiver:
     label: Left Window Receiver
     image: receiver/receiver-left-window.png
@@ -240,10 +240,10 @@ components:
     note: Requires a print pause to capture one M5 square nut. Have the nut ready and read the printing instructions before slicing; it cannot be inserted after printing.
   TransferBar:
     label: Transfer Bar
-    image: loader/loader-step-02_picture5.png
+    image: loader/transfer-bar.png
   TransferBarAdapter:
-    label: Transfer Bar Adapter
-    image: loader/loader-step-02_picture4.png
+    label: Bar Adapter
+    image: loader/bar-adapter.png
   Trigger:
     image: receiver/trigger.png
   TriggerGuard:
@@ -272,6 +272,8 @@ hardware:
     label: "M3x5x4 Heat Set Insert"
   m3_button_head_8mm:
     label: "M3 Button Head Screw, 8 mm"
+  m3_socket_head_4mm:
+    label: "M3 Socket Head Screw, 4 mm"
   m3_socket_head_8mm:
     label: "M3 Socket Head Screw, 8 mm"
   m3_socket_head_16mm:
@@ -529,15 +531,17 @@ sections:
         - lubricant_light
 
   loader:
-    base:
-      components:
-        - Pusher
-        - TransferBar
-        - TransferBarAdapter
-      hardware:
-        - screw_1_4_20_3_8: 1
-        - oring_202: 1
-        - screw_6_32_socket_head: 2
+    variants:
+      manufactured-bar:
+        components:
+          - Pusher
+          - TransferBar
+          - TransferBarAdapter
+        hardware:
+          - screw_1_4_20_3_8: 1
+          - oring_202: 1
+          - m3_socket_head_4mm: 2
+          - m3_socket_head_16mm: 2
 
   turnaround:
     base:

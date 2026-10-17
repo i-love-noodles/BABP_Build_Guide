@@ -3,24 +3,54 @@
 [View Materials List](materials.md)
 
 ## Overview
-The Loader Assembly is responsible for loading a dart and sealing it within the barrel/turnaround. It is moved by the core during the prime cycle.
 
-## Steps
+For the Manufactured Bar variant, install the Bar Adapter, assemble and check the Pusher seal, then mount the Pusher on the Transfer Bar.
 
-### Step 1
-Install a 1/4"-20 3/8" Screw through a 202 O-Ring into the front of the Pusher. Tighten until the O-Ring seals when inserted into the back of the Turnaround without being overly tight. This seals behind the dart, and so an airtight seal is important for the overall performance of a blaster. Being overly tight however will make priming the blaster less smooth, so the trick is finding the balance between the two. Note that bolt action cores lock the Loader Assembly in place and so can get away with a looser seal. Straight pull cores require a tight enough seal that the assembly doesn’t get blown out when fired. See Tuning/Maintenance for more info on tuning the seal.
+## Variants
 
-![Step 1 image 10](../../media/loader/loader-step-02_picture10.png)
-![Step 1 image 11](../../media/loader/loader-step-02_picture11.png)
+- **Manufactured Bar** — one Pusher, one Bar Adapter, and one Transfer Bar. See the [materials list](materials.md#manufactured-bar) for hardware.
+- **Printed Bar** — production parts and procedure have not yet been supplied.
 
-### Step 2
-Test that the TransferBarAdapter fits on the front of the TransferBar. It should slide into the cutout and be flush with the sides of the TransferBar. This piece will need to be removed and reattached when assembling/disassembling the blaster, so make sure the piece fits in smoothly, sanding/adjusting print tolerances if needed.
+## Manufactured Bar — Steps
 
-![Step 2 image 1](../../media/loader/loader-step-03_picture1.png)
-![Step 2 image 2](../../media/loader/loader-step-03_picture2.png)
-![Step 2 image 3](../../media/loader/loader-step-03_picture3.png)
+### Step 1 — Install the Bar Adapter
 
-### Step 3
-Install the Pusher onto the TransferBar, making sure it is aligned as shown above using (2) 6-32 ⅝” Socket Head Screw. The Pusher needs to be on the same side of the TransferBarAdapter that has the center cutout, as this is what will be in contact with the PrimeBlock.
+Fit one Bar Adapter to the front of the Transfer Bar, with its flat side toward the bar, as shown. The adapter is symmetric front-to-back. Secure it with two M3 Socket Head Screws, 4 mm.
 
-![Step 3 image 1](../../media/loader/loader-step-04_picture1.png)
+![Bar Adapter and two M3 socket-head screws aligned with the front of the Transfer Bar](../../media/loader/bar-adapter-exploded.png)
+![Bar Adapter secured to the front of the Transfer Bar](../../media/loader/bar-adapter-installed.png)
+
+### Step 2 — Assemble the Pusher
+
+Install one 1/4-20 Screw, 3/8 inch, through one 202 O-Ring into the front of the Pusher, as shown. The screw adjustment is checked in the next step.
+
+![Pusher, 202 O-Ring, and pusher screw before assembly](../../media/loader/pusher-exploded.png)
+![Pusher with the screw and 202 O-Ring installed](../../media/loader/pusher-assembled.png)
+
+### Step 3 — Check the Pusher seal
+
+Insert the Pusher into the back of the Turnaround. Tighten or loosen the pusher screw until the 202 O-Ring forms a seal with the Turnaround without being overly tight.
+
+![Assembled Pusher aligned with the back of the Turnaround for a seal check](../../media/loader/pusher-fit-check-exploded.png)
+![Pusher inserted into the Turnaround for a seal check](../../media/loader/pusher-fit-check-inserted.png)
+
+!!! info "Seal tuning"
+    Detailed seal tuning will be covered in the Tuning/Maintenance section once that procedure is available.
+
+<!-- TODO: Link the Pusher seal-tuning procedure when it is added to Tuning/Maintenance. -->
+
+### Step 4 — Mount the Pusher
+
+Mount the assembled Pusher on the Transfer Bar with two M3 Socket Head Screws, 16 mm, as shown. The Pusher and Bar Adapter must both be on the same side of the bar.
+
+![Pusher and two M3 socket-head screws aligned with the Transfer Bar mounting holes](../../media/loader/pusher-mounting-exploded.png)
+![Pusher secured to the Transfer Bar with both mounting screws](../../media/loader/pusher-mounted.png)
+
+## Completed Manufactured Bar Assembly
+
+Use this view to check the completed assembly's orientation.
+
+![Completed manufactured-bar Loader Assembly with the Pusher and Bar Adapter on the same side of the Transfer Bar](../../media/loader/manufactured-bar-complete.png)
+
+!!! info "Printed Bar procedure pending"
+    The Printed Bar variant is awaiting its production parts and procedure.

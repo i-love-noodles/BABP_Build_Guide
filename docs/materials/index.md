@@ -312,8 +312,8 @@ Two required.
 <div class="material-card" markdown>
 **Pusher**
 
-  <a href="../media/loader/loader-step-02_picture3.png" class="glightbox" data-type="image">
-    <img src="../media/loader/loader-step-02_picture3.png" alt="Reference image for Pusher" loading="lazy">
+  <a href="../media/loader/pusher.png" class="glightbox" data-type="image">
+    <img src="../media/loader/pusher.png" alt="Reference image for Pusher" loading="lazy">
   </a>
 </div>
 
@@ -602,16 +602,16 @@ Requires a print pause to capture one M5 square nut. Have the nut ready and read
 <div class="material-card" markdown>
 **Transfer Bar**
 
-  <a href="../media/loader/loader-step-02_picture5.png" class="glightbox" data-type="image">
-    <img src="../media/loader/loader-step-02_picture5.png" alt="Reference image for Transfer Bar" loading="lazy">
+  <a href="../media/loader/transfer-bar.png" class="glightbox" data-type="image">
+    <img src="../media/loader/transfer-bar.png" alt="Reference image for Transfer Bar" loading="lazy">
   </a>
 </div>
 
 <div class="material-card" markdown>
-**Transfer Bar Adapter**
+**Bar Adapter**
 
-  <a href="../media/loader/loader-step-02_picture4.png" class="glightbox" data-type="image">
-    <img src="../media/loader/loader-step-02_picture4.png" alt="Reference image for Transfer Bar Adapter" loading="lazy">
+  <a href="../media/loader/bar-adapter.png" class="glightbox" data-type="image">
+    <img src="../media/loader/bar-adapter.png" alt="Reference image for Bar Adapter" loading="lazy">
   </a>
 </div>
 
@@ -684,6 +684,10 @@ Optional.
 
 <div class="material-card" markdown>
 **M3 Button Head Screw, 8 mm**
+</div>
+
+<div class="material-card" markdown>
+**M3 Socket Head Screw, 4 mm**
 </div>
 
 <div class="material-card" markdown>
