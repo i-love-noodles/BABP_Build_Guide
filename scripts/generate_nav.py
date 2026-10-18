@@ -67,6 +67,11 @@ SECTION_ORDER = [
     "tuning-maintenance",
 ]
 
+# Sequential instruction pages belong directly under their section, not Variants.
+SEQUENTIAL_PAGES = {
+    "core": ["plunger-sub-assembly.md", "final-assembly.md"],
+}
+
 # Variant order per folder, relative to docs/assembly. Unlisted variants
 # follow the listed ones alphabetically.
 VARIANT_ORDER = {
@@ -141,9 +146,11 @@ def build_nav_lines() -> list[str]:
         lines.append("  - Assembly:")
         for section in sorted((p for p in assembly_dir.iterdir() if p.is_dir()), key=section_sort_key):
             md_files = sorted(section.glob("*.md"), key=page_sort_key)
+            sequential_names = SEQUENTIAL_PAGES.get(section.name, [])
             primary_pages = [p for p in md_files if p.name in PRIMARY_PAGE_ORDER]
+            primary_pages.extend(section / name for name in sequential_names if (section / name).is_file())
             variants = sorted(
-                [p for p in md_files if is_variant_page(p)]
+                [p for p in md_files if is_variant_page(p) and p.name not in sequential_names]
                 + [p for p in section.iterdir() if is_variant_group(p)],
                 key=variant_sort_key,
             )

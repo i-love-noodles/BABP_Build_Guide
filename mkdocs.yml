@@ -67,9 +67,8 @@ nav:
       - Core Assembly:
           - Overview: assembly/core/index.md
           - Materials: assembly/core/materials.md
-          - Variants:
-              - Final Assembly: assembly/core/final-assembly.md
-              - Plunger Sub-Assembly: assembly/core/plunger-sub-assembly.md
+          - Plunger Sub-Assembly: assembly/core/plunger-sub-assembly.md
+          - Final Assembly: assembly/core/final-assembly.md
       - Loader Assembly:
           - Overview: assembly/loader/index.md
           - Materials: assembly/loader/materials.md
