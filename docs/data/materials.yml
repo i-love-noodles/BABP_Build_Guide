@@ -54,13 +54,13 @@ components:
     image: core/final-assembly-step-01_picture8.png
   CatchEnd:
     label: Catch End
-    image: core/plunger-sub-assembly-step-02_picture3.png
+    image: core/catch-end.png
   CatchLever:
     label: Catch Lever
     image: prime-block/common-assembly-step-01_picture12.png
   CatchTube:
-    label: Catch Tube
-    image: core/plunger-sub-assembly-step-02_picture20.png
+    label: Printed Catch Tube
+    image: core/printed-catch-tube.png
   CoreAssembly:
     label: Core Assembly
     image: final/final-step-02_picture5.png
@@ -105,7 +105,7 @@ components:
     image: gear-tensioner/outer-gear.png
   PlungerHead:
     label: Plunger Head
-    image: core/plunger-sub-assembly-step-02_picture1.png
+    image: core/plunger-head.png
   PlungerTube:
     label: Plunger Tube
     image: turnaround/turnaround-step-02_picture6.png
@@ -229,11 +229,9 @@ components:
     label: Side Gear
     image: gear-tensioner/side-gear.png
     note: Two required.
-  Spring:
-    image: core/plunger-sub-assembly-step-02_picture2.png
   SpringBase:
     label: Spring Base
-    image: core/plunger-sub-assembly-step-02_picture4.png
+    image: core/spring-base.png
   StockButt:
     label: Stock Butt
     image: stock-magwell/stock-butt.png
@@ -315,6 +313,9 @@ hardware:
     label: "6-32 Phillips Screw"
   screw_6_32_socket_head:
     label: "6-32 Socket Head Screw"
+  main_spring:
+    label: "Main Spring"
+    note: 'Compression spring stock, spring-tempered steel, 11 inches long, 1.219 inches OD, 1.037 inches ID.'
   spring_0_625:
     label: "0.625\" Compression Spring"
   spring_bipod_lock:
@@ -524,16 +525,17 @@ sections:
         - CatchTube
         - CatchEnd
         - SpringBase
-        - Spring
         - Catch
         - CatchLever
         - CatchBearing
       hardware:
-        - heat_set_insert_6_32: 4
-        - screw_6_32_socket_head: 8
-        - screw_6_32_phillips: 4
+        - main_spring: 1
+        - heat_set_m3x5x4: 4
+        - m3_button_head_8mm: 4
+        - m3_socket_head_4mm: 4
+        - screw_6_32_socket_head: 4
         - spring_0_625: 1
-        - oring_127: 2
+        - oring_127: 3
         - oring_016: 1
       consumables:
         - loctite

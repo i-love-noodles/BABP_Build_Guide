@@ -10,40 +10,32 @@ This page is generated from `docs/data/materials.yml`.
 <div class="material-card" markdown>
 **Plunger Head**
 
-  <a href="../../../media/core/plunger-sub-assembly-step-02_picture1.png" class="glightbox" data-type="image">
-    <img src="../../../media/core/plunger-sub-assembly-step-02_picture1.png" alt="Reference image for Plunger Head" loading="lazy">
+  <a href="../../../media/core/plunger-head.png" class="glightbox" data-type="image">
+    <img src="../../../media/core/plunger-head.png" alt="Reference image for Plunger Head" loading="lazy">
   </a>
 </div>
 
 <div class="material-card" markdown>
-**Catch Tube**
+**Printed Catch Tube**
 
-  <a href="../../../media/core/plunger-sub-assembly-step-02_picture20.png" class="glightbox" data-type="image">
-    <img src="../../../media/core/plunger-sub-assembly-step-02_picture20.png" alt="Reference image for Catch Tube" loading="lazy">
+  <a href="../../../media/core/printed-catch-tube.png" class="glightbox" data-type="image">
+    <img src="../../../media/core/printed-catch-tube.png" alt="Reference image for Printed Catch Tube" loading="lazy">
   </a>
 </div>
 
 <div class="material-card" markdown>
 **Catch End**
 
-  <a href="../../../media/core/plunger-sub-assembly-step-02_picture3.png" class="glightbox" data-type="image">
-    <img src="../../../media/core/plunger-sub-assembly-step-02_picture3.png" alt="Reference image for Catch End" loading="lazy">
+  <a href="../../../media/core/catch-end.png" class="glightbox" data-type="image">
+    <img src="../../../media/core/catch-end.png" alt="Reference image for Catch End" loading="lazy">
   </a>
 </div>
 
 <div class="material-card" markdown>
 **Spring Base**
 
-  <a href="../../../media/core/plunger-sub-assembly-step-02_picture4.png" class="glightbox" data-type="image">
-    <img src="../../../media/core/plunger-sub-assembly-step-02_picture4.png" alt="Reference image for Spring Base" loading="lazy">
-  </a>
-</div>
-
-<div class="material-card" markdown>
-**Spring**
-
-  <a href="../../../media/core/plunger-sub-assembly-step-02_picture2.png" class="glightbox" data-type="image">
-    <img src="../../../media/core/plunger-sub-assembly-step-02_picture2.png" alt="Reference image for Spring" loading="lazy">
+  <a href="../../../media/core/spring-base.png" class="glightbox" data-type="image">
+    <img src="../../../media/core/spring-base.png" alt="Reference image for Spring Base" loading="lazy">
   </a>
 </div>
 
@@ -77,15 +69,25 @@ This page is generated from `docs/data/materials.yml`.
 
 <div class="material-grid" markdown>
 <div class="material-card" markdown>
-**6-32 Heat Set Insert** × 4
+**Main Spring** × 1
+
+Compression spring stock, spring-tempered steel, 11 inches long, 1.219 inches OD, 1.037 inches ID.
 </div>
 
 <div class="material-card" markdown>
-**6-32 Socket Head Screw** × 8
+**M3x5x4 Heat Set Insert** × 4
 </div>
 
 <div class="material-card" markdown>
-**6-32 Phillips Screw** × 4
+**M3 Button Head Screw, 8 mm** × 4
+</div>
+
+<div class="material-card" markdown>
+**M3 Socket Head Screw, 4 mm** × 4
+</div>
+
+<div class="material-card" markdown>
+**6-32 Socket Head Screw** × 4
 </div>
 
 <div class="material-card" markdown>
@@ -93,7 +95,7 @@ This page is generated from `docs/data/materials.yml`.
 </div>
 
 <div class="material-card" markdown>
-**127 O-Ring** × 2
+**127 O-Ring** × 3
 </div>
 
 <div class="material-card" markdown>
