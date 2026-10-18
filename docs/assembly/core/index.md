@@ -6,7 +6,7 @@
 
 Follow these pages in order; they are sequential stages, not alternative variants:
 
-1. [Plunger Sub-Assembly](plunger-sub-assembly.md) — assemble and check the printed Catch Tube version.
+1. [Plunger Sub-Assembly](plunger-sub-assembly.md) — build and check the Plunger Assembly.
 2. [Final Assembly](final-assembly.md) — the next stage of Core assembly. This page still contains legacy beta instructions and has not yet been updated for production.
 
 [Start the Plunger Sub-Assembly →](plunger-sub-assembly.md)

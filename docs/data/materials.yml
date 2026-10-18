@@ -59,7 +59,7 @@ components:
     label: Catch Lever
     image: prime-block/common-assembly-step-01_picture12.png
   CatchTube:
-    label: Printed Catch Tube
+    label: Catch Tube
     image: core/printed-catch-tube.png
   CoreAssembly:
     label: Core Assembly

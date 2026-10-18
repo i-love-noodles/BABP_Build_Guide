@@ -3,7 +3,7 @@
 This page is generated from `docs/data/materials.yml`.
 
 !!! warning "Mixed production and legacy beta materials"
-    The Plunger Head, Printed Catch Tube, Catch End, Spring Base, Main Spring, M3 screws, M3x5x4 heat sets, and O-rings are confirmed for the production Plunger Assembly. Of the three dash-127 O-rings, one is a seal, one is a bumper, and one is a spare.
+    The Plunger Head, Catch Tube, Catch End, Spring Base, Main Spring, M3 screws, M3x5x4 heat sets, and O-rings are confirmed for the production Plunger Assembly. Of the three dash-127 O-rings, one is a seal, one is a bumper, and one is a spare.
 
     The Catch, Catch Lever, Catch Bearing, four 6-32 socket-head screws, 0.625-inch compression spring, and Loctite remain legacy beta final-core requirements and have not been verified for production. Do not use those entries as a production shopping or assembly list.
 
@@ -23,10 +23,10 @@ This page is generated from `docs/data/materials.yml`.
 </div>
 
 <div class="material-card" markdown>
-**Printed Catch Tube**
+**Catch Tube**
 
   <a href="../../../media/core/printed-catch-tube.png" class="glightbox" data-type="image">
-    <img src="../../../media/core/printed-catch-tube.png" alt="Reference image for Printed Catch Tube" loading="lazy">
+    <img src="../../../media/core/printed-catch-tube.png" alt="Reference image for Catch Tube" loading="lazy">
   </a>
 </div>
 

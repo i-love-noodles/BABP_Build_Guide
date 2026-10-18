@@ -156,10 +156,10 @@ Use Release, Pivot Release, or both.
 </div>
 
 <div class="material-card" markdown>
-**Printed Catch Tube**
+**Catch Tube**
 
   <a href="../media/core/printed-catch-tube.png" class="glightbox" data-type="image">
-    <img src="../media/core/printed-catch-tube.png" alt="Reference image for Printed Catch Tube" loading="lazy">
+    <img src="../media/core/printed-catch-tube.png" alt="Reference image for Catch Tube" loading="lazy">
   </a>
 </div>
 
