@@ -1,8 +1,15 @@
 # Shroud Assembly
 
+## Overview
+
+Choose a shroud from the variants below.
+
+## Materials
+
 [View Materials List](materials.md)
 
-## Overview
+## Variants
+
 The shroud has three variants:
 
 - [Railgun Variant](railgun.md)

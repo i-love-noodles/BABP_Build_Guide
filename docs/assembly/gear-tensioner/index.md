@@ -1,9 +1,11 @@
 # Gear Tensioner Assembly
 
-[View Materials List](materials.md)
-
 !!! warning "Production update in progress"
     The materials, printing instructions, preparation, assembly steps, and functional check have been updated for production. The animation illustrating the functional check is still pending.
+
+## Materials
+
+[View Materials List](materials.md)
 
 ## Printing the Tensioner Block
 

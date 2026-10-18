@@ -1,10 +1,12 @@
 # Turnaround Assembly
 
-[View Materials List](materials.md)
-
 ## Overview
 
 Install the Turnaround's O-rings and Plunger Tube, then check the fit of the Tube Spacer and Tube Holder before [Final Assembly](../final/index.md). The Tube Holder is a single printed piece; no insert or glue is needed.
+
+## Materials
+
+[View Materials List](materials.md)
 
 ## Steps
 

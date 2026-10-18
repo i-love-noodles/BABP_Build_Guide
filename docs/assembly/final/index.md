@@ -1,9 +1,11 @@
 # Final Assembly
 
-[View Materials List](materials.md)
-
 ## Overview
 You are almost there! All that's left is putting the final pieces together and you will have a working blaster.
+
+## Materials
+
+[View Materials List](materials.md)
 
 ## Steps
 

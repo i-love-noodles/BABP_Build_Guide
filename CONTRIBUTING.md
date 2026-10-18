@@ -115,7 +115,7 @@ Use one `### Step N` heading per coherent operation. Keep images immediately aft
 
 Variant pages sit beside the section `index.md`, such as `assembly/shroud/railgun.md`, and use the same step structure.
 
-The navigation generator treats Markdown other than `index.md`, `materials.md`, and `instructions.md` as a variant. Add a friendly label to `SPECIAL_PAGE_LABELS` in `scripts/generate_nav.py` if the filename does not title-case correctly.
+The navigation generator treats Markdown other than `index.md`, `materials.md`, and `instructions.md` as a variant unless it is listed in `SEQUENTIAL_PAGES` in `scripts/generate_nav.py`. Use that per-section mapping for shared or sequential instruction pages that belong directly under the section, in reading order—not under Variants. Link these stages from the section overview as well. Add a friendly label to `SPECIAL_PAGE_LABELS` if the filename does not title-case correctly.
 
 A variant built in several parts, such as a sub-assembly followed by a final assembly, gets its own folder of pages, such as `assembly/shroud/railgun-bipod/`. The folder appears in navigation as a group under Variants. Image links from these pages need one more `../`.
 

@@ -59,9 +59,9 @@ nav:
       - Prime Block Assembly:
           - Overview: assembly/prime-block/index.md
           - Materials: assembly/prime-block/materials.md
+          - Common Assembly: assembly/prime-block/common-assembly.md
           - Variants:
               - Bolt Action Assembly: assembly/prime-block/bolt-action.md
-              - Common Assembly: assembly/prime-block/common-assembly.md
               - Dual Straight Pull Assembly: assembly/prime-block/dual-straight-pull.md
               - Straight Pull Assembly: assembly/prime-block/straight-pull.md
       - Core Assembly:

@@ -1,7 +1,5 @@
 # Stock/Magwell Assembly
 
-[View Materials List](materials.md)
-
 ## Overview
 
 Choose the regular or taller **Long Stock**, with its matching **butt** and optional **backplate**.
@@ -11,6 +9,10 @@ Select **Regular Stock** or **Long Stock** in any image tab below to switch all 
 Use the Lynx-style **Release**, **Pivot Release**, or both.
 
 The two clevis pins listed in the materials are installed during [Final Assembly](../final/index.md).
+
+## Materials
+
+[View Materials List](materials.md)
 
 ## Steps
 

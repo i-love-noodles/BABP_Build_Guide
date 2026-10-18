@@ -1,6 +1,6 @@
 # Loader Assembly
 
-[View Materials List](materials.md)
+## Overview
 
 Select **Manufactured Bar** or **Printed Bar** below to show the complete procedure for that variant.
 
@@ -8,6 +8,12 @@ Select **Manufactured Bar** or **Printed Bar** below to show the complete proced
     Detailed seal tuning will be covered in the Tuning/Maintenance section once that procedure is available.
 
 <!-- TODO: Link the Pusher seal-tuning procedure when it is added to Tuning/Maintenance. -->
+
+## Materials
+
+[View Materials List](materials.md)
+
+## Assembly
 
 === "Manufactured Bar"
 

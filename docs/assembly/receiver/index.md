@@ -1,7 +1,5 @@
 # Receiver Assembly
 
-[View Materials List](materials.md)
-
 !!! note "Production draft — awaiting review"
     The parts overview, materials list, preparation, and assembly steps have been updated for production. This draft is awaiting review.
 
@@ -26,7 +24,9 @@ Choose **one receiver variant**: **Left Window**, **Right Window**, or **Dual Wi
 
     ![Completed Dual Window Receiver assembly](../../media/receiver/receiver-dual-window-complete.png)
 
-## Parts
+## Materials
+
+[View Materials List](materials.md)
 
 Prepare your chosen receiver body and one each **Trigger**, **Sear**, and **Grip**, plus a **Trigger Guard** if desired. See the [materials list](materials.md) for component renders and hardware quantities.
 

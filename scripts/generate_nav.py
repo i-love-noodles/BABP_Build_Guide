@@ -69,6 +69,7 @@ SECTION_ORDER = [
 
 # Sequential instruction pages belong directly under their section, not Variants.
 SEQUENTIAL_PAGES = {
+    "prime-block": ["common-assembly.md"],
     "core": ["plunger-sub-assembly.md", "final-assembly.md"],
 }
 
