@@ -2,96 +2,99 @@
 
 [View Materials List](materials.md)
 
-## Overview
-
-Choose a Manufactured Bar or Printed Bar below. Prepare the bar, assemble and check the Pusher seal, then mount the Pusher.
-
-## Variants
-
-- **[Manufactured Bar](#manufactured-bar-steps)** — one Pusher, one Bar Adapter, and one Transfer Bar.
-- **[Printed Bar](#printed-bar-steps)** — one Printed Bar Front, one Printed Bar Back, and one Pusher for Printed Bar.
-
-Prepare the [base materials](materials.md#base-materials) plus the materials for your chosen variant: [Manufactured Bar](materials.md#manufactured-bar) or [Printed Bar](materials.md#printed-bar).
+Select **Manufactured Bar** or **Printed Bar** below to show the complete procedure for that variant.
 
 !!! info "Seal tuning — both variants"
     Detailed seal tuning will be covered in the Tuning/Maintenance section once that procedure is available.
 
 <!-- TODO: Link the Pusher seal-tuning procedure when it is added to Tuning/Maintenance. -->
 
-## Manufactured Bar — Steps
+=== "Manufactured Bar"
 
-### Step 1 — Install the Bar Adapter
+    ## Materials
 
-Fit one Bar Adapter to the front of the Transfer Bar, with its flat side toward the bar, as shown. The adapter is symmetric front-to-back. Secure it with two M3 Socket Head Screws, 4 mm.
+    Use one Pusher, one Bar Adapter, and one Transfer Bar. Prepare the [base materials](materials.md#base-materials) plus the [Manufactured Bar materials](materials.md#manufactured-bar).
 
-![Bar Adapter and two M3 socket-head screws aligned with the front of the Transfer Bar](../../media/loader/bar-adapter-exploded.png)
-![Bar Adapter secured to the front of the Transfer Bar](../../media/loader/bar-adapter-installed.png)
+    ## Steps
 
-### Step 2 — Assemble the Pusher
+    ### Step 1 — Install the Bar Adapter
 
-Install one 1/4-20 Screw, 3/8 inch, through one 202 O-Ring into the front of the Pusher, as shown. Adjust the screw in the next step.
+    Fit one Bar Adapter to the front of the Transfer Bar, with its flat side toward the bar, as shown. The adapter is symmetric front-to-back. Secure it with two M3 Socket Head Screws, 4 mm.
 
-![Pusher, 202 O-Ring, and pusher screw before assembly](../../media/loader/pusher-exploded.png)
-![Pusher with the screw and 202 O-Ring installed](../../media/loader/pusher-assembled.png)
+    ![Bar Adapter and two M3 socket-head screws aligned with the front of the Transfer Bar](../../media/loader/bar-adapter-exploded.png)
+    ![Bar Adapter secured to the front of the Transfer Bar](../../media/loader/bar-adapter-installed.png)
 
-### Step 3 — Check the Pusher seal
+    ### Step 2 — Assemble the Pusher
 
-Insert the Pusher into the back of the Turnaround. Tighten or loosen the pusher screw until the 202 O-Ring forms a seal with the Turnaround without being overly tight.
+    Install one 1/4-20 Screw, 3/8 inch, through one 202 O-Ring into the front of the Pusher, as shown. Adjust the screw in the next step.
 
-![Assembled Pusher aligned with the back of the Turnaround for a seal check](../../media/loader/pusher-fit-check-exploded.png)
-![Pusher inserted into the Turnaround for a seal check](../../media/loader/pusher-fit-check-inserted.png)
+    ![Pusher, 202 O-Ring, and pusher screw before assembly](../../media/loader/pusher-exploded.png)
+    ![Pusher with the screw and 202 O-Ring installed](../../media/loader/pusher-assembled.png)
 
-### Step 4 — Mount the Pusher
+    ### Step 3 — Check the Pusher seal
 
-Mount the assembled Pusher on the Transfer Bar with two M3 Socket Head Screws, 16 mm, as shown. The Pusher and Bar Adapter must both be on the same side of the bar.
+    Insert the Pusher into the back of the Turnaround. Tighten or loosen the pusher screw until the 202 O-Ring forms a seal with the Turnaround without being overly tight.
 
-![Pusher and two M3 socket-head screws aligned with the Transfer Bar mounting holes](../../media/loader/pusher-mounting-exploded.png)
-![Pusher secured to the Transfer Bar with both mounting screws](../../media/loader/pusher-mounted.png)
+    ![Assembled Pusher aligned with the back of the Turnaround for a seal check](../../media/loader/pusher-fit-check-exploded.png)
+    ![Pusher inserted into the Turnaround for a seal check](../../media/loader/pusher-fit-check-inserted.png)
 
-## Completed Manufactured Bar Assembly
+    ### Step 4 — Mount the Pusher
 
-Use this view to check the completed assembly's orientation.
+    Mount the assembled Pusher on the Transfer Bar with two M3 Socket Head Screws, 16 mm, as shown. The Pusher and Bar Adapter must both be on the same side of the bar.
 
-![Completed manufactured-bar Loader Assembly with the Pusher and Bar Adapter on the same side of the Transfer Bar](../../media/loader/manufactured-bar-complete.png)
+    ![Pusher and two M3 socket-head screws aligned with the Transfer Bar mounting holes](../../media/loader/pusher-mounting-exploded.png)
+    ![Pusher secured to the Transfer Bar with both mounting screws](../../media/loader/pusher-mounted.png)
 
-## Printed Bar — Steps
+    ## Completed Assembly
 
-### Step 1 — Align the bar halves
+    Use this view to check the completed assembly's orientation.
 
-Align one Printed Bar Front and one Printed Bar Back at the dovetail joint, as shown.
+    ![Completed manufactured-bar Loader Assembly with the Pusher and Bar Adapter on the same side of the Transfer Bar](../../media/loader/manufactured-bar-complete.png)
 
-![Printed Bar Front and Printed Bar Back aligned at their dovetail joint](../../media/loader/printed-bar-dovetail-aligned.png)
+=== "Printed Bar"
 
-### Step 2 — Glue the dovetail joint
+    ## Materials
 
-Apply superglue to the dovetail joint, then press the two halves together. Hold or clamp them together until the glue sets.
+    Use one Printed Bar Front, one Printed Bar Back, and one Pusher for Printed Bar. Prepare the [base materials](materials.md#base-materials) plus the [Printed Bar materials](materials.md#printed-bar).
 
-![Dovetail joint exposed for superglue application](../../media/loader/printed-bar-dovetail-glue.png)
-![Printed bar halves pressed together at the dovetail joint](../../media/loader/printed-bar-dovetail-joined.png)
+    ## Steps
 
-### Step 3 — Assemble the Pusher
+    ### Step 1 — Align the bar halves
 
-Install one 1/4-20 Screw, 3/8 inch, through one 202 O-Ring into the front of the Pusher for Printed Bar, as shown. Adjust the screw in the next step.
+    Align one Printed Bar Front and one Printed Bar Back at the dovetail joint, as shown.
 
-![Pusher for Printed Bar, 202 O-Ring, and pusher screw before assembly](../../media/loader/printed-bar-pusher-exploded.png)
-![Pusher for Printed Bar with the screw and 202 O-Ring installed](../../media/loader/printed-bar-pusher-assembled.png)
+    ![Printed Bar Front and Printed Bar Back aligned at their dovetail joint](../../media/loader/printed-bar-dovetail-aligned.png)
 
-### Step 4 — Check the Pusher seal
+    ### Step 2 — Glue the dovetail joint
 
-Insert the Pusher into the back of the Turnaround. Tighten or loosen the pusher screw until the 202 O-Ring forms a seal with the Turnaround without being overly tight.
+    Apply superglue to the dovetail joint, then press the two halves together. Hold or clamp them together until the glue sets.
 
-![Printed-bar Pusher aligned with the back of the Turnaround for a seal check](../../media/loader/printed-bar-seal-check-exploded.png)
-![Printed-bar Pusher inserted into the Turnaround for a seal check](../../media/loader/printed-bar-seal-check-inserted.png)
+    ![Dovetail joint exposed for superglue application](../../media/loader/printed-bar-dovetail-glue.png)
+    ![Printed bar halves pressed together at the dovetail joint](../../media/loader/printed-bar-dovetail-joined.png)
 
-### Step 5 — Mount the Pusher
+    ### Step 3 — Assemble the Pusher
 
-Mount the assembled Pusher for Printed Bar on the printed bar with two M3 Socket Head Screws, 16 mm, as shown. The Pusher must be on the same side of the bar as the raised feature at the front.
+    Install one 1/4-20 Screw, 3/8 inch, through one 202 O-Ring into the front of the Pusher for Printed Bar, as shown. Adjust the screw in the next step.
 
-![Printed-bar Pusher and two M3 socket-head screws aligned with the bar mounting holes](../../media/loader/printed-bar-pusher-mounting-exploded.png)
-![Pusher for Printed Bar secured with both mounting screws](../../media/loader/printed-bar-pusher-mounted.png)
+    ![Pusher for Printed Bar, 202 O-Ring, and pusher screw before assembly](../../media/loader/printed-bar-pusher-exploded.png)
+    ![Pusher for Printed Bar with the screw and 202 O-Ring installed](../../media/loader/printed-bar-pusher-assembled.png)
 
-## Completed Printed Bar Assembly
+    ### Step 4 — Check the Pusher seal
 
-Use this view to check the completed assembly's orientation.
+    Insert the Pusher into the back of the Turnaround. Tighten or loosen the pusher screw until the 202 O-Ring forms a seal with the Turnaround without being overly tight.
 
-![Completed printed-bar Loader Assembly with the Pusher on the same side as the raised front feature](../../media/loader/printed-bar-complete.png)
+    ![Printed-bar Pusher aligned with the back of the Turnaround for a seal check](../../media/loader/printed-bar-seal-check-exploded.png)
+    ![Printed-bar Pusher inserted into the Turnaround for a seal check](../../media/loader/printed-bar-seal-check-inserted.png)
+
+    ### Step 5 — Mount the Pusher
+
+    Mount the assembled Pusher for Printed Bar on the printed bar with two M3 Socket Head Screws, 16 mm, as shown. The Pusher must be on the same side of the bar as the raised feature at the front.
+
+    ![Printed-bar Pusher and two M3 socket-head screws aligned with the bar mounting holes](../../media/loader/printed-bar-pusher-mounting-exploded.png)
+    ![Pusher for Printed Bar secured with both mounting screws](../../media/loader/printed-bar-pusher-mounted.png)
+
+    ## Completed Assembly
+
+    Use this view to check the completed assembly's orientation.
+
+    ![Completed printed-bar Loader Assembly with the Pusher on the same side as the raised front feature](../../media/loader/printed-bar-complete.png)
