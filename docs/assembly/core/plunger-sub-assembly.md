@@ -63,7 +63,7 @@ Install **one dash-016 O-Ring** in the inside groove of the **Plunger Head**, an
 
 ### Step 5 — Install the O-ring bumper
 
-Use **one dash-127 O-Ring** as the front bumper. Weave it around the front cutouts of the **Plunger Head**, alternating in front of and behind the intervening sections, as shown in the installed view.
+Use **one dash-127 O-Ring** as the front bumper. Weave it through the front cutouts of the **Plunger Head**, alternating over and under the sections between them, as shown in the installed view.
 
 !!! note "Spare bumper O-ring"
     Keep the third dash-127 O-Ring as a spare. The bumper may eventually break with extended use, especially at high spring loads.
@@ -74,7 +74,7 @@ Use **one dash-127 O-Ring** as the front bumper. Weave it around the front cutou
 
 ### Step 6 — Partially install the Plunger Head screws
 
-Start **four M3 Button Head Screws, 8 mm** in the **Plunger Head** heat sets. Thread them in only far enough to capture them; the screw tips must not protrude into the hole that receives the Printed Catch Tube.
+Start **four M3 Button Head Screws, 8 mm** in the **Plunger Head** heat sets. Thread each screw in just far enough to stay in place. The screw tips must not protrude into the hole that receives the Printed Catch Tube.
 
 ![Four button-head screws aligned with the Plunger Head heat sets](../../media/core/plunger-head-screws-exploded.png)
 

@@ -109,7 +109,18 @@ def render_group(data: dict, group: dict, output: Path, heading_level: int) -> l
 
 def render_section(data: dict, section_id: str, section: dict, output: Path) -> str:
     title = SECTION_TITLES.get(section_id, section_id.replace("-", " ").title())
-    lines = [f"# {title} Materials", "", "This page is generated from `docs/data/materials.yml`.", "", "## Base Materials", ""]
+    lines = [f"# {title} Materials", "", "This page is generated from `docs/data/materials.yml`.", ""]
+    if section_id == "core":
+        lines.extend([
+            '!!! warning "Mixed production and legacy beta materials"',
+            "    The Plunger Head, Printed Catch Tube, Catch End, Spring Base, Main Spring, M3 screws, M3x5x4 heat sets, and O-rings are confirmed for the production Plunger Assembly. Of the three dash-127 O-rings, one is a seal, one is a bumper, and one is a spare.",
+            "",
+            "    The Catch, Catch Lever, Catch Bearing, four 6-32 socket-head screws, 0.625-inch compression spring, and Loctite remain legacy beta final-core requirements and have not been verified for production. Do not use those entries as a production shopping or assembly list.",
+            "",
+            "    For the confirmed plunger requirements and lubricant use, follow the [Plunger Assembly instructions](plunger-sub-assembly.md).",
+            "",
+        ])
+    lines.extend(["## Base Materials", ""])
     lines.extend(render_group(data, section.get("base") or {}, output, 3))
 
     variants = section.get("variants") or {}
