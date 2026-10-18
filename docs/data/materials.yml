@@ -117,6 +117,15 @@ components:
     image: prime-block/common-assembly-step-01_picture15.png
   Pusher:
     image: loader/pusher.png
+  PrintedBarFront:
+    label: Printed Bar Front
+    image: loader/printed-bar-front.png
+  PrintedBarBack:
+    label: Printed Bar Back
+    image: loader/printed-bar-back.png
+  PusherForPrinted:
+    label: Pusher for Printed Bar
+    image: loader/printed-bar-pusher.png
   Receiver:
     label: Left Window Receiver
     image: receiver/receiver-left-window.png
@@ -531,6 +540,11 @@ sections:
         - lubricant_light
 
   loader:
+    base:
+      hardware:
+        - screw_1_4_20_3_8: 1
+        - oring_202: 1
+        - m3_socket_head_16mm: 2
     variants:
       manufactured-bar:
         components:
@@ -538,10 +552,14 @@ sections:
           - TransferBar
           - TransferBarAdapter
         hardware:
-          - screw_1_4_20_3_8: 1
-          - oring_202: 1
           - m3_socket_head_4mm: 2
-          - m3_socket_head_16mm: 2
+      printed-bar:
+        components:
+          - PrintedBarFront
+          - PrintedBarBack
+          - PusherForPrinted
+        consumables:
+          - superglue
 
   turnaround:
     base:

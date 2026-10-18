@@ -4,6 +4,23 @@ This page is generated from `docs/data/materials.yml`.
 
 ## Base Materials
 
+### Hardware
+
+<div class="material-grid" markdown>
+<div class="material-card" markdown>
+**1/4-20 Screw, 3/8 inch** × 1
+</div>
+
+<div class="material-card" markdown>
+**202 O-Ring** × 1
+</div>
+
+<div class="material-card" markdown>
+**M3 Socket Head Screw, 16 mm** × 2
+</div>
+
+</div>
+
 ## Variant Materials
 
 ### Manufactured Bar
@@ -41,19 +58,47 @@ This page is generated from `docs/data/materials.yml`.
 
 <div class="material-grid" markdown>
 <div class="material-card" markdown>
-**1/4-20 Screw, 3/8 inch** × 1
-</div>
-
-<div class="material-card" markdown>
-**202 O-Ring** × 1
-</div>
-
-<div class="material-card" markdown>
 **M3 Socket Head Screw, 4 mm** × 2
 </div>
 
+</div>
+
+### Printed Bar
+
+#### Components
+
+<div class="material-grid" markdown>
 <div class="material-card" markdown>
-**M3 Socket Head Screw, 16 mm** × 2
+**Printed Bar Front**
+
+  <a href="../../../media/loader/printed-bar-front.png" class="glightbox" data-type="image">
+    <img src="../../../media/loader/printed-bar-front.png" alt="Reference image for Printed Bar Front" loading="lazy">
+  </a>
+</div>
+
+<div class="material-card" markdown>
+**Printed Bar Back**
+
+  <a href="../../../media/loader/printed-bar-back.png" class="glightbox" data-type="image">
+    <img src="../../../media/loader/printed-bar-back.png" alt="Reference image for Printed Bar Back" loading="lazy">
+  </a>
+</div>
+
+<div class="material-card" markdown>
+**Pusher for Printed Bar**
+
+  <a href="../../../media/loader/printed-bar-pusher.png" class="glightbox" data-type="image">
+    <img src="../../../media/loader/printed-bar-pusher.png" alt="Reference image for Pusher for Printed Bar" loading="lazy">
+  </a>
+</div>
+
+</div>
+
+#### Consumables
+
+<div class="material-grid" markdown>
+<div class="material-card" markdown>
+**Superglue**
 </div>
 
 </div>

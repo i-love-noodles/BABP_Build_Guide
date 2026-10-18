@@ -318,6 +318,30 @@ Two required.
 </div>
 
 <div class="material-card" markdown>
+**Printed Bar Front**
+
+  <a href="../media/loader/printed-bar-front.png" class="glightbox" data-type="image">
+    <img src="../media/loader/printed-bar-front.png" alt="Reference image for Printed Bar Front" loading="lazy">
+  </a>
+</div>
+
+<div class="material-card" markdown>
+**Printed Bar Back**
+
+  <a href="../media/loader/printed-bar-back.png" class="glightbox" data-type="image">
+    <img src="../media/loader/printed-bar-back.png" alt="Reference image for Printed Bar Back" loading="lazy">
+  </a>
+</div>
+
+<div class="material-card" markdown>
+**Pusher for Printed Bar**
+
+  <a href="../media/loader/printed-bar-pusher.png" class="glightbox" data-type="image">
+    <img src="../media/loader/printed-bar-pusher.png" alt="Reference image for Pusher for Printed Bar" loading="lazy">
+  </a>
+</div>
+
+<div class="material-card" markdown>
 **Left Window Receiver**
 
   <a href="../media/receiver/receiver-left-window.png" class="glightbox" data-type="image">
