@@ -37,7 +37,6 @@ VARIANT_TITLES = {
     "bolt-action": "Bolt Action",
     "straight-pull": "Straight Pull",
     "dual-straight-pull": "Dual Straight Pull",
-    "scar": "SCAR",
 }
 
 
@@ -118,6 +117,16 @@ def render_section(data: dict, section_id: str, section: dict, output: Path) -> 
             "    The Catch, Catch Lever, Catch Bearing, four 6-32 socket-head screws, 0.625-inch compression spring, and Loctite remain legacy beta final-core requirements and have not been verified for production. Do not use those entries as a production shopping or assembly list.",
             "",
             "    For the confirmed plunger requirements and lubricant use, follow the [Plunger Assembly instructions](plunger-sub-assembly.md).",
+            "",
+        ])
+    if section_id == "final":
+        lines.extend([
+            '!!! note "Preparing for final assembly"',
+            "    Bring the completed assemblies listed below, along with the loose Body Bars, Tube Spacer, Tube Holder, chosen Mid Body, barrel, and lubricant. Assembly cards represent completed subassemblies, not extra sets of their constituent parts.",
+            "",
+            "    The two clevis pins are the same two supplied in the Stock/Magwell kit, not two additional pins. One is installed at the stock and one at the Tensioner Block during final assembly.",
+            "",
+            "    Muzzle devices are optional. Use the materials and instructions specified for your chosen device.",
             "",
         ])
     lines.extend(["## Base Materials", ""])

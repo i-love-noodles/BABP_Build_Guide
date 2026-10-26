@@ -25,7 +25,8 @@ components:
     note: Use Release, Pivot Release, or both.
     color: accent-1
   Barrel:
-    image: prime-block/common-assembly-step-01_picture14.png
+    image: final/barrel-install.png
+    note: Barrel shown aligned for insertion through the front of the shroud.
   BarrelGear:
     label: Barrel Gear
     image: gear-tensioner/barrel-gear.png
@@ -44,9 +45,22 @@ components:
   BipodSubAssembly:
     label: Bipod Sub-Assembly
     image: shroud/bipod-sub-assembly-step-01_picture1.png
+  StockAssembly:
+    label: Stock/Magwell Assembly
+    image: final/body-bars-stock-exploded.png
+    note: Use your chosen stock variant; shown with the Body Bars ready for insertion.
+  LoaderAssembly:
+    label: Loader Assembly
+    image: final/loader-turnaround-install.png
+    note: Use your chosen loader variant; shown aligned with the Turnaround.
+  TurnaroundAssembly:
+    label: Turnaround Assembly
+    image: final/turnaround-body-bars-install.png
+    note: Shown with the Loader fitted, ready to slide onto the Body Bars.
   BodyBars:
     label: Body Bars
-    image: final/final-step-02_picture8.png
+    image: final/body-bars-stock-exploded.png
+    note: Both Body Bars are shown aligned with the Stock/Magwell Assembly.
   Catch:
     image: core/final-assembly-step-01_picture3.png
   CatchBearing:
@@ -63,7 +77,8 @@ components:
     image: core/printed-catch-tube.png
   CoreAssembly:
     label: Core Assembly
-    image: final/final-step-02_picture5.png
+    image: final/core-install.png
+    note: Completed Core shown aligned for insertion into the blaster.
   FrontConnectorBase:
     label: Front Connector Base
     image: gear-tensioner/front-connector-base.png
@@ -71,8 +86,9 @@ components:
     label: Front Connector Cap
     image: gear-tensioner/front-connector-cap.png
   GearTensionerAssembly:
-    label: Gear Tensioner Assembly
-    image: final/final-step-02_picture3.png
+    label: Shroud/Gear Tensioner Assembly
+    image: gear-tensioner/tensioner-block-installed.png
+    note: Completed Gear Tensioner attached to your chosen shroud.
   Grip:
     image: receiver/grip.png
   HandleHead:
@@ -99,7 +115,8 @@ components:
     color: main
   MidBody:
     label: Mid Body
-    image: final/final-step-02_picture10.png
+    image: final/mid-body-hook-exploded.png
+    note: Choose your Mid Body; shown separated from the shroud hook before installation.
   OuterGear:
     label: Outer Gear
     image: gear-tensioner/outer-gear.png
@@ -140,7 +157,8 @@ components:
     note: Choose one receiver variant.
   ReceiverAssembly:
     label: Receiver Assembly
-    image: final/final-step-02_picture4.png
+    image: receiver/receiver-left-window-complete.png
+    note: Choose one completed receiver variant; Left Window is shown.
   ReleaseNub:
     label: Release Nub
     image: stock-magwell/release-nub.png
@@ -221,8 +239,6 @@ components:
   RightLockNub:
     label: Right Lock Nub
     image: shroud/bipod-sub-assembly-step-01_picture10.png
-  SCAR:
-    image: final/final-step-13_picture1.png
   Sear:
     image: receiver/sear.png
   SideGear:
@@ -303,8 +319,6 @@ hardware:
     label: "127 O-Ring"
   oring_202:
     label: "202 O-Ring"
-  quick_release_pin:
-    label: "Quick-Release Pin"
   screw_1_4_20_3_8:
     label: "1/4-20 Screw, 3/8 inch"
   screw_6_32_2in_phillips:
@@ -579,19 +593,18 @@ sections:
   final:
     base:
       components:
+        - StockAssembly
         - BodyBars
+        - LoaderAssembly
+        - TurnaroundAssembly
+        - TubeSpacer
+        - TubeHolder
         - ReceiverAssembly
         - CoreAssembly
         - MidBody
-        - Barrel
         - GearTensionerAssembly
+        - Barrel
       hardware:
-        - quick_release_pin: 2
+        - clevis_pin_3_16_1_9_16: 2
       consumables:
         - lubricant_light
-    variants:
-      scar:
-        components:
-          - SCAR
-        hardware:
-          - oring_016: 2

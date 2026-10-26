@@ -1,104 +1,119 @@
 # Final Assembly
 
+!!! note "Production draft — awaiting review"
+    The materials list and assembly steps have been updated to follow the supplied production sequence. This draft is awaiting review.
+
 ## Overview
-You are almost there! All that's left is putting the final pieces together and you will have a working blaster.
+
+Complete the [Stock/Magwell](../stock-magwell/index.md), [Loader](../loader/index.md), [Turnaround](../turnaround/index.md), [Receiver](../receiver/index.md), [Core](../core/index.md), and [Shroud/Gear Tensioner](../gear-tensioner/index.md) assemblies before starting. This section brings them together into the finished blaster.
 
 ## Materials
 
 [View Materials List](materials.md)
 
+Prepare the assemblies, loose parts, and lubricant in the materials list. Use the two clevis pins supplied in the Stock/Magwell kit—not two additional pins. Bring any optional muzzle devices with their required materials.
+
 ## Steps
 
-### Step 1
-Insert both BodyBars into the StockAssembly with the circular notch facing up. Slide them in fully, making sure the notch aligns with the hold through the side of the StockAssembly, then insert a Quick-Release Pin to lock them in place.
+### Step 1 — Insert the Body Bars
 
-![Step 1 image 17](../../media/final/final-step-02_picture17.png)
-![Step 1 image 18](../../media/final/final-step-02_picture18.png)
-![Step 1 image 19](../../media/final/final-step-02_picture19.png)
+Slide the **Body Bars** into the **Stock/Magwell Assembly**, as shown.
 
-### Step 2
-Remove the TransferBarAdapter from the TransferBar and set it aside. Slide the TransferBar through the rectangular cutout on the backside of the Turnaround until the Pusher is sealed snugly into the back of the Turnaround.
+![Body Bars aligned with the Stock/Magwell Assembly before insertion](../../media/final/body-bars-stock-exploded.png)
 
-![Step 2 image 1](../../media/final/final-step-03_picture1.png)
-![Step 2 image 2](../../media/final/final-step-03_picture2.png)
-![Step 2 image 3](../../media/final/final-step-03_picture3.png)
+### Step 2 — Install the rear pin
 
-### Step 3
-Slide the Turnaround, PlungerTube, and TransferBar Assembly onto the BodyBars. Make sure the nubs on the Stock line up with the cutouts on the back of the Turnaround, then slide the assembly on fully until the Turnaround is flush with the Stock.
+Insert one clevis pin from either side to secure the **Body Bars** in the **Stock/Magwell Assembly**.
 
-![Step 3 image 1](../../media/final/final-step-04_picture1.png)
-![Step 3 image 2](../../media/final/final-step-04_picture2.png)
+![Rear pin aligned for insertion through the Stock and Body Bars](../../media/final/stock-pin-install.png)
 
-### Step 4
-Slide on the TubeSpacer, making sure the cutout is facing backwards towards the Magwell. Slide it on fully until it is flush with the Turnaround.
+### Step 3 — Fit the Loader to the Turnaround
 
-![Step 4 image 1](../../media/final/final-step-05_picture1.png)
-![Step 4 image 2](../../media/final/final-step-05_picture2.png)
+Insert the **Loader Assembly** into the back of the **Turnaround**.
 
-### Step 5
-Slide on the TubeHolder, making sure the TubeHolderInsert is facing away from the PlungerTube and the TubeHolder slides over the PlungerTube locking it in place. Reattach the TransferBarAdapter, again making sure the side with the cutout faces down.
+![Loader Assembly aligned with the back of the Turnaround](../../media/final/loader-turnaround-install.png)
 
-![Step 5 image 1](../../media/final/final-step-06_picture1.png)
-![Step 5 image 2](../../media/final/final-step-06_picture2.png)
-![Step 5 image 3](../../media/final/final-step-06_picture3.png)
+### Step 4 — Slide the Turnaround onto the Body Bars
 
-### Step 6
-Slide on the ReceiverAssembly until flush with the TubeHolder.
+Slide the **Turnaround and Loader Assembly** onto the **Body Bars**, in front of the **Stock**.
 
-![Step 6 image 1](../../media/final/final-step-07_picture1.png)
+![Turnaround and Loader Assembly positioned on the Body Bars in front of the Stock](../../media/final/turnaround-body-bars-install.png)
 
-### Step 7
-Apply some Lube to the outer 127 O-Rings of the PlungerHead, the inner 016 O-Ring, as well as the inside of the CatchEnd.
+### Step 5 — Fit the Tube Spacer and Tube Holder
 
-![Step 7 image 1](../../media/final/final-step-08_picture1.png)
-![Step 7 image 2](../../media/final/final-step-08_picture2.png)
-![Step 7 image 3](../../media/final/final-step-08_picture3.png)
+Slide on the **Tube Spacer** and **Tube Holder**, as shown.
 
-### Step 8
-Slide the Core into the PlungerTube through the Receiver. Slide the Core all the way back, making sure the raised section on the back of the PrimeBlock clicks in behind the front section of the TransferBar Adapter. The PlungerHead should slide easily within the PlungerTube. If it does not, make sure to distribute the lube within the PlungerTube, applying more lube if necessary.
+![Tube Spacer and Tube Holder aligned for installation on the Body Bars](../../media/final/tube-spacer-holder-install.png)
 
-![Step 8 image 1](../../media/final/final-step-09_picture1.png)
-![Step 8 image 2](../../media/final/final-step-09_picture2.png)
+### Step 6 — Fit the Receiver Assembly
 
-### Step 9
-Slide on the MidBody of your choice. Make sure the dowels in the Receiver, as well as the nubs on both the middle of the Receiver and the top of the MidBody, line up and slot in cleanly. Slide the MidBody until flush with the Receiver, rotating the Handle out of the way if necessary.
+Slide your chosen **Receiver Assembly** onto the **Body Bars**.
 
-![Step 9 image 1](../../media/final/final-step-10_picture1.png)
-![Step 9 image 2](../../media/final/final-step-10_picture2.png)
+![Receiver Assembly aligned for sliding onto the Body Bars](../../media/final/receiver-install.png)
 
-### Step 10
-Apply some Lube in a ring around the Barrel around 1in/2.5cm from the back edge, then insert the Barrel through the PrimeBlock all the way down the blaster until seated fully inside the Turnaround. You should feel a distinct thunk as the barrel seats inside the 016 O-Ring within the Turnaround.
+### Step 7 — Lubricate the Plunger Head O-rings
 
-![Step 10 image 1](../../media/final/final-step-11_picture1.png)
-![Step 10 image 2](../../media/final/final-step-11_picture2.png)
+Apply lubricant to the outer O-rings of the **Plunger Head**.
 
-### Step 11
-Slide the GearTensionerAssembly onto the front of the blaster until flush with the MidBody.
+![Plunger Head showing the outer O-rings to lubricate](../../media/final/plunger-head-lubrication.png)
 
-![Step 11 image 1](../../media/final/final-step-12_picture1.png)
+### Step 8 — Insert the Core
 
-### Step 12
-Turn the OuterGear until the hole in the TensionerBlock lines up with the notch in the BodyBars, then insert a Quick-Release Pin to secure it in place. Hand tighten the OuterGear to tension the blaster until the body is stiff and the OuterGear can no longer be turned by hand. Especially when using PLA or plastics that are susceptible to creep, it is advisable to de-tension the blaster when not in use.
+Slide the **Core Assembly** into the blaster.
 
-![Step 12 image 1](../../media/final/final-step-13_picture1.png)
-![Step 12 image 2](../../media/final/final-step-13_picture2.png)
-![Step 12 image 3](../../media/final/final-step-13_picture3.png)
+![Core Assembly aligned for insertion into the blaster](../../media/final/core-install.png)
 
-### Step 13
-Again making sure the Barrel is pushed back fully in place and seated as far as it will go within the Turnaround, tighten the Thumbscrew in the Gear Tensioner Assembly to lock the Barrel in place. You can use the hex socket to tighten the Thumbscrew to further secure the Barrel in place, as the LockBlocks within the Gear Tensioner will prevent the metal portion of the Thumbscrew from making contact with the Barrel. Still, be careful not to significantly overtighten to avoid crushing the barrel.
+### Step 9 — Check Prime Block alignment
 
-![Step 13 image 1](../../media/final/final-step-14_picture1.png)
-![Step 13 image 2](../../media/final/final-step-14_picture2.png)
+Make sure the ridge on top of the **Prime Block** sits within the slot in the **Transfer Bar**.
 
-### Step 14
-If using the optional SCAR, insert two 016 O-Rings into the grooves in the backside of the SCAR. Then push it firmly onto the front of the Barrel until the SCAR snaps into place, with the Barrel seated firmly within both 016 O-Rings.
+![Arrow indicating the Prime Block ridge engaged within the Transfer Bar slot](../../media/final/prime-block-transfer-bar-alignment.png)
 
-![Step 14 image 1](../../media/final/final-step-15_picture1.png)
-![Step 14 image 2](../../media/final/final-step-15_picture2.png)
+### Step 10 — Clip the Mid Body onto the shroud assembly
 
-### Step 15
-!!! info "Source limitation"
-    The baseline guide references a firing-sequence animation, but the animation was not included in the available source material.
+Clip your chosen **Mid Body** onto the hook at the end of the **Shroud/Gear Tensioner Assembly**. Check that the hook engages the notch, as shown in the cutaway.
 
-### Step 16
-The blaster is complete! Insert a standard talon compatible magazine, then prime the blaster by pulling the Handle back (rotating if necessary for bolt action variants) until the Catch clicks and the Plunger Sub Assembly is locked in the compressed position, then push the Handle back into the forward position to load a dart. Aiming the blaster in a safe direction, pull the Trigger to shoot a dart! Enjoy!
+![Mid Body aligned with the hook at the rear of the Shroud/Gear Tensioner Assembly](../../media/final/mid-body-hook-exploded.png)
+![Mid Body clipped onto the Shroud/Gear Tensioner Assembly](../../media/final/mid-body-hook-installed.png)
+![Cutaway with an arrow showing the hook engaged in the Mid Body notch](../../media/final/mid-body-hook-cutaway.png)
+
+### Step 11 — Fit the front assembly
+
+Slide the combined **Mid Body** and **Shroud/Gear Tensioner Assembly** onto the front of the **Body Bars**. The holes in the **Body Bars** should roughly align with the hole in the **Tensioner Block**.
+
+![Mid Body, shroud, and Gear Tensioner assembly aligned with the front of the Body Bars](../../media/final/front-assembly-install.png)
+![Close-up showing approximate alignment of the Body Bar holes and Tensioner Block hole](../../media/final/tensioner-block-hole-alignment.png)
+
+### Step 12 — Install the front pin
+
+Insert the second clevis pin from the right side of the blaster, through the **Body Bars** and **Tensioner Block**. If needed, turn the **Outer Gear** to adjust the **Tensioner Block** until the holes align.
+
+!!! important "Wait to tension the blaster"
+    Do not tighten the **Outer Gear** to tension the blaster yet. Install and secure the barrel first, then tension the blaster in Step 14.
+
+![Front pin aligned for insertion from the right side through the Body Bars and Tensioner Block](../../media/final/front-pin-exploded.png)
+![Front pin inserted through the Body Bars and Tensioner Block before tensioning](../../media/final/front-pin-installed.png)
+
+### Step 13 — Install and secure the barrel
+
+Slide the barrel through the front of the shroud until it seats within the O-ring in the **Turnaround** at the back of the blaster.
+
+![Barrel aligned for insertion through the front of the shroud toward the Turnaround](../../media/final/barrel-install.png)
+
+Tighten the thumbscrews on both sides of the **Shroud/Gear Tensioner Assembly** to lock the barrel in place.
+
+![Gear Tensioner thumbscrews on both sides used to secure the barrel](../../media/final/barrel-thumbscrews.png)
+
+### Step 14 — Finish and tension the blaster
+
+Attach any muzzle devices you are using. Tighten the **Outer Gear** to tension the blaster.
+
+![Completed blaster with a muzzle device fitted](../../media/final/completed-blaster.png)
+
+!!! tip "Storage"
+    De-tension the blaster when storing it.
+
+The blaster is complete!
+
+!!! info "Firing-sequence animation unavailable"
+    The firing-sequence animation referenced by the baseline guide has not been supplied.

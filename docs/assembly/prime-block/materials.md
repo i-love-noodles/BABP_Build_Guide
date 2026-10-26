@@ -34,9 +34,11 @@ This page is generated from `docs/data/materials.yml`.
 <div class="material-card" markdown>
 **Barrel**
 
-  <a href="../../../media/prime-block/common-assembly-step-01_picture14.png" class="glightbox" data-type="image">
-    <img src="../../../media/prime-block/common-assembly-step-01_picture14.png" alt="Reference image for Barrel" loading="lazy">
+  <a href="../../../media/final/barrel-install.png" class="glightbox" data-type="image">
+    <img src="../../../media/final/barrel-install.png" alt="Reference image for Barrel" loading="lazy">
   </a>
+
+Barrel shown aligned for insertion through the front of the shroud.
 </div>
 
 <div class="material-card" markdown>
