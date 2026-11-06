@@ -17,6 +17,10 @@ This page is generated from `docs/data/materials.yml`.
 
 <div class="material-card" markdown>
 **M3 Socket Head Screw, 16 mm** × 2
+
+  <a href="../../../media/prime-block/m3-socket-head-16mm.png" class="glightbox" data-type="image">
+    <img src="../../../media/prime-block/m3-socket-head-16mm.png" alt="Reference image for M3 Socket Head Screw, 16 mm" loading="lazy">
+  </a>
 </div>
 
 </div>
@@ -59,6 +63,10 @@ This page is generated from `docs/data/materials.yml`.
 <div class="material-grid" markdown>
 <div class="material-card" markdown>
 **M3 Socket Head Screw, 4 mm** × 2
+
+  <a href="../../../media/prime-block/m3-socket-head-4mm.png" class="glightbox" data-type="image">
+    <img src="../../../media/prime-block/m3-socket-head-4mm.png" alt="Reference image for M3 Socket Head Screw, 4 mm" loading="lazy">
+  </a>
 </div>
 
 </div>

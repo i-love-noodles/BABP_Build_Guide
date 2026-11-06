@@ -84,6 +84,6 @@ table {
   height: 8rem;
   margin-top: 0.55rem;
   object-fit: contain;
-  background: var(--md-code-bg-color);
+  background: #fff;
   border-radius: 0.25rem;
 }

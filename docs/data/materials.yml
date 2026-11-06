@@ -25,14 +25,14 @@ components:
     note: Use Release, Pivot Release, or both.
     color: accent-1
   Barrel:
-    image: final/barrel-install.png
-    note: Barrel shown aligned for insertion through the front of the shroud.
+    image: final/barrel.png
   BarrelGear:
     label: Barrel Gear
     image: gear-tensioner/barrel-gear.png
   Bearing_623:
     label: 623 POM Bearing
-    image: prime-block/common-assembly-step-01_picture2.png
+    image: prime-block/bearing-623.png
+    note: Seven per prime block (two front, two rear, one adjustable bottom bearing, and two additional bottom bearings).
   BipodButton:
     label: Bipod Button
     image: shroud/bipod-sub-assembly-step-01_picture7.png
@@ -71,7 +71,8 @@ components:
     image: core/catch-end.png
   CatchLever:
     label: Catch Lever
-    image: prime-block/common-assembly-step-01_picture12.png
+    image: prime-block/catch-lever.png
+    note: One required for every prime-block variant.
   CatchTube:
     label: Catch Tube
     image: core/printed-catch-tube.png
@@ -92,8 +93,25 @@ components:
   Grip:
     image: receiver/grip.png
   HandleHead:
-    label: Handle Head
-    image: prime-block/dual-straight-pull-step-01_picture3.png
+    label: Ball
+    image: prime-block/handle-ball.png
+    note: Compatible with all five prime blocks. Use one handle for a single-sided build or two for dual straight-pull.
+  HandleBallLarge:
+    label: Large Ball
+    image: prime-block/handle-ball-large.png
+    note: Compatible with all five prime blocks. Use one handle for a single-sided build or two for dual straight-pull.
+  HandleBallExtraLarge:
+    label: Extra-Large Ball
+    image: prime-block/handle-ball-extra-large.png
+    note: Compatible with all five prime blocks. Use one handle for a single-sided build or two for dual straight-pull.
+  HandleHex:
+    label: Hex
+    image: prime-block/handle-hex.png
+    note: Compatible with all five prime blocks. Use one handle for a single-sided build or two for dual straight-pull.
+  HandleRibbed:
+    label: Ribbed
+    image: prime-block/handle-ribbed.png
+    note: Compatible with all five prime blocks. Use one handle for a single-sided build or two for dual straight-pull.
   InnerGear:
     label: Inner Gear
     image: gear-tensioner/inner-gear.png
@@ -127,11 +145,28 @@ components:
     label: Plunger Tube
     image: turnaround/turnaround-step-02_picture6.png
   PrimeBlock:
-    label: Prime Block
-    image: prime-block/common-assembly-step-01_picture18.png
+    label: Right Bolt Action Prime Block
+    image: prime-block/prime-block-right-bolt.png
+    note: Choose one of the five prime-block variants.
+  PrimeBlockLeftBolt:
+    label: Left Bolt Action Prime Block
+    image: prime-block/prime-block-left-bolt.png
+    note: Choose one of the five prime-block variants.
+  PrimeBlockRightStraight:
+    label: Right Straight Pull Prime Block
+    image: prime-block/prime-block-right-straight.png
+    note: Choose one of the five prime-block variants.
+  PrimeBlockLeftStraight:
+    label: Left Straight Pull Prime Block
+    image: prime-block/prime-block-left-straight.png
+    note: Choose one of the five prime-block variants.
+  PrimeBlockDualStraight:
+    label: Dual Straight Pull Prime Block
+    image: prime-block/prime-block-dual-straight.png
+    note: Choose one of the five prime-block variants.
   PumpBars:
     label: Pump Bars
-    image: prime-block/common-assembly-step-01_picture15.png
+    image: prime-block/pump-bars.png
   Pusher:
     image: loader/pusher.png
   PrintedBarFront:
@@ -287,20 +322,23 @@ hardware:
     label: "3/32 inch Dowel"
   dowel_3_32_3_4:
     label: "3/32 inch Dowel, 3/4 inch"
-  dowel_3_32_quarter:
-    label: "3/32 inch Dowel, 1/4 inch"
+    image: prime-block/dowel-3-32-3-4.png
   heat_set_insert_6_32:
     label: "6-32 Heat Set Insert"
   heat_set_m3x5x4:
     label: "M3x5x4 Heat Set Insert"
   m3_button_head_8mm:
     label: "M3 Button Head Screw, 8 mm"
+    image: prime-block/m3-button-head-8mm.png
   m3_socket_head_4mm:
     label: "M3 Socket Head Screw, 4 mm"
-  m3_socket_head_8mm:
-    label: "M3 Socket Head Screw, 8 mm"
+    image: prime-block/m3-socket-head-4mm.png
   m3_socket_head_16mm:
     label: "M3 Socket Head Screw, 16 mm"
+    image: prime-block/m3-socket-head-16mm.png
+  m5_socket_head_50mm:
+    label: "M5 Socket Head Screw, 50 mm"
+    image: prime-block/m5-socket-head-50mm.png
   m3_thumbscrew_12mm:
     label: "M3 Plastic-Head Knurled Thumbscrew, 12 mm"
   m5_square_nut_2_7mm:
@@ -311,8 +349,6 @@ hardware:
     label: "M5 Washer"
   clevis_pin_3_16_1_9_16:
     label: "3/16 inch Clevis Pin, 1-9/16 inch usable length"
-  nut_6_32:
-    label: "6-32 Nut"
   oring_016:
     label: "016 O-Ring"
   oring_127:
@@ -321,8 +357,6 @@ hardware:
     label: "202 O-Ring"
   screw_1_4_20_3_8:
     label: "1/4-20 Screw, 3/8 inch"
-  screw_6_32_2in_phillips:
-    label: "6-32 Phillips Head Screw, 2 inch"
   screw_6_32_phillips:
     label: "6-32 Phillips Screw"
   screw_6_32_socket_head:
@@ -496,42 +530,31 @@ sections:
   prime-block:
     base:
       components:
-        - PrimeBlock
         - PumpBars
         - CatchLever
         - Barrel
         - Bearing_623
       hardware:
-        - m3_socket_head_8mm: 7
-        - dowel_3_32_quarter: 1
+        - m3_button_head_8mm: 11
+        - dowel_3_32_3_4: 1
+        - m5_socket_head_50mm: 2
+        - m3_socket_head_16mm: 2
+        - m3_socket_head_4mm: 2
     variants:
-      bolt-action:
+      prime-block-selection:
+        components:
+          - PrimeBlock
+          - PrimeBlockLeftBolt
+          - PrimeBlockRightStraight
+          - PrimeBlockLeftStraight
+          - PrimeBlockDualStraight
+      handle-selection:
         components:
           - HandleHead
-        hardware:
-          - nut_6_32: 4
-          - screw_6_32_phillips: 4
-          - screw_6_32_socket_head: 4
-          - screw_6_32_2in_phillips: 4
-
-      straight-pull:
-        components:
-          - HandleHead
-        hardware:
-          - nut_6_32: 4
-          - screw_6_32_phillips: 4
-          - screw_6_32_socket_head: 4
-          - screw_6_32_2in_phillips: 4
-
-      dual-straight-pull:
-        components:
-          - HandleHead
-        hardware:
-          - nut_6_32: 4
-          - screw_6_32_phillips: 4
-          - screw_6_32_socket_head: 4
-          - screw_6_32_2in_phillips: 4
-
+          - HandleBallLarge
+          - HandleBallExtraLarge
+          - HandleHex
+          - HandleRibbed
   core:
     base:
       components:

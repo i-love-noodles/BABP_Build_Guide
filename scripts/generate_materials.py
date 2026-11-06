@@ -34,6 +34,8 @@ VARIANT_TITLES = {
     "right-window": "Right Window Receiver",
     "dual-window": "Dual Window Receiver",
     "shroud-selection": "Shroud Selection",
+    "prime-block-selection": "Prime Block Selection",
+    "handle-selection": "Handle Selection",
     "bolt-action": "Bolt Action",
     "straight-pull": "Straight Pull",
     "dual-straight-pull": "Dual Straight Pull",
@@ -109,6 +111,14 @@ def render_group(data: dict, group: dict, output: Path, heading_level: int) -> l
 def render_section(data: dict, section_id: str, section: dict, output: Path) -> str:
     title = SECTION_TITLES.get(section_id, section_id.replace("-", " ").title())
     lines = [f"# {title} Materials", "", "This page is generated from `docs/data/materials.yml`.", ""]
+    if section_id == "prime-block":
+        lines.extend([
+            '!!! info "Maximum quantities across configurations"',
+            "    This list covers the maximum requirements across all prime-block configurations. Not every piece may be used, depending on your configuration.",
+            "",
+            "    Choose one prime block and your preferred handle style from the options below. Every handle option fits every prime block. Allow up to two handles; use one for bolt action or single-sided straight-pull, or two for dual straight-pull. Use one Catch Lever, one pair of Pump Bars, one barrel, and seven 623 POM bearings.",
+            "",
+        ])
     if section_id == "core":
         lines.extend([
             '!!! warning "Mixed production and legacy beta materials"',
@@ -129,12 +139,14 @@ def render_section(data: dict, section_id: str, section: dict, output: Path) -> 
             "    Muzzle devices are optional. Use the materials and instructions specified for your chosen device.",
             "",
         ])
-    lines.extend(["## Base Materials", ""])
+    base_title = "Materials for All Configurations" if section_id == "prime-block" else "Base Materials"
+    lines.extend([f"## {base_title}", ""])
     lines.extend(render_group(data, section.get("base") or {}, output, 3))
 
     variants = section.get("variants") or {}
     if variants:
-        lines.extend(["## Variant Materials", ""])
+        variants_title = "Prime Block and Handle Choices" if section_id == "prime-block" else "Variant Materials"
+        lines.extend([f"## {variants_title}", ""])
         for variant_id, group in variants.items():
             variant_title = VARIANT_TITLES.get(variant_id, variant_id.replace("-", " ").title())
             lines.extend([f"### {variant_title}", ""])

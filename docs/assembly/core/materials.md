@@ -57,9 +57,11 @@ This page is generated from `docs/data/materials.yml`.
 <div class="material-card" markdown>
 **Catch Lever**
 
-  <a href="../../../media/prime-block/common-assembly-step-01_picture12.png" class="glightbox" data-type="image">
-    <img src="../../../media/prime-block/common-assembly-step-01_picture12.png" alt="Reference image for Catch Lever" loading="lazy">
+  <a href="../../../media/prime-block/catch-lever.png" class="glightbox" data-type="image">
+    <img src="../../../media/prime-block/catch-lever.png" alt="Reference image for Catch Lever" loading="lazy">
   </a>
+
+One required for every prime-block variant.
 </div>
 
 <div class="material-card" markdown>
@@ -87,10 +89,18 @@ Compression spring stock, spring-tempered steel, 11 inches long, 1.219 inches OD
 
 <div class="material-card" markdown>
 **M3 Button Head Screw, 8 mm** × 4
+
+  <a href="../../../media/prime-block/m3-button-head-8mm.png" class="glightbox" data-type="image">
+    <img src="../../../media/prime-block/m3-button-head-8mm.png" alt="Reference image for M3 Button Head Screw, 8 mm" loading="lazy">
+  </a>
 </div>
 
 <div class="material-card" markdown>
 **M3 Socket Head Screw, 4 mm** × 4
+
+  <a href="../../../media/prime-block/m3-socket-head-4mm.png" class="glightbox" data-type="image">
+    <img src="../../../media/prime-block/m3-socket-head-4mm.png" alt="Reference image for M3 Socket Head Screw, 4 mm" loading="lazy">
+  </a>
 </div>
 
 <div class="material-card" markdown>

@@ -68,6 +68,10 @@ Optional. Fit at most one bottom rail length.
 
 <div class="material-card" markdown>
 **M3 Button Head Screw, 8 mm** × 8
+
+  <a href="../../../media/prime-block/m3-button-head-8mm.png" class="glightbox" data-type="image">
+    <img src="../../../media/prime-block/m3-button-head-8mm.png" alt="Reference image for M3 Button Head Screw, 8 mm" loading="lazy">
+  </a>
 </div>
 
 </div>
@@ -301,6 +305,10 @@ Optional. Fit at most one bottom rail length.
 
 <div class="material-card" markdown>
 **M3 Button Head Screw, 8 mm** × 8
+
+  <a href="../../../media/prime-block/m3-button-head-8mm.png" class="glightbox" data-type="image">
+    <img src="../../../media/prime-block/m3-button-head-8mm.png" alt="Reference image for M3 Button Head Screw, 8 mm" loading="lazy">
+  </a>
 </div>
 
 </div>
@@ -347,6 +355,10 @@ Optional. Fit at most one bottom rail length.
 
 <div class="material-card" markdown>
 **M3 Button Head Screw, 8 mm** × 4
+
+  <a href="../../../media/prime-block/m3-button-head-8mm.png" class="glightbox" data-type="image">
+    <img src="../../../media/prime-block/m3-button-head-8mm.png" alt="Reference image for M3 Button Head Screw, 8 mm" loading="lazy">
+  </a>
 </div>
 
 </div>

@@ -92,6 +92,10 @@ Two required.
 <div class="material-grid" markdown>
 <div class="material-card" markdown>
 **3/32 inch Dowel, 3/4 inch** × 2
+
+  <a href="../../../media/prime-block/dowel-3-32-3-4.png" class="glightbox" data-type="image">
+    <img src="../../../media/prime-block/dowel-3-32-3-4.png" alt="Reference image for 3/32 inch Dowel, 3/4 inch" loading="lazy">
+  </a>
 </div>
 
 <div class="material-card" markdown>
@@ -112,10 +116,18 @@ Two required.
 
 <div class="material-card" markdown>
 **M3 Socket Head Screw, 16 mm** × 2
+
+  <a href="../../../media/prime-block/m3-socket-head-16mm.png" class="glightbox" data-type="image">
+    <img src="../../../media/prime-block/m3-socket-head-16mm.png" alt="Reference image for M3 Socket Head Screw, 16 mm" loading="lazy">
+  </a>
 </div>
 
 <div class="material-card" markdown>
 **M3 Button Head Screw, 8 mm** × 4
+
+  <a href="../../../media/prime-block/m3-button-head-8mm.png" class="glightbox" data-type="image">
+    <img src="../../../media/prime-block/m3-button-head-8mm.png" alt="Reference image for M3 Button Head Screw, 8 mm" loading="lazy">
+  </a>
 </div>
 
 <div class="material-card" markdown>
