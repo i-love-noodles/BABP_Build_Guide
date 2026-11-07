@@ -4,11 +4,6 @@
 
 Select your prime-block variant under **Assembly** and follow its walkthrough from Step 1. Each tab covers bearing installation, the Catch Lever, handle reinforcement and attachment, and both sides of the pump-bar installation.
 
-!!! info "Production procedure in progress"
-    Steps 1–11 are confirmed for production. Confirmation of any further steps and the completed assembly is still pending.
-
-    The baseline has no substantive bolt-action or single-sided straight-pull procedure. Its unverified beta dual straight-pull instructions are not used here.
-
 ## Materials
 
 [View Materials List](materials.md)
