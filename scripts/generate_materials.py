@@ -121,12 +121,12 @@ def render_section(data: dict, section_id: str, section: dict, output: Path) -> 
         ])
     if section_id == "core":
         lines.extend([
-            '!!! warning "Mixed production and legacy beta materials"',
-            "    The Plunger Head, Catch Tube, Catch End, Spring Base, Main Spring, M3 screws, M3x5x4 heat sets, and O-rings are confirmed for the production Plunger Assembly. Of the three dash-127 O-rings, one is a seal, one is a bumper, and one is a spare.",
+            '!!! note "Materials for both Core stages"',
+            "    This list covers the [Plunger Assembly](plunger-sub-assembly.md) and [Core Final Assembly](final-assembly.md). Use one of each listed component except the Catch Bearings, which require two. The Catch Lever is already included in the Prime Block Assembly; do not prepare an extra one.",
             "",
-            "    The Catch, Catch Lever, Catch Bearing, four 6-32 socket-head screws, 0.625-inch compression spring, and Loctite remain legacy beta final-core requirements and have not been verified for production. Do not use those entries as a production shopping or assembly list.",
+            "    Of the eight M3 × 4 mm socket-head screws, four attach the Catch End to the Catch Tube, two secure the Catch, and two secure the Plunger Assembly to the Pump Bars. Threadlocker (Loctite) is required on the four Final Assembly screws, especially the Catch screws; it is not needed on the four Catch End screws.",
             "",
-            "    For the confirmed plunger requirements and lubricant use, follow the [Plunger Assembly instructions](plunger-sub-assembly.md).",
+            "    Of the three dash-127 O-rings, one is a seal, one is a bumper, and one is a spare. Follow the Plunger Assembly instructions for lubricant use.",
             "",
         ])
     if section_id == "final":

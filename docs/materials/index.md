@@ -160,17 +160,19 @@ Both Body Bars are shown aligned with the Stock/Magwell Assembly.
 <div class="material-card" markdown>
 **Catch**
 
-  <a href="../media/core/final-assembly-step-01_picture3.png" class="glightbox" data-type="image">
-    <img src="../media/core/final-assembly-step-01_picture3.png" alt="Reference image for Catch" loading="lazy">
+  <a href="../media/core/catch.png" class="glightbox" data-type="image">
+    <img src="../media/core/catch.png" alt="Reference image for Catch" loading="lazy">
   </a>
 </div>
 
 <div class="material-card" markdown>
 **Catch Bearing**
 
-  <a href="../media/core/final-assembly-step-01_picture8.png" class="glightbox" data-type="image">
-    <img src="../media/core/final-assembly-step-01_picture8.png" alt="Reference image for Catch Bearing" loading="lazy">
+  <a href="../media/core/catch-bearings.png" class="glightbox" data-type="image">
+    <img src="../media/core/catch-bearings.png" alt="Reference image for Catch Bearing" loading="lazy">
   </a>
+
+Two required for Core Final Assembly; the render shows the pair.
 </div>
 
 <div class="material-card" markdown>

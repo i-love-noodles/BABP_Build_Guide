@@ -62,10 +62,11 @@ components:
     image: final/body-bars-stock-exploded.png
     note: Both Body Bars are shown aligned with the Stock/Magwell Assembly.
   Catch:
-    image: core/final-assembly-step-01_picture3.png
+    image: core/catch.png
   CatchBearing:
     label: Catch Bearing
-    image: core/final-assembly-step-01_picture8.png
+    image: core/catch-bearings.png
+    note: Two required for Core Final Assembly; the render shows the pair.
   CatchEnd:
     label: Catch End
     image: core/catch-end.png
@@ -569,8 +570,7 @@ sections:
         - main_spring: 1
         - heat_set_m3x5x4: 4
         - m3_button_head_8mm: 4
-        - m3_socket_head_4mm: 4
-        - screw_6_32_socket_head: 4
+        - m3_socket_head_4mm: 8
         - spring_0_625: 1
         - oring_127: 3
         - oring_016: 1

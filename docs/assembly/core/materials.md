@@ -2,12 +2,12 @@
 
 This page is generated from `docs/data/materials.yml`.
 
-!!! warning "Mixed production and legacy beta materials"
-    The Plunger Head, Catch Tube, Catch End, Spring Base, Main Spring, M3 screws, M3x5x4 heat sets, and O-rings are confirmed for the production Plunger Assembly. Of the three dash-127 O-rings, one is a seal, one is a bumper, and one is a spare.
+!!! note "Materials for both Core stages"
+    This list covers the [Plunger Assembly](plunger-sub-assembly.md) and [Core Final Assembly](final-assembly.md). Use one of each listed component except the Catch Bearings, which require two. The Catch Lever is already included in the Prime Block Assembly; do not prepare an extra one.
 
-    The Catch, Catch Lever, Catch Bearing, four 6-32 socket-head screws, 0.625-inch compression spring, and Loctite remain legacy beta final-core requirements and have not been verified for production. Do not use those entries as a production shopping or assembly list.
+    Of the eight M3 × 4 mm socket-head screws, four attach the Catch End to the Catch Tube, two secure the Catch, and two secure the Plunger Assembly to the Pump Bars. Threadlocker (Loctite) is required on the four Final Assembly screws, especially the Catch screws; it is not needed on the four Catch End screws.
 
-    For the confirmed plunger requirements and lubricant use, follow the [Plunger Assembly instructions](plunger-sub-assembly.md).
+    Of the three dash-127 O-rings, one is a seal, one is a bumper, and one is a spare. Follow the Plunger Assembly instructions for lubricant use.
 
 ## Base Materials
 
@@ -49,8 +49,8 @@ This page is generated from `docs/data/materials.yml`.
 <div class="material-card" markdown>
 **Catch**
 
-  <a href="../../../media/core/final-assembly-step-01_picture3.png" class="glightbox" data-type="image">
-    <img src="../../../media/core/final-assembly-step-01_picture3.png" alt="Reference image for Catch" loading="lazy">
+  <a href="../../../media/core/catch.png" class="glightbox" data-type="image">
+    <img src="../../../media/core/catch.png" alt="Reference image for Catch" loading="lazy">
   </a>
 </div>
 
@@ -67,9 +67,11 @@ One required for every prime-block variant.
 <div class="material-card" markdown>
 **Catch Bearing**
 
-  <a href="../../../media/core/final-assembly-step-01_picture8.png" class="glightbox" data-type="image">
-    <img src="../../../media/core/final-assembly-step-01_picture8.png" alt="Reference image for Catch Bearing" loading="lazy">
+  <a href="../../../media/core/catch-bearings.png" class="glightbox" data-type="image">
+    <img src="../../../media/core/catch-bearings.png" alt="Reference image for Catch Bearing" loading="lazy">
   </a>
+
+Two required for Core Final Assembly; the render shows the pair.
 </div>
 
 </div>
@@ -96,15 +98,11 @@ Compression spring stock, spring-tempered steel, 11 inches long, 1.219 inches OD
 </div>
 
 <div class="material-card" markdown>
-**M3 Socket Head Screw, 4 mm** × 4
+**M3 Socket Head Screw, 4 mm** × 8
 
   <a href="../../../media/prime-block/m3-socket-head-4mm.png" class="glightbox" data-type="image">
     <img src="../../../media/prime-block/m3-socket-head-4mm.png" alt="Reference image for M3 Socket Head Screw, 4 mm" loading="lazy">
   </a>
-</div>
-
-<div class="material-card" markdown>
-**6-32 Socket Head Screw** × 4
 </div>
 
 <div class="material-card" markdown>

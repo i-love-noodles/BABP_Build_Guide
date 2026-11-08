@@ -1,35 +1,93 @@
-# Final Assembly
+# Core Final Assembly
+
+## Overview
+
+Fit and check the Catch mechanism, then attach the Plunger Assembly to complete the Core. Start with your completed [Prime Block Assembly](../prime-block/index.md) and [Plunger Assembly](plunger-sub-assembly.md).
+
+## Materials
+
+[View Core Materials List](materials.md)
+
+For this stage, prepare:
+
+- 1 Catch
+- 2 Catch Bearings
+- 1 compression spring, 0.625 inches long
+- 4 M3 × 4 mm socket-head screws
+- Threadlocker (Loctite)
+
+The Catch Lever and Pump Bars are already fitted to the Prime Block Assembly.
+
+![Catch](../../media/core/catch.png)
+![Two Catch Bearings](../../media/core/catch-bearings.png)
+
+!!! warning "Threadlocker is required"
+    Use threadlocker on all four M3 × 4 mm screws installed on this page. This is especially important for the two screws securing the Catch. These screws thread into the Pump Bars; seat them fully.
 
 ## Steps
 
-### Step 1
-Slide the Catch onto the PrimeBlock Assembly as shown, until it is just in front of the CatchLever. Make sure the orientation of the Catch is correct, with the pointy side facing down and the larger side facing towards the PrimeBlock.
+### Step 1 — Position the Catch
 
-![Step 1 image 11](../../media/core/final-assembly-step-01_picture11.png)
+Turn the **Prime Block Assembly upside down**. Slide the **Catch** onto the **Pump Bars** until it is just in front of the **Catch Lever**.
 
-### Step 2
-Rotate the Catch Lever down, and insert a  0.625" Long Compression Spring into the bottom of the PrimeBlock as shown. Rotate the Catch Lever back up, trapping the spring into the circular indent on its top, then slide the Catch under the Catch Lever to lock it in place.
+With the assembly upside down, the Catch's **pointed end faces up**, on the same side as the Catch Lever. Its larger side faces the Prime Block.
 
-![Step 2 image 1](../../media/core/final-assembly-step-02_picture1.png)
-![Step 2 image 2](../../media/core/final-assembly-step-02_picture2.png)
-![Step 2 image 3](../../media/core/final-assembly-step-02_picture3.png)
-![Step 2 image 4](../../media/core/final-assembly-step-02_picture4.png)
+![Upside-down Prime Block Assembly with the Catch on the Pump Bars, pointed end up beside the Catch Lever](../../media/core/slide-catch-onto-pump-bars.png)
 
-### Step 3
-Attach the Catch to the Pump Bars using (2)  6-32 ⅛” Socket Head Screws screwed through (2) CatchBearings. Loctite is highly recommended.
+### Step 2 — Seat the Catch Lever spring
 
-![Step 3 image 1](../../media/core/final-assembly-step-03_picture1.png)
-![Step 3 image 2](../../media/core/final-assembly-step-03_picture2.png)
+Raise the **Catch Lever** and place one **0.625-inch compression spring** in the notch shown.
 
-### Step 4
-Note: the CatchBearings are considered a semi-consumable part. They can wear out over time, especially if they are detached and reattached.
+![Compression spring aligned with its seat beside the raised Catch Lever](../../media/core/catch-lever-spring-exploded.png)
+![Compression spring seated beside the raised Catch Lever](../../media/core/catch-lever-spring-seated.png)
 
-### Step 5
-Warning: Installing the PlungerAssembly upside-down can cause the core to jam closed. Pay careful attention to alignment.
+### Step 3 — Lower and retain the Catch Lever
 
-![Step 5 image 1](../../media/core/final-assembly-step-05_picture1.png)
-![Step 5 image 2](../../media/core/final-assembly-step-05_picture2.png)
-![Step 5 image 3](../../media/core/final-assembly-step-05_picture3.png)
+Lower the **Catch Lever** to capture the spring, and hold it down.
 
-### Step 6
-Line up the Plunger Assembly with the PrimeBlock Assembly,  making sure the angle of the CatchEnd aligns with the face of the Catch. Slide the Plunger Assembly into the CatchEnd, then secure with (2) 6-32 ⅛” Socket Head Screw
+![Catch Lever lowered over the spring and held down](../../media/core/catch-lever-lowered.png)
+
+While holding the lever down, slide the **Catch** over it so the lever and spring are retained.
+
+![Catch slid over the Catch Lever to retain the lever and spring](../../media/core/catch-retaining-lever.png)
+
+### Step 4 — Secure the Catch
+
+!!! warning "Do not omit threadlocker"
+    Threadlocker is especially important on these two Catch screws.
+
+Apply **threadlocker** to two **M3 × 4 mm socket-head screws**. Pass each screw through a **Catch Bearing**, then secure the **Catch** to the **Pump Bars**. Fully seat both screws.
+
+![Two Catch Bearings and M3 screws aligned with the Catch and Pump Bars](../../media/core/catch-screws-bearings-exploded.png)
+![Catch secured to the Pump Bars with both Catch Bearings and screws installed](../../media/core/catch-screws-bearings-installed.png)
+
+!!! note "Catch Bearing wear"
+    Catch Bearings are semi-consumable parts. They can wear over time, especially if detached and reattached.
+
+### Step 5 — Check catch operation
+
+Operate the catch mechanism as shown in the animation. Check for **free, smooth movement** and **spring return** before fitting the Plunger Assembly.
+
+![Animation demonstrating catch movement and spring return](../../media/core/catch-operation-check.gif)
+
+### Step 6 — Align the Plunger Assembly
+
+!!! warning "Check the Plunger Assembly orientation"
+    Installing the Plunger Assembly upside down can jam the core closed. Align the Catch End's angled face with the Catch's angled face before sliding the assembly into place.
+
+Line up the **Plunger Assembly** with the **Prime Block Assembly**, matching the angled faces as shown.
+
+![Plunger Assembly aligned with the Prime Block Assembly, with the Catch End and Catch angled faces matching](../../media/core/plunger-core-alignment.png)
+
+### Step 7 — Fit and secure the Plunger Assembly
+
+Slide the **Plunger Assembly** onto the **Pump Bars**, keeping the alignment from Step 6.
+
+Apply **threadlocker** to the remaining two **M3 × 4 mm socket-head screws**, then install and fully seat them to secure the assembly to the **Pump Bars**.
+
+![Plunger Assembly on the Pump Bars with the two M3 screws shown before installation](../../media/core/plunger-pump-bars-screws-exploded.png)
+![Plunger Assembly secured to the Pump Bars with both screws installed](../../media/core/plunger-pump-bars-screws-installed.png)
+
+## Completed assembly
+
+![Completed Core Assembly](../../media/core/core-assembly-completed.png)

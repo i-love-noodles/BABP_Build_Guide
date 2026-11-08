@@ -1,4 +1,4 @@
-# Plunger Sub Assembly
+# Plunger Sub-Assembly
 
 [View Core Materials List](materials.md)
 
@@ -154,6 +154,3 @@ Apply lubricant to the **inner dash-016 O-Ring** in the **Plunger Head**. Then c
 ## Next stage
 
 [Continue to Core Final Assembly →](final-assembly.md)
-
-!!! warning "Final Assembly production update pending"
-    The next page still contains legacy beta instructions and has not yet been verified for production. Do not use it as a production procedure.
