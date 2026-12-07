@@ -1,8 +1,5 @@
 # Railgun Variant
 
-!!! info "Draft"
-    This page is a draft for the production railgun and has not been reviewed yet.
-
 ## Steps
 
 ### Step 1

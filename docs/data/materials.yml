@@ -33,18 +33,6 @@ components:
     label: 623 POM Bearing
     image: prime-block/bearing-623.png
     note: Seven per prime block (two front, two rear, one adjustable bottom bearing, and two additional bottom bearings).
-  BipodButton:
-    label: Bipod Button
-    image: shroud/bipod-sub-assembly-step-01_picture7.png
-  BipodCap:
-    label: Bipod Cap
-    image: shroud/bipod-sub-assembly-step-01_picture8.png
-  BipodCore:
-    label: Bipod Core
-    image: shroud/bipod-sub-assembly-step-01_picture9.png
-  BipodSubAssembly:
-    label: Bipod Sub-Assembly
-    image: shroud/bipod-sub-assembly-step-01_picture1.png
   StockAssembly:
     label: Stock/Magwell Assembly
     image: final/body-bars-stock-exploded.png
@@ -116,12 +104,6 @@ components:
   InnerGear:
     label: Inner Gear
     image: gear-tensioner/inner-gear.png
-  LeftLeg:
-    label: Left Leg
-    image: shroud/bipod-sub-assembly-step-01_picture6.png
-  LeftLockNub:
-    label: Left Lock Nub
-    image: shroud/bipod-sub-assembly-step-01_picture11.png
   LockBlock:
     label: Barrel Lock Block
     image: gear-tensioner/barrel-lock-block.png
@@ -144,7 +126,7 @@ components:
     image: core/plunger-head.png
   PlungerTube:
     label: Plunger Tube
-    image: turnaround/turnaround-step-02_picture6.png
+    image: turnaround/plunger-tube.png
   PrimeBlock:
     label: Right Bolt Action Prime Block
     image: prime-block/prime-block-right-bolt.png
@@ -253,28 +235,6 @@ components:
     label: Railgun Top Rail
     image: shroud/railgun-top-rail.png
     color: main
-  RGB_Base:
-    label: Bipod Shroud Base
-    image: shroud/bipod-step-01_picture10.png
-  RGB_BottomSupportBar:
-    label: Bipod Shroud Bottom Support Bar
-    image: shroud/bipod-step-01_picture3.png
-  RGB_Insert:
-    label: Bipod Shroud Insert
-    image: shroud/bipod-step-01_picture12.png
-  RGB_MainBody:
-    label: Bipod Shroud Main Body
-    image: shroud/bipod-step-01_picture11.png
-    note: Awaiting a production update; the current render and bipod assembly instructions are from the beta.
-  RGB_TopSupportBar:
-    label: Bipod Shroud Top Support Bar
-    image: shroud/bipod-step-01_picture2.png
-  RightLeg:
-    label: Right Leg
-    image: shroud/bipod-sub-assembly-step-01_picture5.png
-  RightLockNub:
-    label: Right Lock Nub
-    image: shroud/bipod-sub-assembly-step-01_picture10.png
   Sear:
     image: receiver/sear.png
   SideGear:
@@ -319,15 +279,12 @@ components:
     image: turnaround/turnaround.png
 
 hardware:
-  dowel_3_32:
-    label: "3/32 inch Dowel"
   dowel_3_32_3_4:
     label: "3/32 inch Dowel, 3/4 inch"
     image: prime-block/dowel-3-32-3-4.png
-  heat_set_insert_6_32:
-    label: "6-32 Heat Set Insert"
   heat_set_m3x5x4:
     label: "M3x5x4 Heat Set Insert"
+    image: stock-magwell/heat-set-m3x5x4.png
   m3_button_head_8mm:
     label: "M3 Button Head Screw, 8 mm"
     image: prime-block/m3-button-head-8mm.png
@@ -342,33 +299,38 @@ hardware:
     image: prime-block/m5-socket-head-50mm.png
   m3_thumbscrew_12mm:
     label: "M3 Plastic-Head Knurled Thumbscrew, 12 mm"
+    image: gear-tensioner/m3-thumbscrew-12mm.png
   m5_square_nut_2_7mm:
     label: "M5 Thin-Profile Square Nut, 2.7 mm thick"
+    image: gear-tensioner/m5-square-nut.png
   m5_button_head_20mm:
     label: "M5 Button Head Screw, 20 mm"
+    image: gear-tensioner/m5-button-head-20mm.png
   washer_m5:
     label: "M5 Washer"
+    image: gear-tensioner/washer-m5.png
   clevis_pin_3_16_1_9_16:
     label: "3/16 inch Clevis Pin, 1-9/16 inch usable length"
+    image: stock-magwell/clevis-pin.png
   oring_016:
     label: "016 O-Ring"
+    image: core/oring-016.png
   oring_127:
     label: "127 O-Ring"
+    image: core/oring-127.png
   oring_202:
     label: "202 O-Ring"
+    image: loader/oring-202.png
   screw_1_4_20_3_8:
     label: "1/4-20 Screw, 3/8 inch"
-  screw_6_32_phillips:
-    label: "6-32 Phillips Screw"
-  screw_6_32_socket_head:
-    label: "6-32 Socket Head Screw"
+    image: loader/pusher-screw.png
   main_spring:
     label: "Main Spring"
+    image: core/main-spring.jpg
     note: 'Compression spring stock, spring-tempered steel, 11 inches long, 1.219 inches OD, 1.037 inches ID.'
   spring_0_625:
     label: "0.625\" Compression Spring"
-  spring_bipod_lock:
-    label: "Bipod Lock Spring"
+    image: stock-magwell/compression-spring-0-625.png
 consumables:
   loctite:
     label: "Loctite"
@@ -418,36 +380,6 @@ sections:
         hardware:
           - heat_set_m3x5x4: 10
           - m3_button_head_8mm: 8
-
-      bipod-sub-assembly:
-        components:
-          - BipodCore
-          - RightLeg
-          - LeftLeg
-          - RightLockNub
-          - LeftLockNub
-          - BipodCap
-          - BipodButton
-        hardware:
-          - screw_6_32_socket_head: 2
-          - screw_6_32_phillips: 1
-          - dowel_3_32: 2
-          - spring_bipod_lock: 1
-
-      bipod:
-        components:
-          - RGB_MainBody
-          - RGB_Base
-          - RGB_Insert
-          - RGB_TopSupportBar
-          - RGB_BottomSupportBar
-          - BipodSubAssembly
-        hardware:
-          - heat_set_insert_6_32: 1
-          - screw_6_32_phillips: 1
-          - screw_6_32_socket_head: 6
-        consumables:
-          - loctite
 
       mlok-long:
         components:
@@ -524,7 +456,6 @@ sections:
       shroud-selection:
         components:
           - RG_MainBody
-          - RGB_MainBody
           - MLOK_MainBody
           - MLOKShort_MainBody
 

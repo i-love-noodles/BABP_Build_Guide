@@ -9,10 +9,18 @@ This page is generated from `docs/data/materials.yml`.
 <div class="material-grid" markdown>
 <div class="material-card" markdown>
 **1/4-20 Screw, 3/8 inch** × 1
+
+  <a href="../../../media/loader/pusher-screw.png" class="glightbox" data-type="image">
+    <img src="../../../media/loader/pusher-screw.png" alt="Reference image for 1/4-20 Screw, 3/8 inch" loading="lazy">
+  </a>
 </div>
 
 <div class="material-card" markdown>
 **202 O-Ring** × 1
+
+  <a href="../../../media/loader/oring-202.png" class="glightbox" data-type="image">
+    <img src="../../../media/loader/oring-202.png" alt="Reference image for 202 O-Ring" loading="lazy">
+  </a>
 </div>
 
 <div class="material-card" markdown>

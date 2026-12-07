@@ -100,18 +100,34 @@ Two required.
 
 <div class="material-card" markdown>
 **M5 Thin-Profile Square Nut, 2.7 mm thick** × 2
+
+  <a href="../../../media/gear-tensioner/m5-square-nut.png" class="glightbox" data-type="image">
+    <img src="../../../media/gear-tensioner/m5-square-nut.png" alt="Reference image for M5 Thin-Profile Square Nut, 2.7 mm thick" loading="lazy">
+  </a>
 </div>
 
 <div class="material-card" markdown>
 **M5 Button Head Screw, 20 mm** × 1
+
+  <a href="../../../media/gear-tensioner/m5-button-head-20mm.png" class="glightbox" data-type="image">
+    <img src="../../../media/gear-tensioner/m5-button-head-20mm.png" alt="Reference image for M5 Button Head Screw, 20 mm" loading="lazy">
+  </a>
 </div>
 
 <div class="material-card" markdown>
 **M3x5x4 Heat Set Insert** × 6
+
+  <a href="../../../media/stock-magwell/heat-set-m3x5x4.png" class="glightbox" data-type="image">
+    <img src="../../../media/stock-magwell/heat-set-m3x5x4.png" alt="Reference image for M3x5x4 Heat Set Insert" loading="lazy">
+  </a>
 </div>
 
 <div class="material-card" markdown>
 **M5 Washer** × 1
+
+  <a href="../../../media/gear-tensioner/washer-m5.png" class="glightbox" data-type="image">
+    <img src="../../../media/gear-tensioner/washer-m5.png" alt="Reference image for M5 Washer" loading="lazy">
+  </a>
 </div>
 
 <div class="material-card" markdown>
@@ -132,6 +148,10 @@ Two required.
 
 <div class="material-card" markdown>
 **M3 Plastic-Head Knurled Thumbscrew, 12 mm** × 2
+
+  <a href="../../../media/gear-tensioner/m3-thumbscrew-12mm.png" class="glightbox" data-type="image">
+    <img src="../../../media/gear-tensioner/m3-thumbscrew-12mm.png" alt="Reference image for M3 Plastic-Head Knurled Thumbscrew, 12 mm" loading="lazy">
+  </a>
 </div>
 
 </div>
@@ -162,16 +182,6 @@ Two required.
   <a href="../../../media/shroud/railgun-main-body.png" class="glightbox" data-type="image">
     <img src="../../../media/shroud/railgun-main-body.png" alt="Reference image for Railgun Main Body" loading="lazy">
   </a>
-</div>
-
-<div class="material-card" markdown>
-**Bipod Shroud Main Body**
-
-  <a href="../../../media/shroud/bipod-step-01_picture11.png" class="glightbox" data-type="image">
-    <img src="../../../media/shroud/bipod-step-01_picture11.png" alt="Reference image for Bipod Shroud Main Body" loading="lazy">
-  </a>
-
-Awaiting a production update; the current render and bipod assembly instructions are from the beta.
 </div>
 
 <div class="material-card" markdown>

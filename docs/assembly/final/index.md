@@ -1,8 +1,5 @@
 # Final Assembly
 
-!!! note "Production draft — awaiting review"
-    The materials list and assembly steps have been updated to follow the supplied production sequence. This draft is awaiting review.
-
 ## Overview
 
 Complete the [Stock/Magwell](../stock-magwell/index.md), [Loader](../loader/index.md), [Turnaround](../turnaround/index.md), [Receiver](../receiver/index.md), [Core](../core/index.md), and [Shroud/Gear Tensioner](../gear-tensioner/index.md) assemblies before starting. This section brings them together into the finished blaster.
@@ -116,4 +113,4 @@ Attach any muzzle devices you are using. Tighten the **Outer Gear** to tension t
 The blaster is complete!
 
 !!! info "Firing-sequence animation unavailable"
-    The firing-sequence animation referenced by the baseline guide has not been supplied.
+    This guide does not yet include a firing-sequence animation.

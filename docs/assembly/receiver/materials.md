@@ -56,6 +56,10 @@ Optional.
 
 <div class="material-card" markdown>
 **M3x5x4 Heat Set Insert** × 2
+
+  <a href="../../../media/stock-magwell/heat-set-m3x5x4.png" class="glightbox" data-type="image">
+    <img src="../../../media/stock-magwell/heat-set-m3x5x4.png" alt="Reference image for M3x5x4 Heat Set Insert" loading="lazy">
+  </a>
 </div>
 
 <div class="material-card" markdown>
@@ -68,6 +72,10 @@ Optional.
 
 <div class="material-card" markdown>
 **0.625" Compression Spring** × 1
+
+  <a href="../../../media/stock-magwell/compression-spring-0-625.png" class="glightbox" data-type="image">
+    <img src="../../../media/stock-magwell/compression-spring-0-625.png" alt="Reference image for 0.625&quot; Compression Spring" loading="lazy">
+  </a>
 </div>
 
 </div>

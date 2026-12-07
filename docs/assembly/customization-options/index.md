@@ -1,10 +1,16 @@
 # Customization Options
 
 ## Overview
-BABP is designed to be modular with multiple customization options. Above are 3 example builds with their associated options.
 
-BABP supports multiple front shroud options. See [Shroud Assembly](../shroud/index.md) for options and assembly instructions.
+BABP is designed to be modular. Choose a [shroud](../shroud/index.md) and a [Prime Block](../prime-block/index.md) for your build. The Prime Block determines the action and handedness.
 
-Additionally, BABP supports both bolt action (a rotation at the start/end of the prime sequence to unlock/lock the breach in the closed position) and straight pull priming. It does this through a modular set of Receiver, MidBody, and PrimeBlock. Not all are compatible with each other however, and the following table shows what combinations work. First select which PrimeBlock you want (determining the action), then select a compatible Receiver and finally MidBody.
+The Prime Block guide covers right- and left-side bolt action, right- and left-side straight pull, and dual straight pull. The [Receiver guide](../receiver/index.md) covers Left Window, Right Window, and Dual Window receivers.
 
-*Technically works but not recommended, as putting a straight pull in a bolt action midbody results in an unused and misleading cutout
+## Configuration compatibility
+
+!!! warning "Compatibility guidance incomplete"
+    The production compatibility table for Prime Block, Receiver, and Mid Body combinations has not been supplied. The available variants are not necessarily interchangeable. Confirm your intended combination with Dylan before printing or assembling these parts.
+
+## Shroud choices
+
+Production instructions are available for the [Railgun](../shroud/railgun.md), [MLOK Long](../shroud/mlok/long.md), and [MLOK Short](../shroud/mlok/short.md) shrouds.

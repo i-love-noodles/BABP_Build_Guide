@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import argparse
+from html import escape
 from pathlib import Path
 import sys
 
@@ -26,8 +27,6 @@ SECTION_TITLES = {
 
 VARIANT_TITLES = {
     "railgun": "Railgun Variant",
-    "bipod-sub-assembly": "Railgun Bipod: Bipod Sub-Assembly",
-    "bipod": "Railgun Bipod: Final Assembly",
     "mlok-long": "MLOK Long Variant",
     "mlok-short": "MLOK Short Variant",
     "left-window": "Left Window Receiver",
@@ -68,7 +67,7 @@ def image_markup(image: str | None, label: str, output: Path) -> str:
     # by MkDocs, so account for that extra level explicitly.
     if output.name == "materials.md":
         relative = f"../{relative}"
-    return f'\n  <a href="{relative}" class="glightbox" data-type="image">\n    <img src="{relative}" alt="Reference image for {label}" loading="lazy">\n  </a>'
+    return f'\n  <a href="{relative}" class="glightbox" data-type="image">\n    <img src="{relative}" alt="Reference image for {escape(label, quote=True)}" loading="lazy">\n  </a>'
 
 
 def render_items(data: dict, kind: str, items: list, output: Path) -> list[str]:

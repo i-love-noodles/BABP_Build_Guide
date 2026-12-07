@@ -125,6 +125,10 @@ Completed Gear Tensioner attached to your chosen shroud.
 <div class="material-grid" markdown>
 <div class="material-card" markdown>
 **3/16 inch Clevis Pin, 1-9/16 inch usable length** × 2
+
+  <a href="../../../media/stock-magwell/clevis-pin.png" class="glightbox" data-type="image">
+    <img src="../../../media/stock-magwell/clevis-pin.png" alt="Reference image for 3/16 inch Clevis Pin, 1-9/16 inch usable length" loading="lazy">
+  </a>
 </div>
 
 </div>

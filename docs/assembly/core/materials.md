@@ -82,11 +82,19 @@ Two required for Core Final Assembly; the render shows the pair.
 <div class="material-card" markdown>
 **Main Spring** × 1
 
+  <a href="../../../media/core/main-spring.jpg" class="glightbox" data-type="image">
+    <img src="../../../media/core/main-spring.jpg" alt="Reference image for Main Spring" loading="lazy">
+  </a>
+
 Compression spring stock, spring-tempered steel, 11 inches long, 1.219 inches OD, 1.037 inches ID.
 </div>
 
 <div class="material-card" markdown>
 **M3x5x4 Heat Set Insert** × 4
+
+  <a href="../../../media/stock-magwell/heat-set-m3x5x4.png" class="glightbox" data-type="image">
+    <img src="../../../media/stock-magwell/heat-set-m3x5x4.png" alt="Reference image for M3x5x4 Heat Set Insert" loading="lazy">
+  </a>
 </div>
 
 <div class="material-card" markdown>
@@ -107,14 +115,26 @@ Compression spring stock, spring-tempered steel, 11 inches long, 1.219 inches OD
 
 <div class="material-card" markdown>
 **0.625" Compression Spring** × 1
+
+  <a href="../../../media/stock-magwell/compression-spring-0-625.png" class="glightbox" data-type="image">
+    <img src="../../../media/stock-magwell/compression-spring-0-625.png" alt="Reference image for 0.625&quot; Compression Spring" loading="lazy">
+  </a>
 </div>
 
 <div class="material-card" markdown>
 **127 O-Ring** × 3
+
+  <a href="../../../media/core/oring-127.png" class="glightbox" data-type="image">
+    <img src="../../../media/core/oring-127.png" alt="Reference image for 127 O-Ring" loading="lazy">
+  </a>
 </div>
 
 <div class="material-card" markdown>
 **016 O-Ring** × 1
+
+  <a href="../../../media/core/oring-016.png" class="glightbox" data-type="image">
+    <img src="../../../media/core/oring-016.png" alt="Reference image for 016 O-Ring" loading="lazy">
+  </a>
 </div>
 
 </div>

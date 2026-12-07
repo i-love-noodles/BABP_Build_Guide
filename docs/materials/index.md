@@ -86,38 +86,6 @@ Seven per prime block (two front, two rear, one adjustable bottom bearing, and t
 </div>
 
 <div class="material-card" markdown>
-**Bipod Button**
-
-  <a href="../media/shroud/bipod-sub-assembly-step-01_picture7.png" class="glightbox" data-type="image">
-    <img src="../media/shroud/bipod-sub-assembly-step-01_picture7.png" alt="Reference image for Bipod Button" loading="lazy">
-  </a>
-</div>
-
-<div class="material-card" markdown>
-**Bipod Cap**
-
-  <a href="../media/shroud/bipod-sub-assembly-step-01_picture8.png" class="glightbox" data-type="image">
-    <img src="../media/shroud/bipod-sub-assembly-step-01_picture8.png" alt="Reference image for Bipod Cap" loading="lazy">
-  </a>
-</div>
-
-<div class="material-card" markdown>
-**Bipod Core**
-
-  <a href="../media/shroud/bipod-sub-assembly-step-01_picture9.png" class="glightbox" data-type="image">
-    <img src="../media/shroud/bipod-sub-assembly-step-01_picture9.png" alt="Reference image for Bipod Core" loading="lazy">
-  </a>
-</div>
-
-<div class="material-card" markdown>
-**Bipod Sub-Assembly**
-
-  <a href="../media/shroud/bipod-sub-assembly-step-01_picture1.png" class="glightbox" data-type="image">
-    <img src="../media/shroud/bipod-sub-assembly-step-01_picture1.png" alt="Reference image for Bipod Sub-Assembly" loading="lazy">
-  </a>
-</div>
-
-<div class="material-card" markdown>
 **Stock/Magwell Assembly**
 
   <a href="../media/final/body-bars-stock-exploded.png" class="glightbox" data-type="image">
@@ -304,22 +272,6 @@ Compatible with all five prime blocks. Use one handle for a single-sided build o
 </div>
 
 <div class="material-card" markdown>
-**Left Leg**
-
-  <a href="../media/shroud/bipod-sub-assembly-step-01_picture6.png" class="glightbox" data-type="image">
-    <img src="../media/shroud/bipod-sub-assembly-step-01_picture6.png" alt="Reference image for Left Leg" loading="lazy">
-  </a>
-</div>
-
-<div class="material-card" markdown>
-**Left Lock Nub**
-
-  <a href="../media/shroud/bipod-sub-assembly-step-01_picture11.png" class="glightbox" data-type="image">
-    <img src="../media/shroud/bipod-sub-assembly-step-01_picture11.png" alt="Reference image for Left Lock Nub" loading="lazy">
-  </a>
-</div>
-
-<div class="material-card" markdown>
 **Barrel Lock Block**
 
   <a href="../media/gear-tensioner/barrel-lock-block.png" class="glightbox" data-type="image">
@@ -374,8 +326,8 @@ Choose your Mid Body; shown separated from the shroud hook before installation.
 <div class="material-card" markdown>
 **Plunger Tube**
 
-  <a href="../media/turnaround/turnaround-step-02_picture6.png" class="glightbox" data-type="image">
-    <img src="../media/turnaround/turnaround-step-02_picture6.png" alt="Reference image for Plunger Tube" loading="lazy">
+  <a href="../media/turnaround/plunger-tube.png" class="glightbox" data-type="image">
+    <img src="../media/turnaround/plunger-tube.png" alt="Reference image for Plunger Tube" loading="lazy">
   </a>
 </div>
 
@@ -626,64 +578,6 @@ Optional. Fit at most one bottom rail length.
 </div>
 
 <div class="material-card" markdown>
-**Bipod Shroud Base**
-
-  <a href="../media/shroud/bipod-step-01_picture10.png" class="glightbox" data-type="image">
-    <img src="../media/shroud/bipod-step-01_picture10.png" alt="Reference image for Bipod Shroud Base" loading="lazy">
-  </a>
-</div>
-
-<div class="material-card" markdown>
-**Bipod Shroud Bottom Support Bar**
-
-  <a href="../media/shroud/bipod-step-01_picture3.png" class="glightbox" data-type="image">
-    <img src="../media/shroud/bipod-step-01_picture3.png" alt="Reference image for Bipod Shroud Bottom Support Bar" loading="lazy">
-  </a>
-</div>
-
-<div class="material-card" markdown>
-**Bipod Shroud Insert**
-
-  <a href="../media/shroud/bipod-step-01_picture12.png" class="glightbox" data-type="image">
-    <img src="../media/shroud/bipod-step-01_picture12.png" alt="Reference image for Bipod Shroud Insert" loading="lazy">
-  </a>
-</div>
-
-<div class="material-card" markdown>
-**Bipod Shroud Main Body**
-
-  <a href="../media/shroud/bipod-step-01_picture11.png" class="glightbox" data-type="image">
-    <img src="../media/shroud/bipod-step-01_picture11.png" alt="Reference image for Bipod Shroud Main Body" loading="lazy">
-  </a>
-
-Awaiting a production update; the current render and bipod assembly instructions are from the beta.
-</div>
-
-<div class="material-card" markdown>
-**Bipod Shroud Top Support Bar**
-
-  <a href="../media/shroud/bipod-step-01_picture2.png" class="glightbox" data-type="image">
-    <img src="../media/shroud/bipod-step-01_picture2.png" alt="Reference image for Bipod Shroud Top Support Bar" loading="lazy">
-  </a>
-</div>
-
-<div class="material-card" markdown>
-**Right Leg**
-
-  <a href="../media/shroud/bipod-sub-assembly-step-01_picture5.png" class="glightbox" data-type="image">
-    <img src="../media/shroud/bipod-sub-assembly-step-01_picture5.png" alt="Reference image for Right Leg" loading="lazy">
-  </a>
-</div>
-
-<div class="material-card" markdown>
-**Right Lock Nub**
-
-  <a href="../media/shroud/bipod-sub-assembly-step-01_picture10.png" class="glightbox" data-type="image">
-    <img src="../media/shroud/bipod-sub-assembly-step-01_picture10.png" alt="Reference image for Right Lock Nub" loading="lazy">
-  </a>
-</div>
-
-<div class="material-card" markdown>
 **Sear**
 
   <a href="../media/receiver/sear.png" class="glightbox" data-type="image">
@@ -801,10 +695,6 @@ Optional.
 
 <div class="material-grid" markdown>
 <div class="material-card" markdown>
-**3/32 inch Dowel**
-</div>
-
-<div class="material-card" markdown>
 **3/32 inch Dowel, 3/4 inch**
 
   <a href="../media/prime-block/dowel-3-32-3-4.png" class="glightbox" data-type="image">
@@ -813,11 +703,11 @@ Optional.
 </div>
 
 <div class="material-card" markdown>
-**6-32 Heat Set Insert**
-</div>
-
-<div class="material-card" markdown>
 **M3x5x4 Heat Set Insert**
+
+  <a href="../media/stock-magwell/heat-set-m3x5x4.png" class="glightbox" data-type="image">
+    <img src="../media/stock-magwell/heat-set-m3x5x4.png" alt="Reference image for M3x5x4 Heat Set Insert" loading="lazy">
+  </a>
 </div>
 
 <div class="material-card" markdown>
@@ -854,60 +744,92 @@ Optional.
 
 <div class="material-card" markdown>
 **M3 Plastic-Head Knurled Thumbscrew, 12 mm**
+
+  <a href="../media/gear-tensioner/m3-thumbscrew-12mm.png" class="glightbox" data-type="image">
+    <img src="../media/gear-tensioner/m3-thumbscrew-12mm.png" alt="Reference image for M3 Plastic-Head Knurled Thumbscrew, 12 mm" loading="lazy">
+  </a>
 </div>
 
 <div class="material-card" markdown>
 **M5 Thin-Profile Square Nut, 2.7 mm thick**
+
+  <a href="../media/gear-tensioner/m5-square-nut.png" class="glightbox" data-type="image">
+    <img src="../media/gear-tensioner/m5-square-nut.png" alt="Reference image for M5 Thin-Profile Square Nut, 2.7 mm thick" loading="lazy">
+  </a>
 </div>
 
 <div class="material-card" markdown>
 **M5 Button Head Screw, 20 mm**
+
+  <a href="../media/gear-tensioner/m5-button-head-20mm.png" class="glightbox" data-type="image">
+    <img src="../media/gear-tensioner/m5-button-head-20mm.png" alt="Reference image for M5 Button Head Screw, 20 mm" loading="lazy">
+  </a>
 </div>
 
 <div class="material-card" markdown>
 **M5 Washer**
+
+  <a href="../media/gear-tensioner/washer-m5.png" class="glightbox" data-type="image">
+    <img src="../media/gear-tensioner/washer-m5.png" alt="Reference image for M5 Washer" loading="lazy">
+  </a>
 </div>
 
 <div class="material-card" markdown>
 **3/16 inch Clevis Pin, 1-9/16 inch usable length**
+
+  <a href="../media/stock-magwell/clevis-pin.png" class="glightbox" data-type="image">
+    <img src="../media/stock-magwell/clevis-pin.png" alt="Reference image for 3/16 inch Clevis Pin, 1-9/16 inch usable length" loading="lazy">
+  </a>
 </div>
 
 <div class="material-card" markdown>
 **016 O-Ring**
+
+  <a href="../media/core/oring-016.png" class="glightbox" data-type="image">
+    <img src="../media/core/oring-016.png" alt="Reference image for 016 O-Ring" loading="lazy">
+  </a>
 </div>
 
 <div class="material-card" markdown>
 **127 O-Ring**
+
+  <a href="../media/core/oring-127.png" class="glightbox" data-type="image">
+    <img src="../media/core/oring-127.png" alt="Reference image for 127 O-Ring" loading="lazy">
+  </a>
 </div>
 
 <div class="material-card" markdown>
 **202 O-Ring**
+
+  <a href="../media/loader/oring-202.png" class="glightbox" data-type="image">
+    <img src="../media/loader/oring-202.png" alt="Reference image for 202 O-Ring" loading="lazy">
+  </a>
 </div>
 
 <div class="material-card" markdown>
 **1/4-20 Screw, 3/8 inch**
-</div>
 
-<div class="material-card" markdown>
-**6-32 Phillips Screw**
-</div>
-
-<div class="material-card" markdown>
-**6-32 Socket Head Screw**
+  <a href="../media/loader/pusher-screw.png" class="glightbox" data-type="image">
+    <img src="../media/loader/pusher-screw.png" alt="Reference image for 1/4-20 Screw, 3/8 inch" loading="lazy">
+  </a>
 </div>
 
 <div class="material-card" markdown>
 **Main Spring**
+
+  <a href="../media/core/main-spring.jpg" class="glightbox" data-type="image">
+    <img src="../media/core/main-spring.jpg" alt="Reference image for Main Spring" loading="lazy">
+  </a>
 
 Compression spring stock, spring-tempered steel, 11 inches long, 1.219 inches OD, 1.037 inches ID.
 </div>
 
 <div class="material-card" markdown>
 **0.625" Compression Spring**
-</div>
 
-<div class="material-card" markdown>
-**Bipod Lock Spring**
+  <a href="../media/stock-magwell/compression-spring-0-625.png" class="glightbox" data-type="image">
+    <img src="../media/stock-magwell/compression-spring-0-625.png" alt="Reference image for 0.625&quot; Compression Spring" loading="lazy">
+  </a>
 </div>
 
 </div>

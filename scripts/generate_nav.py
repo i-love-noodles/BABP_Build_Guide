@@ -41,8 +41,6 @@ SECTION_TITLES = {
 
 SPECIAL_PAGE_LABELS = {
     "railgun": "Railgun Variant",
-    "railgun-bipod": "Railgun Bipod Variant",
-    "bipod-sub-assembly": "Bipod Sub-Assembly",
     "mlok": "MLOK Variant",
     "common-assembly": "Common Assembly",
     "bolt-action": "Bolt Action Assembly",
@@ -75,8 +73,7 @@ SEQUENTIAL_PAGES = {
 # Variant order per folder, relative to docs/assembly. Unlisted variants
 # follow the listed ones alphabetically.
 VARIANT_ORDER = {
-    "shroud": ["railgun", "railgun-bipod", "mlok"],
-    "shroud/railgun-bipod": ["bipod-sub-assembly", "final-assembly"],
+    "shroud": ["railgun", "mlok"],
     "shroud/mlok": ["long", "short"],
 }
 

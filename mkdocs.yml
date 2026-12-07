@@ -29,6 +29,10 @@ markdown_extensions:
 extra_css:
   - stylesheets/extra.css
 
+# Retain historical bipod renders in the repository, outside the release build.
+exclude_docs: |
+  /media/shroud/bipod-*
+
 # AUTO-GENERATED NAV START
 nav:
   - Home: index.md
@@ -44,9 +48,6 @@ nav:
           - Materials: assembly/shroud/materials.md
           - Variants:
               - Railgun Variant: assembly/shroud/railgun.md
-              - Railgun Bipod Variant:
-                  - Bipod Sub-Assembly: assembly/shroud/railgun-bipod/bipod-sub-assembly.md
-                  - Final Assembly: assembly/shroud/railgun-bipod/final-assembly.md
               - MLOK Variant:
                   - Long: assembly/shroud/mlok/long.md
                   - Short: assembly/shroud/mlok/short.md

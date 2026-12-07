@@ -64,6 +64,10 @@ Optional. Fit at most one bottom rail length.
 <div class="material-grid" markdown>
 <div class="material-card" markdown>
 **M3x5x4 Heat Set Insert** × 10
+
+  <a href="../../../media/stock-magwell/heat-set-m3x5x4.png" class="glightbox" data-type="image">
+    <img src="../../../media/stock-magwell/heat-set-m3x5x4.png" alt="Reference image for M3x5x4 Heat Set Insert" loading="lazy">
+  </a>
 </div>
 
 <div class="material-card" markdown>
@@ -72,173 +76,6 @@ Optional. Fit at most one bottom rail length.
   <a href="../../../media/prime-block/m3-button-head-8mm.png" class="glightbox" data-type="image">
     <img src="../../../media/prime-block/m3-button-head-8mm.png" alt="Reference image for M3 Button Head Screw, 8 mm" loading="lazy">
   </a>
-</div>
-
-</div>
-
-### Railgun Bipod: Bipod Sub-Assembly
-
-#### Components
-
-<div class="material-grid" markdown>
-<div class="material-card" markdown>
-**Bipod Core**
-
-  <a href="../../../media/shroud/bipod-sub-assembly-step-01_picture9.png" class="glightbox" data-type="image">
-    <img src="../../../media/shroud/bipod-sub-assembly-step-01_picture9.png" alt="Reference image for Bipod Core" loading="lazy">
-  </a>
-</div>
-
-<div class="material-card" markdown>
-**Right Leg**
-
-  <a href="../../../media/shroud/bipod-sub-assembly-step-01_picture5.png" class="glightbox" data-type="image">
-    <img src="../../../media/shroud/bipod-sub-assembly-step-01_picture5.png" alt="Reference image for Right Leg" loading="lazy">
-  </a>
-</div>
-
-<div class="material-card" markdown>
-**Left Leg**
-
-  <a href="../../../media/shroud/bipod-sub-assembly-step-01_picture6.png" class="glightbox" data-type="image">
-    <img src="../../../media/shroud/bipod-sub-assembly-step-01_picture6.png" alt="Reference image for Left Leg" loading="lazy">
-  </a>
-</div>
-
-<div class="material-card" markdown>
-**Right Lock Nub**
-
-  <a href="../../../media/shroud/bipod-sub-assembly-step-01_picture10.png" class="glightbox" data-type="image">
-    <img src="../../../media/shroud/bipod-sub-assembly-step-01_picture10.png" alt="Reference image for Right Lock Nub" loading="lazy">
-  </a>
-</div>
-
-<div class="material-card" markdown>
-**Left Lock Nub**
-
-  <a href="../../../media/shroud/bipod-sub-assembly-step-01_picture11.png" class="glightbox" data-type="image">
-    <img src="../../../media/shroud/bipod-sub-assembly-step-01_picture11.png" alt="Reference image for Left Lock Nub" loading="lazy">
-  </a>
-</div>
-
-<div class="material-card" markdown>
-**Bipod Cap**
-
-  <a href="../../../media/shroud/bipod-sub-assembly-step-01_picture8.png" class="glightbox" data-type="image">
-    <img src="../../../media/shroud/bipod-sub-assembly-step-01_picture8.png" alt="Reference image for Bipod Cap" loading="lazy">
-  </a>
-</div>
-
-<div class="material-card" markdown>
-**Bipod Button**
-
-  <a href="../../../media/shroud/bipod-sub-assembly-step-01_picture7.png" class="glightbox" data-type="image">
-    <img src="../../../media/shroud/bipod-sub-assembly-step-01_picture7.png" alt="Reference image for Bipod Button" loading="lazy">
-  </a>
-</div>
-
-</div>
-
-#### Hardware
-
-<div class="material-grid" markdown>
-<div class="material-card" markdown>
-**6-32 Socket Head Screw** × 2
-</div>
-
-<div class="material-card" markdown>
-**6-32 Phillips Screw** × 1
-</div>
-
-<div class="material-card" markdown>
-**3/32 inch Dowel** × 2
-</div>
-
-<div class="material-card" markdown>
-**Bipod Lock Spring** × 1
-</div>
-
-</div>
-
-### Railgun Bipod: Final Assembly
-
-#### Components
-
-<div class="material-grid" markdown>
-<div class="material-card" markdown>
-**Bipod Shroud Main Body**
-
-  <a href="../../../media/shroud/bipod-step-01_picture11.png" class="glightbox" data-type="image">
-    <img src="../../../media/shroud/bipod-step-01_picture11.png" alt="Reference image for Bipod Shroud Main Body" loading="lazy">
-  </a>
-
-Awaiting a production update; the current render and bipod assembly instructions are from the beta.
-</div>
-
-<div class="material-card" markdown>
-**Bipod Shroud Base**
-
-  <a href="../../../media/shroud/bipod-step-01_picture10.png" class="glightbox" data-type="image">
-    <img src="../../../media/shroud/bipod-step-01_picture10.png" alt="Reference image for Bipod Shroud Base" loading="lazy">
-  </a>
-</div>
-
-<div class="material-card" markdown>
-**Bipod Shroud Insert**
-
-  <a href="../../../media/shroud/bipod-step-01_picture12.png" class="glightbox" data-type="image">
-    <img src="../../../media/shroud/bipod-step-01_picture12.png" alt="Reference image for Bipod Shroud Insert" loading="lazy">
-  </a>
-</div>
-
-<div class="material-card" markdown>
-**Bipod Shroud Top Support Bar**
-
-  <a href="../../../media/shroud/bipod-step-01_picture2.png" class="glightbox" data-type="image">
-    <img src="../../../media/shroud/bipod-step-01_picture2.png" alt="Reference image for Bipod Shroud Top Support Bar" loading="lazy">
-  </a>
-</div>
-
-<div class="material-card" markdown>
-**Bipod Shroud Bottom Support Bar**
-
-  <a href="../../../media/shroud/bipod-step-01_picture3.png" class="glightbox" data-type="image">
-    <img src="../../../media/shroud/bipod-step-01_picture3.png" alt="Reference image for Bipod Shroud Bottom Support Bar" loading="lazy">
-  </a>
-</div>
-
-<div class="material-card" markdown>
-**Bipod Sub-Assembly**
-
-  <a href="../../../media/shroud/bipod-sub-assembly-step-01_picture1.png" class="glightbox" data-type="image">
-    <img src="../../../media/shroud/bipod-sub-assembly-step-01_picture1.png" alt="Reference image for Bipod Sub-Assembly" loading="lazy">
-  </a>
-</div>
-
-</div>
-
-#### Hardware
-
-<div class="material-grid" markdown>
-<div class="material-card" markdown>
-**6-32 Heat Set Insert** × 1
-</div>
-
-<div class="material-card" markdown>
-**6-32 Phillips Screw** × 1
-</div>
-
-<div class="material-card" markdown>
-**6-32 Socket Head Screw** × 6
-</div>
-
-</div>
-
-#### Consumables
-
-<div class="material-grid" markdown>
-<div class="material-card" markdown>
-**Loctite**
 </div>
 
 </div>
@@ -301,6 +138,10 @@ Optional. Fit at most one bottom rail length.
 <div class="material-grid" markdown>
 <div class="material-card" markdown>
 **M3x5x4 Heat Set Insert** × 10
+
+  <a href="../../../media/stock-magwell/heat-set-m3x5x4.png" class="glightbox" data-type="image">
+    <img src="../../../media/stock-magwell/heat-set-m3x5x4.png" alt="Reference image for M3x5x4 Heat Set Insert" loading="lazy">
+  </a>
 </div>
 
 <div class="material-card" markdown>
@@ -351,6 +192,10 @@ Optional. Fit at most one bottom rail length.
 <div class="material-grid" markdown>
 <div class="material-card" markdown>
 **M3x5x4 Heat Set Insert** × 6
+
+  <a href="../../../media/stock-magwell/heat-set-m3x5x4.png" class="glightbox" data-type="image">
+    <img src="../../../media/stock-magwell/heat-set-m3x5x4.png" alt="Reference image for M3x5x4 Heat Set Insert" loading="lazy">
+  </a>
 </div>
 
 <div class="material-card" markdown>

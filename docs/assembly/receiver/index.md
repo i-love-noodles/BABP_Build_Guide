@@ -1,16 +1,11 @@
 # Receiver Assembly
 
-!!! note "Production draft — awaiting review"
-    The parts overview, materials list, preparation, and assembly steps have been updated for production. This draft is awaiting review.
-
 ## Overview
 
 Choose **one receiver variant**: **Left Window**, **Right Window**, or **Dual Window**. All three use the same **Grip**, **Trigger**, and **Sear**, one of each. The shared **Trigger Guard** is optional.
 
-!!! note "Variant selection guide pending"
-    Receiver selection is part of choosing a left-handed, right-handed, or dual-sided build. Selection guidance will be covered in [Customization Options](../customization-options/index.md), which is awaiting its production update.
-
-<!-- TODO: Link directly to the receiver-selection guidance once the customization section has been updated. -->
+!!! note "Confirm configuration compatibility"
+    Receiver selection depends on your build configuration. The [production compatibility table](../customization-options/index.md#configuration-compatibility) is not yet available; confirm your Prime Block, Receiver, and Mid Body combination with Dylan before printing.
 
 === "Left Window"
 

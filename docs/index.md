@@ -1,13 +1,18 @@
 # BABP Assembly Guide
 
-This guide walks through the complete BABP build, from selecting a configuration to final assembly and maintenance. It was adapted from the baseline **BABP Assembly Instructions V0.1** and preserves the source photography alongside web-friendly instructions.
+This guide covers production BABP subassemblies and final assembly, illustrated with CAD renders.
+
+!!! info "Current guide coverage"
+    Configuration compatibility guidance, Troubleshooting, and Tuning/Maintenance remain incomplete. The Gear Tensioner check animation and final firing-sequence animation are also unavailable. These gaps are identified where relevant.
+
+    When reporting an issue, include the page and step, your build configuration, and a description or photo of what is unclear or does not match.
 
 !!! warning "Build responsibly"
     Read each section before starting it. Wear appropriate eye protection, keep springs and pressurized components pointed in a safe direction, and follow all laws and event rules that apply where you live.
 
 ## Before You Begin
 
-1. Review the [customization options](assembly/customization-options/index.md) and choose compatible variants.
+1. Review the [customization options](assembly/customization-options/index.md). The compatibility table is not yet available; confirm your intended Prime Block, Receiver, and Mid Body combination with Dylan before printing.
 2. Use the [master materials catalog](materials/index.md) for identification, then use each assembly's materials page for quantities.
 3. Before slicing or printing, read the [Tensioner Block printing instructions](assembly/gear-tensioner/index.md#printing-the-tensioner-block): this part requires a print pause to capture a nut. Print and prepare all selected parts. Remove supports, clear holes, and test-fit interfaces before applying adhesive or threadlocker.
 4. Work through the assemblies in the order below. Keep completed sub-assemblies organized for final assembly.
@@ -29,9 +34,8 @@ This guide walks through the complete BABP build, from selecting a configuration
 
 ## After Assembly
 
-- Use [Troubleshooting](assembly/troubleshooting/index.md) when a mechanism does not move or seal as expected.
-- Review [Tuning and Maintenance](assembly/tuning-maintenance/index.md) before changing spring, seal, or lubrication choices.
+[Troubleshooting](assembly/troubleshooting/index.md) and [Tuning/Maintenance](assembly/tuning-maintenance/index.md) are placeholders, not verified procedures. Report movement, sealing, or maintenance questions to Dylan rather than relying on these pages for instructions.
 
 ## About This Guide
 
-The baseline document is authoritative where this site does not yet provide an answer. Reference images on material cards are contextual images taken from that document; some show several related parts rather than an isolated component.
+Material cards use isolated renders where available and contextual assembly views where useful. Quantities are listed on each section's materials page; a contextual image does not imply extra parts are required.

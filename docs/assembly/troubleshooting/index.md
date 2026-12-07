@@ -1,4 +1,4 @@
 # Troubleshooting
 
-!!! info "Baseline coverage"
-    The baseline guide does not provide a procedure for this section.
+!!! info "Troubleshooting guidance unavailable"
+    This guide does not yet include verified troubleshooting procedures.

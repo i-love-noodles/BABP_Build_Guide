@@ -34,8 +34,8 @@ This page is generated from `docs/data/materials.yml`.
 <div class="material-card" markdown>
 **Plunger Tube**
 
-  <a href="../../../media/turnaround/turnaround-step-02_picture6.png" class="glightbox" data-type="image">
-    <img src="../../../media/turnaround/turnaround-step-02_picture6.png" alt="Reference image for Plunger Tube" loading="lazy">
+  <a href="../../../media/turnaround/plunger-tube.png" class="glightbox" data-type="image">
+    <img src="../../../media/turnaround/plunger-tube.png" alt="Reference image for Plunger Tube" loading="lazy">
   </a>
 </div>
 
@@ -46,10 +46,18 @@ This page is generated from `docs/data/materials.yml`.
 <div class="material-grid" markdown>
 <div class="material-card" markdown>
 **016 O-Ring** × 1
+
+  <a href="../../../media/core/oring-016.png" class="glightbox" data-type="image">
+    <img src="../../../media/core/oring-016.png" alt="Reference image for 016 O-Ring" loading="lazy">
+  </a>
 </div>
 
 <div class="material-card" markdown>
 **127 O-Ring** × 1
+
+  <a href="../../../media/core/oring-127.png" class="glightbox" data-type="image">
+    <img src="../../../media/core/oring-127.png" alt="Reference image for 127 O-Ring" loading="lazy">
+  </a>
 </div>
 
 </div>

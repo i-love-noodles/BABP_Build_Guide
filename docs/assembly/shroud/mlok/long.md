@@ -1,8 +1,5 @@
 # MLOK Long Variant
 
-!!! info "Draft"
-    This page is a draft for the production long MLOK shroud and has not been reviewed yet.
-
 ## Steps
 
 ### Step 1

@@ -1,4 +1,4 @@
 # Tuning/Maintenance
 
-!!! info "Baseline coverage"
-    The baseline guide does not provide a procedure for this section.
+!!! info "Tuning and maintenance guidance unavailable"
+    This guide does not yet include verified tuning or maintenance procedures.

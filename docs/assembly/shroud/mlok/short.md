@@ -1,8 +1,5 @@
 # MLOK Short Variant
 
-!!! info "Draft"
-    This page is a draft for the production short MLOK shroud and has not been reviewed yet.
-
 ## Steps
 
 ### Step 1

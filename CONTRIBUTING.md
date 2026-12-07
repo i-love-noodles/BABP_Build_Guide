@@ -117,7 +117,7 @@ Variant pages sit beside the section `index.md`, such as `assembly/shroud/railgu
 
 The navigation generator treats Markdown other than `index.md`, `materials.md`, and `instructions.md` as a variant unless it is listed in `SEQUENTIAL_PAGES` in `scripts/generate_nav.py`. Use that per-section mapping for shared or sequential instruction pages that belong directly under the section, in reading order—not under Variants. Link these stages from the section overview as well. Add a friendly label to `SPECIAL_PAGE_LABELS` if the filename does not title-case correctly.
 
-A variant built in several parts, such as a sub-assembly followed by a final assembly, gets its own folder of pages, such as `assembly/shroud/railgun-bipod/`. The folder appears in navigation as a group under Variants. Image links from these pages need one more `../`.
+A variant with several pages, or a family of related variants such as `assembly/shroud/mlok/`, gets its own folder. The folder appears in navigation as a group under Variants. Image links from these pages need one more `../`.
 
 ### Materials page
 
@@ -308,7 +308,7 @@ The importer directly overwrites many pages and media files:
 5. Review the full diff for step boundaries, image placement, BOM images in procedures, orphaned media, encoding, and curated wording.
 6. Run `python scripts/dev.py check`.
 
-The importer still writes the original flat shroud layout (`shroud/bipod.md`, `shroud/bipod-sub-assembly.md`). The site has since moved those pages to `shroud/railgun-bipod/` and added `shroud/mlok/`, so a rebuild would recreate the old files beside the new ones.
+The importer still writes the historical bipod pages (`shroud/bipod.md`, `shroud/bipod-sub-assembly.md`). These pages are intentionally absent from the production guide, and historical bipod renders are excluded from the MkDocs build. Do not copy the imported pages into the production site.
 
 Do not run the importer as a prerequisite for ordinary editing. Direct Markdown, YAML, and media edits are the normal maintenance path. `refs/extracted-media/placeholder-mapping.json` is import trace data, not a general authoring manifest.
 
