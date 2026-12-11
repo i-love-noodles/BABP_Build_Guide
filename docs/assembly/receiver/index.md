@@ -48,6 +48,8 @@ If the fit is tight, use a screwdriver as a hand reamer to gradually open the li
 
 ### Step 2 — Install the receiver heat sets
 
+If you already installed these inserts during Heat-Set Prep, skip this step.
+
 Install two M3x5x4 heat-set inserts in the back of the **Receiver**, as shown. The locations are the same for all three receiver variants.
 
 ![Two heat-set inserts aligned with the holes at the back of the Receiver](../../media/receiver/receiver-heat-sets-exploded.png)

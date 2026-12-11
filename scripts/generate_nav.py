@@ -37,6 +37,7 @@ SECTION_TITLES = {
     "troubleshooting": "Troubleshooting",
     "tuning-maintenance": "Tuning/Maintenance",
     "customization-options": "Customization Options",
+    "heat-set-prep": "Heat-Set Prep",
 }
 
 SPECIAL_PAGE_LABELS = {
@@ -52,6 +53,7 @@ SPECIAL_PAGE_LABELS = {
 
 SECTION_ORDER = [
     "customization-options",
+    "heat-set-prep",
     "stock-magwell",
     "shroud",
     "gear-tensioner",

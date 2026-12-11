@@ -36,6 +36,8 @@ Apply superglue to the **backplate**'s ridge, then press the **backplate** and *
 
 ### Step 2 — Install the heat sets
 
+If you already installed these inserts during Heat-Set Prep, skip this step.
+
 Install two M3x5x4 Heat Set Inserts flush in the **stock**, as shown.
 
 === "Regular Stock"

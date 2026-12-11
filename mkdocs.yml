@@ -40,6 +40,8 @@ nav:
   - Assembly:
       - Customization Options:
           - Overview: assembly/customization-options/index.md
+      - Heat-Set Prep:
+          - Overview: assembly/heat-set-prep/index.md
       - Stock/Magwell Assembly:
           - Overview: assembly/stock-magwell/index.md
           - Materials: assembly/stock-magwell/materials.md

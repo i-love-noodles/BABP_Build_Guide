@@ -32,6 +32,8 @@ Resume printing to fully capture the square nut inside the **Tensioner Block**.
 
 ### Install the Front Connector Base heat sets
 
+If you already installed these inserts during Heat-Set Prep, skip this step.
+
 Install six M3x5x4 heat-set inserts in the **Front Connector Base**, as shown.
 
 ![Six heat set inserts aligned with their holes in the Front Connector Base](../../media/gear-tensioner/front-base-heat-sets-exploded.png)

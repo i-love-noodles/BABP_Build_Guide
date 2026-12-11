@@ -3,6 +3,8 @@
 ## Steps
 
 ### Step 1
+If you already installed these inserts during Heat-Set Prep, skip this step.
+
 Install (6) M3x5x4 Heat Set Inserts into the **MLOK Short Main Body**, each flush with the surface:
 
 - 2 in the holes along the top.

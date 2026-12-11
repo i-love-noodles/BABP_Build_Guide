@@ -39,6 +39,10 @@ Check that the **Plunger Head** and **Catch End** each slide smoothly along the 
 
 ![Plunger Head and Catch End positioned on the Barrel for a sliding-fit check](../../media/core/plunger-head-catch-end-barrel-check.png)
 
+With no O-rings installed, check that the **Plunger Head** slides into the **Plunger Tube** without binding. Resolve any binding before installing heat sets or O-rings.
+
+![Bare Plunger Head just inside the open end of the transparent Plunger Tube](../../media/core/plunger-head-tube-fit-check.png)
+
 ### Step 2 — Check the Spring Base on the Catch Tube
 
 Check that the **Spring Base** slides smoothly along the **Catch Tube**. If it binds, deburr or lightly sand the inside of the Spring Base, or adjust the print tolerance and reprint. Repeat the check until it slides smoothly.
@@ -46,6 +50,8 @@ Check that the **Spring Base** slides smoothly along the **Catch Tube**. If it b
 ![Spring Base on the Catch Tube for a sliding-fit check](../../media/core/spring-base-fit-check.png)
 
 ### Step 3 — Install the Plunger Head heat sets
+
+If you already installed these inserts during Heat-Set Prep, skip this step.
 
 Install **four M3x5x4 Heat Set Inserts** in the **Plunger Head**, flush with the surrounding surface. Leave the Catch Tube out during this operation.
 
